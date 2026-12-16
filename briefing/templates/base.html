@@ -6,33 +6,40 @@
 <title>{% block title %}{{ ed.title if ed else site.title }}{% endblock %}</title>
 <meta name="description" content="{{ ed.tagline if ed else site.tagline }}">
 <meta property="og:image" content="{{ site.base_url }}/static/cover-{{ ed.id if ed else editions[0].id }}.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter+Tight:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="{{ rel }}static/style.css">
 {% if ed %}<link rel="alternate" type="application/rss+xml" title="{{ ed.podcast.title }} (podcast)" href="{{ rel }}{{ ed.id }}/feed.xml">{% endif %}
 </head>
-<body>
-<header class="top">
-  <div class="brandrow">
-    <a class="brand" href="{{ rel }}index.html"><span class="dot"></span>{{ site.title }}</a>
-    <div class="editions">
-      {% for x in editions %}<a href="{{ rel }}{{ x.id }}/index.html" {% if ed and ed.id == x.id %}class="on"{% endif %}>{{ x.short }}</a>{% endfor %}
-    </div>
-  </div>
+<body style="--ed: {{ ed.ink if ed else '#17161a' }}">
+{% import "_macros.html" as m with context %}
+<div class="topbar">
+  <nav>
+    <a class="brand" href="{{ rel }}index.html">{{ site.title }}</a><span class="sep">|</span>
+    {% for x in editions %}<a href="{{ rel }}{{ x.id }}/index.html" {% if ed and ed.id == x.id %}class="on"{% endif %}>{{ x.title | replace('Daily ', '') | replace(' Briefing', '') }}</a>{% endfor %}
+  </nav>
   <nav>
     {% if ed %}
     <a href="{{ rel }}{{ ed.id }}/index.html" {% if page_name == 'today' %}class="on"{% endif %}>Today</a>
     <a href="{{ rel }}{{ ed.id }}/trends.html" {% if page_name == 'trends' %}class="on"{% endif %}>Trends</a>
     <a href="{{ rel }}{{ ed.id }}/archive.html" {% if page_name == 'archive' %}class="on"{% endif %}>Archive</a>
     {% endif %}
-    <a href="{{ rel }}about.html" {% if page_name == 'about' %}class="on"{% endif %}>How it's made</a>
-    {% if ed %}<a href="{{ rel }}{{ ed.id }}/feed.xml" class="pill">Podcast RSS</a>{% endif %}
+    <a href="{{ rel }}about.html" {% if page_name == 'about' %}class="on"{% endif %}>How it’s made</a>
+    {% if ed %}<a href="{{ rel }}{{ ed.id }}/feed.xml">Podcast</a>{% endif %}
   </nav>
+</div>
+<header class="wrap {% block mastclass %}{% endblock %}">
+  <div class="nameplate"><a href="{{ rel }}{{ (ed.id ~ '/') if ed }}index.html">{{ m.nameplate(ed.title if ed else site.title) }}</a></div>
+  <div class="dateline">{% block dateline %}<span>{{ ed.short if ed else '' }}</span><span>{{ ed.topic.split('(')[0] | trim if ed else site.tagline }}</span><span></span>{% endblock %}</div>
 </header>
-<main>
+<main class="wrap">
 {% block body %}{% endblock %}
 </main>
 <footer>
-  <span>{{ ed.tagline if ed else site.tagline }}</span>
-  <span>Data: {% if ed %}<a href="{{ rel }}api/{{ ed.id }}/news.json">api/{{ ed.id }}/news.json</a> · <a href="{{ rel }}api/{{ ed.id }}/trends.json">trends</a>{% else %}<a href="{{ rel }}api/editions.json">api/editions.json</a>{% endif %}</span>
+  <span>{{ ed.title if ed else site.title }} · {{ ed.tagline if ed else site.tagline }}</span>
+  <span>{% if ed %}<a href="{{ rel }}api/{{ ed.id }}/news.json">API</a> · <a href="{{ rel }}api/{{ ed.id }}/trends.json">Trends JSON</a> · <a href="{{ rel }}{{ ed.id }}/feed.xml">Podcast RSS</a>{% else %}<a href="{{ rel }}api/editions.json">API</a>{% endif %} · <a href="{{ rel }}about.html">About</a></span>
 </footer>
+<script src="{{ rel }}static/site.js" defer></script>
 </body>
 </html>

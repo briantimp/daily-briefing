@@ -1,22 +1,18 @@
 {% extends "base.html" %}
 {% block title %}Trends · {{ ed.title }}{% endblock %}
+{% block dateline %}<span>Trends</span><span>{{ ed.topic.split('(')[0] | trim }}</span><span>{% if latest %}As of {{ latest.date | short_date }}{% endif %}</span>{% endblock %}
 {% block body %}
-<section class="hero">
-  <div class="eyebrow">Trends{% if latest %} · as of {{ latest.date | nice_date }}{% endif %}</div>
-  <h1>{{ ed.short }}: what's coming up, and what's fading</h1>
-  <p class="tldr">Counts of independent stories: the last 14 days, the 14 days before, and earlier. Labels:
-  <span class="state new">new</span> <span class="state rising">rising</span> <span class="state back">back</span>
-  <span class="state steady">steady</span> <span class="state cooling">cooling</span> <span class="state quiet">quiet</span></p>
-</section>
+<p class="intro">What’s coming up and what’s fading, counted from independent stories only: the last 14 days, the 14 days before, and earlier. A story copied by several outlets counts once.
+<br><span class="state new">new</span> · <span class="state rising">rising</span> · <span class="state back">back</span> · <span class="state steady">steady</span> · <span class="state cooling">cooling</span> · <span class="state quiet">quiet</span></p>
 <div class="trend-grid">
-{% for kind, label in [('products', 'Products'), ('ideas', 'Ideas'), ('categories', 'Categories')] %}
-  <div class="panel">
-    <h3 class="label">{{ label }}</h3>
+{% for kind, title in [('products', 'Products'), ('ideas', 'Ideas'), ('categories', 'Categories')] %}
+  <div>
+    <h3 class="sh">{{ title }}</h3>
     <table class="trends">
       <thead><tr><th></th><th>14d</th><th>prev</th><th>earlier</th><th></th></tr></thead>
       <tbody>
       {% for r in trends.get(kind, [])[:40] %}
-        <tr><td class="name">{{ r.name }}</td><td>{{ r.recent }}</td><td>{{ r.previous }}</td><td>{{ r.earlier }}</td><td><span class="state {{ r.state }}">{{ r.state }}</span></td></tr>
+        <tr><td class="name">{{ r.name | label if kind == 'categories' else r.name }}</td><td>{{ r.recent }}</td><td>{{ r.previous }}</td><td>{{ r.earlier }}</td><td><span class="state {{ r.state }}">{{ r.state }}</span></td></tr>
       {% else %}
         <tr><td colspan="5" class="hint">Nothing yet.</td></tr>
       {% endfor %}

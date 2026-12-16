@@ -1,0 +1,28 @@
+{# Sidebar blocks that differ between today's page and an archived day. #}
+{% if changing is defined and changing %}
+<div class="talk">
+  <h3 class="sh">What’s changing</h3>
+  <ul class="plain">{% for r in changing[:8] %}<li><span>{{ r.name }}</span><span class="state {{ r.state }}">{{ r.state }}</span></li>{% endfor %}</ul>
+  <a class="more" href="trends.html">All trends →</a>
+</div>
+{% endif %}
+{% if daily is defined and daily %}
+<div>
+  <h3 class="sh">Stories per day · 90 days</h3>
+  <div class="bars" role="img" aria-label="Independent stories per day over the last 90 days">{% for d in daily %}<i style="height: {{ (d.total / peak * 100) | round(1) }}%" title="{{ d.date }}: {{ d.total }}"></i>{% endfor %}</div>
+</div>
+{% endif %}
+{% if earlier is defined and earlier %}
+<div>
+  <h3 class="sh">Earlier editions</h3>
+  <ul class="plain">{% for e in earlier %}<li><a href="briefings/{{ e.date }}.html">{{ e.title }}</a><span class="d">{{ e.date | short_date }}</span></li>{% endfor %}</ul>
+  <a class="more" href="archive.html">The archive →</a>
+</div>
+{% endif %}
+{% if prev is defined %}
+<nav class="pager">
+  {% if prev %}<a href="{{ prev.date }}.html">← {{ prev.date | short_date }}</a>{% else %}<span></span>{% endif %}
+  <a href="{{ rel }}api/{{ ed.id }}/news/{{ b.date }}.json">JSON</a>
+  {% if next %}<a href="{{ next.date }}.html">{{ next.date | short_date }} →</a>{% else %}<a href="../index.html">Today →</a>{% endif %}
+</nav>
+{% endif %}

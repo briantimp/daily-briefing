@@ -40,7 +40,9 @@
       ],
       "headline": "NemesIIS IIS flaw under escalating attack; rotate ASP.NET machine keys",
       "takeaway": "CVE-2026-142748 (CVSS 9.8) was patched December 8 but was exploited within hours, with web shells, miners and RAT deployments seen. Attackers steal ASP.NET machine keys that can keep access after patching, so Microsoft advises patching, compromise investigation and key rotation.",
-      "position": 1
+      "position": 1,
+      "action": "act_now",
+      "due": ""
     },
     {
       "id": "94401b4565181ab6",
@@ -80,7 +82,9 @@
       ],
       "headline": "Hostile Harbor AitM phishing kit hijacks Microsoft 365 accounts via MFA approval",
       "takeaway": "Huntress ties the kit to more than 2,890 successful logins across 265 organizations, with access that can survive password resets. Review session and token revocation processes and push phishing-resistant MFA.",
-      "position": 2
+      "position": 2,
+      "action": "act_now",
+      "due": ""
     },
     {
       "id": "8ef4c29adaa4d574",
@@ -112,7 +116,9 @@
       ],
       "headline": "Exchange Online flaw let SoftSeal phishing pass authentication for 100+ brands",
       "takeaway": "Guardio says the flaw in how Exchange Online Protection handled certain inbound connector setups let spoofed mail pass checks, reaching an estimated 10 million users. Microsoft deployed an emergency fix on December 6; admins should review inbound connector configurations.",
-      "position": 3
+      "position": 3,
+      "action": "none",
+      "due": ""
     },
     {
       "id": "0ea4c10abbc0ecc9",
@@ -148,7 +154,9 @@
       "ideas": [],
       "headline": "Microsoft extends classic Outlook support from 2029 to at least 2035",
       "takeaway": "Classic Outlook support now matches on-premises Exchange Server, and migration guidance no longer pushes new Outlook as the default. Enterprises get more time and can plan the move at their own pace.",
-      "position": 4
+      "position": 4,
+      "action": "none",
+      "due": ""
     },
     {
       "id": "c85d6b2fba6ef58a",
@@ -179,7 +187,9 @@
       "ideas": [],
       "headline": "Office Online Server support ends December 31; Microsoft issues interim security guidance",
       "takeaway": "Organizations still running OOS will lose fixes and support in two weeks. Migrate to Microsoft 365 or another supported platform, using the new guidance only as a stopgap.",
-      "position": 5
+      "position": 5,
+      "action": "deadline",
+      "due": "2026-12-31"
     },
     {
       "id": "a58e7bdec3aad6ea",
@@ -206,7 +216,9 @@
       "ideas": [],
       "headline": "Microsoft fixes Windows Hello sign-in issue from December updates",
       "takeaway": "The known issue causing Windows Hello sign-in problems after the December 2026 security updates is resolved. Check affected devices and apply the fix.",
-      "position": 6
+      "position": 6,
+      "action": "patch",
+      "due": ""
     },
     {
       "id": "0107375c61aaae4b",
@@ -237,7 +249,9 @@
       "ideas": [],
       "headline": "November Windows 11 update causes high CPU and slow sign-ins without TPM",
       "takeaway": "Devices lacking a TPM or using some third-party virtual TPMs, including VDI, may see svchost CPU spikes, slow sign-ins and freezes. Microsoft recommends enabling TPM 2.0 where possible and is still investigating.",
-      "position": 7
+      "position": 7,
+      "action": "patch",
+      "due": ""
     },
     {
       "id": "2d3b1ffa177d0660",
@@ -268,7 +282,9 @@
       "ideas": [],
       "headline": "Windows 11 27H2 will reportedly require UEFI, blocking legacy BIOS bypasses",
       "takeaway": "Microsoft's Secure Boot guidance indicates the next Windows 11 version mandates UEFI, which would end workarounds on legacy BIOS hardware. Audit any BIOS-mode or unsupported devices now.",
-      "position": 8
+      "position": 8,
+      "action": "none",
+      "due": ""
     },
     {
       "id": "47a2fd829abc2f8a",
@@ -300,7 +316,9 @@
       ],
       "headline": "Exchange Server SE CU1 needs new product keys and adds TLS 1.3",
       "takeaway": "CU1 replaces the Exchange 2019 keys accepted during upgrades, enables ECC certificates by default and updates prerequisites. Security updates must be installed separately after upgrading.",
-      "position": 9
+      "position": 9,
+      "action": "patch",
+      "due": ""
     },
     {
       "id": "6f1f5b8de716e212",
@@ -331,7 +349,9 @@
       ],
       "headline": "Mailbird Windows downloads trojanized; company advises reinstalling the OS",
       "takeaway": "Official x64 installers and updates for version 4.38.2 of Mailbird Next carried malware, and a legitimate build shares that version number. Version 4.39.1 removes the malware, but affected users are told to reinstall Windows.",
-      "position": 10
+      "position": 10,
+      "action": "act_now",
+      "due": ""
     },
     {
       "id": "f570bb0cd4cef1ad",
@@ -361,7 +381,9 @@
       "ideas": [],
       "headline": "RandReaper UEFI wiper disguises drive erasure as Windows CHKDSK",
       "takeaway": "The Rust-based wiper was used in a destructive attack on an Israeli company, erasing fixed and removable drives. It shows the rising risk of firmware-level destructive malware.",
-      "position": 11
+      "position": 11,
+      "action": "none",
+      "due": ""
     },
     {
       "id": "2321f88dc6c9666c",
@@ -393,7 +415,9 @@
       ],
       "headline": "Exchange Online adds tenant-wide block on default folder permissions",
       "takeaway": "A new tenant-level option restricts the Default folder permission entry on mailbox folders. It gives admins a way to tighten mailbox sharing.",
-      "position": 12
+      "position": 12,
+      "action": "none",
+      "due": ""
     },
     {
       "id": "a9ff4a93e13679bf",
@@ -425,7 +449,9 @@
       ],
       "headline": "Copilot adds AI provenance markers to Office documents",
       "takeaway": "Message center MC1575972 says provenance information for AI-generated text is rolling out through December 2026, linked to EU AI Act transparency requirements. Detection is less straightforward than Microsoft suggests, so test before relying on it.",
-      "position": 13
+      "position": 13,
+      "action": "none",
+      "due": ""
     },
     {
       "id": "094527ae0af6ab85",
@@ -464,7 +490,9 @@
       "ideas": [],
       "headline": "Company Portal desktop onboarding now works with Autopilot device preparation",
       "takeaway": "The new experience tracks apps and compliance after device preparation completes and tells users when the device is ready. Worth reviewing in Intune as a replacement for the old Account setup phase.",
-      "position": 14
+      "position": 14,
+      "action": "none",
+      "due": ""
     }
   ],
   "all_stories": [
@@ -1444,9 +1472,569 @@
   "podcast": {
     "file": "euc-2026-12-16.mp3",
     "url": "https://github.com/briantimp/daily-briefing/releases/download/euc-2026-12-16/euc-2026-12-16.mp3",
-    "bytes": 5668124,
-    "duration_seconds": 708,
-    "words": 1638
+    "bytes": 6104156,
+    "duration_seconds": 763,
+    "words": 1638,
+    "segments": [
+      {
+        "p": 0,
+        "start": 0.0,
+        "end": 6.47,
+        "text": "Welcome to the Daily Workplace Briefing for Wednesday, the sixteenth of December, 2026."
+      },
+      {
+        "p": 0,
+        "start": 6.59,
+        "end": 17.64,
+        "text": "Today is dominated by active exploitation, with attacks on unpatched IIS servers and on Microsoft 365 identities running side by side."
+      },
+      {
+        "p": 0,
+        "start": 17.77,
+        "end": 28.89,
+        "text": "We also have a long extension for classic Outlook, a hard deadline for Office Online Server, several Windows update headaches, and a handful of useful admin changes."
+      },
+      {
+        "p": 0,
+        "start": 29.01,
+        "end": 30.81,
+        "text": "Let's get started."
+      },
+      {
+        "p": 1,
+        "start": 31.28,
+        "end": 33.43,
+        "text": "First, NemesIIS."
+      },
+      {
+        "p": 1,
+        "start": 33.55,
+        "end": 44.38,
+        "text": "This is tracked as CVE-2026-142748, a critical remote code execution flaw with a CVSS score of nine point eight."
+      },
+      {
+        "p": 1,
+        "start": 44.49,
+        "end": 56.09,
+        "text": "It affects Internet Information Services servers running ASP.NET on the .NET Framework, and an unauthenticated attacker can run code with a specially crafted HTTP request."
+      },
+      {
+        "p": 1,
+        "start": 56.22,
+        "end": 62.87,
+        "text": "Microsoft patched it on December eighth, and attackers began exploiting it within hours of disclosure."
+      },
+      {
+        "p": 1,
+        "start": 62.98,
+        "end": 71.73,
+        "text": "Researchers at watchTowr saw more than five hundred attempts from over fifty unique IP addresses in the first twenty-four hours."
+      },
+      {
+        "p": 1,
+        "start": 71.86,
+        "end": 84.25,
+        "text": "Early activity was about finding vulnerable servers, then attackers moved on to testing command execution and deploying web shells, cryptocurrency miners and remote access malware."
+      },
+      {
+        "p": 1,
+        "start": 84.38,
+        "end": 93.15,
+        "text": "The sting is that attackers are going after ASP.NET machine keys, which can preserve unauthorized access even after a server is patched."
+      },
+      {
+        "p": 1,
+        "start": 93.27,
+        "end": 95.64,
+        "text": "So patching alone is not enough."
+      },
+      {
+        "p": 1,
+        "start": 95.77,
+        "end": 101.81,
+        "text": "Patch, investigate for compromise, and rotate machine keys wherever theft is suspected."
+      },
+      {
+        "p": 2,
+        "start": 102.28,
+        "end": 105.41,
+        "text": "Next, a phishing kit called Hostile Harbor."
+      },
+      {
+        "p": 2,
+        "start": 105.53,
+        "end": 116.11,
+        "text": "Huntress ties it to more than two thousand eight hundred ninety successful logins across two hundred eighty-six identities in two hundred sixty-five organizations."
+      },
+      {
+        "p": 2,
+        "start": 116.22,
+        "end": 123.55,
+        "text": "It is an adversary-in-the-middle kit, meaning it sits between the victim and the real service to intercept the session."
+      },
+      {
+        "p": 2,
+        "start": 123.67,
+        "end": 133.52,
+        "text": "It lures people with messages that appear to come from trusted contacts, opens a Microsoft sign-in app, and quickly enables business email compromise."
+      },
+      {
+        "p": 2,
+        "start": 133.64,
+        "end": 140.94,
+        "text": "Unlike most kits, which hand the stolen session to a human operator, this one can script the takeover itself."
+      },
+      {
+        "p": 2,
+        "start": 141.06,
+        "end": 152.28,
+        "text": "One approved MFA prompt can become a lasting foothold in as little as eighteen seconds, and access can survive password resets and even session revocation."
+      },
+      {
+        "p": 2,
+        "start": 152.41,
+        "end": 155.48,
+        "text": "That makes your response process the key question."
+      },
+      {
+        "p": 2,
+        "start": 155.6,
+        "end": 165.47,
+        "text": "Review how you revoke sessions and tokens, and push phishing-resistant MFA, because a simple approval prompt is exactly what this kit exploits."
+      },
+      {
+        "p": 3,
+        "start": 165.94,
+        "end": 174.07,
+        "text": "Staying with Microsoft 365 identity and mail security, Guardio disclosed a flaw it named SoftSeal."
+      },
+      {
+        "p": 3,
+        "start": 174.19,
+        "end": 188.87,
+        "text": "It let phishing emails impersonating more than one hundred companies, including GitHub, Cisco and Accenture, pass authentication checks, even where those companies had properly configured their defenses against domain spoofing."
+      },
+      {
+        "p": 3,
+        "start": 188.99,
+        "end": 191.38,
+        "text": "The campaign began in October."
+      },
+      {
+        "p": 3,
+        "start": 191.5,
+        "end": 201.91,
+        "text": "Guardio detected more than fifty thousand fraudulent messages through its own monitoring and estimates the campaign reached more than ten million users worldwide."
+      },
+      {
+        "p": 3,
+        "start": 202.03,
+        "end": 219.75,
+        "text": "The flaw lay in how Exchange Online Protection handled messages arriving through certain inbound connector configurations, abusing Enhanced Filtering for Connectors, a feature meant to help identify the original source of mail routed through intermediary servers."
+      },
+      {
+        "p": 3,
+        "start": 219.87,
+        "end": 229.67,
+        "text": "Working from their own Microsoft 365 tenant, the attackers manipulated authentication using falsified sender information."
+      },
+      {
+        "p": 3,
+        "start": 229.79,
+        "end": 239.06,
+        "text": "Guardio reported the problem on November ninth, and Microsoft deployed an emergency fix on December sixth, a day after confirming the issue."
+      },
+      {
+        "p": 3,
+        "start": 239.19,
+        "end": 242.74,
+        "text": "Guardio has seen no further campaign activity since."
+      },
+      {
+        "p": 3,
+        "start": 242.85,
+        "end": 246.93,
+        "text": "Even so, review your inbound connector configurations."
+      },
+      {
+        "p": 4,
+        "start": 247.4,
+        "end": 249.38,
+        "text": "Now some calmer news."
+      },
+      {
+        "p": 4,
+        "start": 249.5,
+        "end": 262.05,
+        "text": "Microsoft is extending support for classic Outlook for Windows from twenty twenty-nine to at least twenty thirty-five, bringing it into line with the support timeline for on-premises Exchange Server."
+      },
+      {
+        "p": 4,
+        "start": 262.17,
+        "end": 267.62,
+        "text": "A new button will also let users launch new Outlook without closing classic Outlook."
+      },
+      {
+        "p": 4,
+        "start": 267.74,
+        "end": 278.54,
+        "text": "Microsoft says it sees strong adoption of new Outlook, including significant growth among enterprise customers, but it is giving enterprises far longer to stay put."
+      },
+      {
+        "p": 4,
+        "start": 278.65,
+        "end": 281.58,
+        "text": "Migration guidance has softened as well."
+      },
+      {
+        "p": 4,
+        "start": 281.7,
+        "end": 293.5,
+        "text": "Microsoft now recommends making new Outlook the default from March twenty twenty-seven, but says it will not automatically migrate users or change your organization's configuration."
+      },
+      {
+        "p": 4,
+        "start": 293.62,
+        "end": 299.72,
+        "text": "An admin center post repeats that it no longer plans to switch customers automatically."
+      },
+      {
+        "p": 4,
+        "start": 299.84,
+        "end": 307.01,
+        "text": "For organizations still missing features in new Outlook, that is real breathing room to plan the move at your own pace."
+      },
+      {
+        "p": 5,
+        "start": 307.49,
+        "end": 315.49,
+        "text": "Less relaxed is the deadline for Office Online Server, whose support ends on December thirty-first, just two weeks away."
+      },
+      {
+        "p": 5,
+        "start": 315.61,
+        "end": 323.38,
+        "text": "After that date there will be no bug fixes and no technical support, leaving you responsible for any problems that emerge."
+      },
+      {
+        "p": 5,
+        "start": 323.5,
+        "end": 335.68,
+        "text": "Office Online Server provides browser-based viewing and editing of Office documents inside on-premises environments, so anything built on it for internal collaboration is affected."
+      },
+      {
+        "p": 5,
+        "start": 335.8,
+        "end": 349.07,
+        "text": "Microsoft has published interim security recommendations for organizations that cannot finish migrating in time, but it is clear that temporary safeguards cannot eliminate the risk of unsupported software."
+      },
+      {
+        "p": 5,
+        "start": 349.19,
+        "end": 357.46,
+        "text": "Evaluate Microsoft 365 or another supported platform, and treat the new guidance strictly as a stopgap."
+      },
+      {
+        "p": 6,
+        "start": 357.94,
+        "end": 359.99,
+        "text": "On to Windows updates."
+      },
+      {
+        "p": 6,
+        "start": 360.11,
+        "end": 369.83,
+        "text": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after the December twenty twenty-six security updates were installed."
+      },
+      {
+        "p": 6,
+        "start": 369.95,
+        "end": 379.68,
+        "text": "If you saw affected devices in your fleet, check them and apply the fix, and confirm that users can sign in with their usual Windows Hello method again."
+      },
+      {
+        "p": 7,
+        "start": 380.14,
+        "end": 383.42,
+        "text": "A separate issue dates from November's update."
+      },
+      {
+        "p": 7,
+        "start": 383.54,
+        "end": 397.96,
+        "text": "Microsoft is investigating high CPU usage, slow sign-ins and freezes on some Windows 11 devices that lack a Trusted Platform Module or use certain third-party virtual TPM configurations."
+      },
+      {
+        "p": 7,
+        "start": 398.08,
+        "end": 416.06,
+        "text": "The Windows Service Host process, svchost, may show high CPU in Task Manager, and Event Viewer may log repeated KeyPreGenTask failures with error codes zero x eight zero zero nine zero zero one zero or zero x eight zero zero nine zero zero three zero."
+      },
+      {
+        "p": 7,
+        "start": 416.18,
+        "end": 420.65,
+        "text": "Virtual desktop infrastructure environments can be affected too."
+      },
+      {
+        "p": 7,
+        "start": 420.77,
+        "end": 430.43,
+        "text": "Windows 11 requires TPM 2.0, though workarounds allow installation without it, and Microsoft has not yet explained the underlying fault."
+      },
+      {
+        "p": 7,
+        "start": 430.55,
+        "end": 434.32,
+        "text": "It recommends enabling TPM 2.0 where available."
+      },
+      {
+        "p": 7,
+        "start": 434.44,
+        "end": 440.56,
+        "text": "Otherwise, you can apply a Known Issue Rollback through a configured Group Policy and then restart."
+      },
+      {
+        "p": 7,
+        "start": 440.69,
+        "end": 445.46,
+        "text": "Hotpatched devices need additional steps before the rollback can apply."
+      },
+      {
+        "p": 8,
+        "start": 445.93,
+        "end": 456.06,
+        "text": "Related to hardware requirements, Microsoft has reportedly admitted that the next Windows 11 version, twenty-seven H two, will mandate UEFI."
+      },
+      {
+        "p": 8,
+        "start": 456.18,
+        "end": 464.07,
+        "text": "Microsoft recently listed Windows twenty-seven H two in its Secure Boot guidance, then quietly removed the reference."
+      },
+      {
+        "p": 8,
+        "start": 464.19,
+        "end": 475.3,
+        "text": "Windows 11 has always officially required UEFI, but tools like Rufus and a simple registry change let people bypass the checks and boot on legacy BIOS."
+      },
+      {
+        "p": 8,
+        "start": 475.42,
+        "end": 485.31,
+        "text": "The change would effectively block those bypasses, so hardware without UEFI could remain stuck on Windows 10 or older Windows 11 releases."
+      },
+      {
+        "p": 8,
+        "start": 485.44,
+        "end": 493.76,
+        "text": "Start auditing now for devices running in BIOS mode or relying on unsupported workarounds, so you know what will need replacing."
+      },
+      {
+        "p": 9,
+        "start": 494.23,
+        "end": 500.56,
+        "text": "For Exchange admins, Cumulative Update 1 for Exchange Server Subscription Edition is out."
+      },
+      {
+        "p": 9,
+        "start": 500.68,
+        "end": 504.05,
+        "text": "The biggest change is a new product key requirement."
+      },
+      {
+        "p": 9,
+        "start": 504.17,
+        "end": 515.45,
+        "text": "Exchange Subscription Edition previously accepted Exchange Server 2019 keys to simplify in-place upgrades, and starting with this update that no longer works."
+      },
+      {
+        "p": 9,
+        "start": 515.57,
+        "end": 524.44,
+        "text": "The update expands TLS one point three support, enables ECC certificates by default, and updates software prerequisites."
+      },
+      {
+        "p": 9,
+        "start": 524.56,
+        "end": 535.49,
+        "text": "It includes customer-reported fixes and security improvements delivered through October, but you must install the latest security update separately to be fully protected."
+      },
+      {
+        "p": 9,
+        "start": 535.61,
+        "end": 540.4,
+        "text": "After upgrading, verify licensing, prerequisites and server health."
+      },
+      {
+        "p": 10,
+        "start": 540.88,
+        "end": 543.0,
+        "text": "A supply chain warning now."
+      },
+      {
+        "p": 10,
+        "start": 543.12,
+        "end": 557.52,
+        "text": "Mailbird says its Windows x64 installation and update packages for version four point three eight point two of Mailbird Next were modified to include malware, both in official downloads and in-app updates."
+      },
+      {
+        "p": 10,
+        "start": 557.64,
+        "end": 564.54,
+        "text": "Legitimate builds carry the same version number, so running that version does not prove a machine is infected."
+      },
+      {
+        "p": 10,
+        "start": 564.66,
+        "end": 570.99,
+        "text": "Mailbird says it has notified potentially affected customers but has not said how many there are."
+      },
+      {
+        "p": 10,
+        "start": 571.11,
+        "end": 580.58,
+        "text": "Version four point three nine point one automatically checks for and removes the malware and shows an in-app security alert if it finds anything."
+      },
+      {
+        "p": 10,
+        "start": 580.7,
+        "end": 589.62,
+        "text": "Because removal does not rule out other changes by the attackers, Mailbird recommends a clean Windows installation for infected machines."
+      },
+      {
+        "p": 10,
+        "start": 589.75,
+        "end": 592.52,
+        "text": "Mac and mobile users were not affected."
+      },
+      {
+        "p": 11,
+        "start": 592.99,
+        "end": 603.64,
+        "text": "Another reminder of firmware-level risk: a Rust-based UEFI wiper called RandReaper was used in a destructive attack against an Israeli company."
+      },
+      {
+        "p": 11,
+        "start": 603.76,
+        "end": 613.61,
+        "text": "It is designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation."
+      },
+      {
+        "p": 11,
+        "start": 613.73,
+        "end": 617.65,
+        "text": "Disk checks are routine, so users may not react to one."
+      },
+      {
+        "p": 11,
+        "start": 617.77,
+        "end": 627.0,
+        "text": "It is a useful prompt to think about firmware protections, Secure Boot posture and recovery plans that assume a device may need to be rebuilt."
+      },
+      {
+        "p": 12,
+        "start": 627.47,
+        "end": 629.85,
+        "text": "Now to some admin improvements."
+      },
+      {
+        "p": 12,
+        "start": 629.97,
+        "end": 640.97,
+        "text": "Exchange Online has a new tenant-wide option to restrict the Default permission entry on mailbox folders, giving administrators another way to tighten mailbox sharing."
+      },
+      {
+        "p": 12,
+        "start": 641.09,
+        "end": 644.71,
+        "text": "Each folder carries Default and Anonymous entries."
+      },
+      {
+        "p": 12,
+        "start": 644.83,
+        "end": 652.9,
+        "text": "Exchange Online does not appear to use Anonymous, which applies to unauthenticated callers, so it is best left at None."
+      },
+      {
+        "p": 12,
+        "start": 653.02,
+        "end": 660.75,
+        "text": "You can check it with the Get-ExoMailboxFolderPermission cmdlet and reset it with Set-MailboxFolderPermission."
+      },
+      {
+        "p": 13,
+        "start": 661.22,
+        "end": 671.02,
+        "text": "Copilot is also adding provenance markers to Office documents, according to message center post MC1575972."
+      },
+      {
+        "p": 13,
+        "start": 671.14,
+        "end": 675.47,
+        "text": "Deployment began in mid-November and should finish in December."
+      },
+      {
+        "p": 13,
+        "start": 675.59,
+        "end": 681.78,
+        "text": "Microsoft points to transparency requirements in Article 50 of the EU AI Act."
+      },
+      {
+        "p": 13,
+        "start": 681.9,
+        "end": 702.96,
+        "text": "It uses three mechanisms: C2PA Content Credentials, digitally signed metadata identifying files generated by Copilot; Office provenance markers, metadata inserted into Word, Excel and PowerPoint documents when AI creates or modifies content; and invisible watermarks in AI-generated text."
+      },
+      {
+        "p": 13,
+        "start": 703.08,
+        "end": 715.52,
+        "text": "Testing across Office, Word for iOS and Word for macOS shows detection is not as simple as Microsoft might hope, so test in your own environment before relying on it for compliance."
+      },
+      {
+        "p": 14,
+        "start": 716.0,
+        "end": 723.2,
+        "text": "Finally, Company Portal's new desktop onboarding experience now works with Autopilot device preparation."
+      },
+      {
+        "p": 14,
+        "start": 723.32,
+        "end": 733.47,
+        "text": "Autopilot device preparation has no Account setup phase, so once it finishes, users go straight to the desktop, often unsure what is still installing."
+      },
+      {
+        "p": 14,
+        "start": 733.59,
+        "end": 740.86,
+        "text": "The new experience opens Company Portal, tracks apps and compliance, and tells users when the device is ready."
+      },
+      {
+        "p": 14,
+        "start": 740.98,
+        "end": 747.61,
+        "text": "It is configured in Intune, and it is worth reviewing as a replacement for the old Account setup phase."
+      },
+      {
+        "p": 15,
+        "start": 748.08,
+        "end": 750.23,
+        "text": "That's the briefing for today."
+      },
+      {
+        "p": 15,
+        "start": 750.35,
+        "end": 759.35,
+        "text": "Patch and rotate keys on IIS, tighten your identity defenses, and mark that December thirty-first date for Office Online Server."
+      },
+      {
+        "p": 15,
+        "start": 759.47,
+        "end": 762.47,
+        "text": "Thanks for listening, and I'll be back tomorrow."
+      }
+    ]
   },
   "script": "Welcome to the Daily Workplace Briefing for Wednesday, the sixteenth of December, 2026. Today is dominated by active exploitation, with attacks on unpatched IIS servers and on Microsoft 365 identities running side by side. We also have a long extension for classic Outlook, a hard deadline for Office Online Server, several Windows update headaches, and a handful of useful admin changes. Let's get started.\n\nFirst, NemesIIS. This is tracked as CVE-2026-142748, a critical remote code execution flaw with a CVSS score of nine point eight. It affects Internet Information Services servers running ASP.NET on the .NET Framework, and an unauthenticated attacker can run code with a specially crafted HTTP request. Microsoft patched it on December eighth, and attackers began exploiting it within hours of disclosure. Researchers at watchTowr saw more than five hundred attempts from over fifty unique IP addresses in the first twenty-four hours. Early activity was about finding vulnerable servers, then attackers moved on to testing command execution and deploying web shells, cryptocurrency miners and remote access malware. The sting is that attackers are going after ASP.NET machine keys, which can preserve unauthorized access even after a server is patched. So patching alone is not enough. Patch, investigate for compromise, and rotate machine keys wherever theft is suspected.\n\nNext, a phishing kit called Hostile Harbor. Huntress ties it to more than two thousand eight hundred ninety successful logins across two hundred eighty-six identities in two hundred sixty-five organizations. It is an adversary-in-the-middle kit, meaning it sits between the victim and the real service to intercept the session. It lures people with messages that appear to come from trusted contacts, opens a Microsoft sign-in app, and quickly enables business email compromise. Unlike most kits, which hand the stolen session to a human operator, this one can script the takeover itself. One approved MFA prompt can become a lasting foothold in as little as eighteen seconds, and access can survive password resets and even session revocation. That makes your response process the key question. Review how you revoke sessions and tokens, and push phishing-resistant MFA, because a simple approval prompt is exactly what this kit exploits.\n\nStaying with Microsoft 365 identity and mail security, Guardio disclosed a flaw it named SoftSeal. It let phishing emails impersonating more than one hundred companies, including GitHub, Cisco and Accenture, pass authentication checks, even where those companies had properly configured their defenses against domain spoofing. The campaign began in October. Guardio detected more than fifty thousand fraudulent messages through its own monitoring and estimates the campaign reached more than ten million users worldwide. The flaw lay in how Exchange Online Protection handled messages arriving through certain inbound connector configurations, abusing Enhanced Filtering for Connectors, a feature meant to help identify the original source of mail routed through intermediary servers. Working from their own Microsoft 365 tenant, the attackers manipulated authentication using falsified sender information. Guardio reported the problem on November ninth, and Microsoft deployed an emergency fix on December sixth, a day after confirming the issue. Guardio has seen no further campaign activity since. Even so, review your inbound connector configurations.\n\nNow some calmer news. Microsoft is extending support for classic Outlook for Windows from twenty twenty-nine to at least twenty thirty-five, bringing it into line with the support timeline for on-premises Exchange Server. A new button will also let users launch new Outlook without closing classic Outlook. Microsoft says it sees strong adoption of new Outlook, including significant growth among enterprise customers, but it is giving enterprises far longer to stay put. Migration guidance has softened as well. Microsoft now recommends making new Outlook the default from March twenty twenty-seven, but says it will not automatically migrate users or change your organization's configuration. An admin center post repeats that it no longer plans to switch customers automatically. For organizations still missing features in new Outlook, that is real breathing room to plan the move at your own pace.\n\nLess relaxed is the deadline for Office Online Server, whose support ends on December thirty-first, just two weeks away. After that date there will be no bug fixes and no technical support, leaving you responsible for any problems that emerge. Office Online Server provides browser-based viewing and editing of Office documents inside on-premises environments, so anything built on it for internal collaboration is affected. Microsoft has published interim security recommendations for organizations that cannot finish migrating in time, but it is clear that temporary safeguards cannot eliminate the risk of unsupported software. Evaluate Microsoft 365 or another supported platform, and treat the new guidance strictly as a stopgap.\n\nOn to Windows updates. Microsoft has resolved a known issue that caused Windows Hello sign-in problems after the December twenty twenty-six security updates were installed. If you saw affected devices in your fleet, check them and apply the fix, and confirm that users can sign in with their usual Windows Hello method again.\n\nA separate issue dates from November's update. Microsoft is investigating high CPU usage, slow sign-ins and freezes on some Windows 11 devices that lack a Trusted Platform Module or use certain third-party virtual TPM configurations. The Windows Service Host process, svchost, may show high CPU in Task Manager, and Event Viewer may log repeated KeyPreGenTask failures with error codes zero x eight zero zero nine zero zero one zero or zero x eight zero zero nine zero zero three zero. Virtual desktop infrastructure environments can be affected too. Windows 11 requires TPM 2.0, though workarounds allow installation without it, and Microsoft has not yet explained the underlying fault. It recommends enabling TPM 2.0 where available. Otherwise, you can apply a Known Issue Rollback through a configured Group Policy and then restart. Hotpatched devices need additional steps before the rollback can apply.\n\nRelated to hardware requirements, Microsoft has reportedly admitted that the next Windows 11 version, twenty-seven H two, will mandate UEFI. Microsoft recently listed Windows twenty-seven H two in its Secure Boot guidance, then quietly removed the reference. Windows 11 has always officially required UEFI, but tools like Rufus and a simple registry change let people bypass the checks and boot on legacy BIOS. The change would effectively block those bypasses, so hardware without UEFI could remain stuck on Windows 10 or older Windows 11 releases. Start auditing now for devices running in BIOS mode or relying on unsupported workarounds, so you know what will need replacing.\n\nFor Exchange admins, Cumulative Update 1 for Exchange Server Subscription Edition is out. The biggest change is a new product key requirement. Exchange Subscription Edition previously accepted Exchange Server 2019 keys to simplify in-place upgrades, and starting with this update that no longer works. The update expands TLS one point three support, enables ECC certificates by default, and updates software prerequisites. It includes customer-reported fixes and security improvements delivered through October, but you must install the latest security update separately to be fully protected. After upgrading, verify licensing, prerequisites and server health.\n\nA supply chain warning now. Mailbird says its Windows x64 installation and update packages for version four point three eight point two of Mailbird Next were modified to include malware, both in official downloads and in-app updates. Legitimate builds carry the same version number, so running that version does not prove a machine is infected. Mailbird says it has notified potentially affected customers but has not said how many there are. Version four point three nine point one automatically checks for and removes the malware and shows an in-app security alert if it finds anything. Because removal does not rule out other changes by the attackers, Mailbird recommends a clean Windows installation for infected machines. Mac and mobile users were not affected.\n\nAnother reminder of firmware-level risk: a Rust-based UEFI wiper called RandReaper was used in a destructive attack against an Israeli company. It is designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. Disk checks are routine, so users may not react to one. It is a useful prompt to think about firmware protections, Secure Boot posture and recovery plans that assume a device may need to be rebuilt.\n\nNow to some admin improvements. Exchange Online has a new tenant-wide option to restrict the Default permission entry on mailbox folders, giving administrators another way to tighten mailbox sharing. Each folder carries Default and Anonymous entries. Exchange Online does not appear to use Anonymous, which applies to unauthenticated callers, so it is best left at None. You can check it with the Get-ExoMailboxFolderPermission cmdlet and reset it with Set-MailboxFolderPermission.\n\nCopilot is also adding provenance markers to Office documents, according to message center post MC1575972. Deployment began in mid-November and should finish in December. Microsoft points to transparency requirements in Article 50 of the EU AI Act. It uses three mechanisms: C2PA Content Credentials, digitally signed metadata identifying files generated by Copilot; Office provenance markers, metadata inserted into Word, Excel and PowerPoint documents when AI creates or modifies content; and invisible watermarks in AI-generated text. Testing across Office, Word for iOS and Word for macOS shows detection is not as simple as Microsoft might hope, so test in your own environment before relying on it for compliance.\n\nFinally, Company Portal's new desktop onboarding experience now works with Autopilot device preparation. Autopilot device preparation has no Account setup phase, so once it finishes, users go straight to the desktop, often unsure what is still installing. The new experience opens Company Portal, tracks apps and compliance, and tells users when the device is ready. It is configured in Intune, and it is worth reviewing as a replacement for the old Account setup phase.\n\nThat's the briefing for today. Patch and rotate keys on IIS, tighten your identity defenses, and mark that December thirty-first date for Office Online Server. Thanks for listening, and I'll be back tomorrow."
 }

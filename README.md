@@ -13,6 +13,8 @@ Each morning, each edition gathers its sources, skips anything it reported befor
 2. **Podcast**: a spoken episode (Claude writes the script, Kokoro TTS reads it), with an RSS feed and cover per edition
 3. **Site and API**: one site with a section per edition, plus trends and JSON endpoints, on GitHub Pages
 
+The site has an editorial, newspaper-style design: each edition gets its own masthead and ink colour (`ink` in `config.yaml`). The editor marks stories that need action (*Act now*, *Deadline* with its date, *Patch*); those get a badge and appear under "On your desk". Every story has a "Listen from 5:07" link that starts the episode at that story.
+
 ```
 sources ─▶ gather ─▶ memory ─▶ tag (Claude) ─▶ coverage ─▶ briefing (Claude) ─▶ script (Claude) ─▶ audio
  RSS/HTML/JSON       never        categories,    independent /                                    │
@@ -59,7 +61,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m briefing run --edition euc --skip-audio --skip-email
 ```
 
-Without `--edition`, every edition runs. `--offline` makes no Claude calls and fills in placeholder text, which is useful for testing feeds and the site. For a real run, sign in with `ant auth login` or set `ANTHROPIC_API_KEY`. Other flags: `--date YYYY-MM-DD`, and `--force` to redo a day that already has a briefing. `python -m briefing site` rebuilds `out/site` from `data/` alone.
+Without `--edition`, every edition runs. `--offline` makes no Claude calls and fills in placeholder text, which is useful for testing feeds and the site. For a real run, sign in with `ant auth login` or set `ANTHROPIC_API_KEY`. Other flags: `--date YYYY-MM-DD`, and `--force` to redo a day that already has a briefing. `python -m briefing site` rebuilds `out/site` from `data/` alone. To look at it, run `python tools/serve.py` and open http://localhost:8765/site/index.html (this server supports seeking in the audio; `python -m http.server` doesn't).
 
 ## Adding or changing an edition
 
@@ -70,6 +72,7 @@ Copy an edition block in `config.yaml` under a new id and change:
 - **`sources`:** grouped by section. Each section needs a title under `briefing.sections` and a memory window under `memory`.
 - **`categories`:** the tags Claude can use.
 - **`podcast`:** title, description and length.
+- **`ink`:** the edition's accent colour on the site.
 
 Then add an `EMAIL_TO_<ID>` variable to the workflow if the edition needs its own recipients, and run `python tools/make_cover.py` to draw its cover.
 
@@ -79,6 +82,7 @@ Source types: `rss` (optional `keywords` and `exclude_keywords`, matched against
 
 - **Length:** `podcast.target_minutes` per edition. Claude writes about 150 words per minute, which matches how fast the Kokoro voice reads, so 12 gives roughly 11–12 minutes. If a script comes back under 85% of the target, Claude is asked once to expand it.
 - **Voice:** `podcast.voice` (default `af_heart`; any Kokoro voice id works). An edition can set its own.
+- **Chapters:** the recorder stores when each sentence is spoken. The script has one paragraph per story, so the site can link every story to its moment in the episode.
 - **Re-record an episode** for a briefing that's already stored: `python -m briefing podcast --edition euc --date YYYY-MM-DD`. Add `--reuse-script` to re-record the saved script without calling Claude.
 - **Covers:** `briefing/static/cover-<edition>.jpg`. To regenerate them, run `pip install pillow && python tools/make_cover.py`.
 - **Listing in Apple Podcasts or Spotify:** each edition is its own podcast, at `https://<user>.github.io/<repo>/<edition>/feed.xml`. Let the workflow publish at least one episode, then submit each feed once in Apple Podcasts Connect and Spotify for Creators. Other apps (Overcast, Pocket Casts) take the feed URL directly.

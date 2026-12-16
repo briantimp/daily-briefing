@@ -1,12 +1,13 @@
 {% extends "base.html" %}
 {% block title %}Archive · {{ ed.title }}{% endblock %}
+{% block dateline %}<span>The archive</span><span>{{ ed.topic.split('(')[0] | trim }}</span><span>{{ briefings | length }} edition{{ "s" if briefings | length != 1 }}</span>{% endblock %}
 {% block body %}
-<div class="narrow">
-  <section class="hero"><div class="eyebrow">Archive</div><h1>Every briefing</h1></section>
-  <ul class="archive">
-    {% for b in briefings %}
-    <li><a href="briefings/{{ b.date }}.html"><span class="d">{{ b.date | nice_date }}</span><span class="t">{{ b.title }}</span><span class="n">{{ b.stories | length }} stories{% if b.podcast %} · {{ b.podcast.duration_seconds | minutes }}{% endif %}</span></a></li>
-    {% endfor %}
-  </ul>
-</div>
+<ul class="archive">
+  {% for b in briefings %}
+  {% set acts = b.stories | selectattr('action', 'in', ['act_now', 'deadline', 'patch']) | list | length %}
+  <li><a href="briefings/{{ b.date }}.html"><span class="d">{{ b.date | long_date }}</span><span class="t">{{ b.title }}<small>{{ b.tldr }}</small></span><span class="n">No. {{ b.issue_no }} · {{ b.stories | length }} stories{% if b.podcast %} · {{ b.podcast.duration_seconds | minutes }}{% endif %}{% if acts %} · {{ acts }} to act on{% endif %}</span></a></li>
+  {% else %}
+  <li class="hint">No editions yet.</li>
+  {% endfor %}
+</ul>
 {% endblock %}

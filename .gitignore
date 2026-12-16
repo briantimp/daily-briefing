@@ -3,3 +3,7 @@ out/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Design previews (local only)
+previews/
+tools/build_previews.py

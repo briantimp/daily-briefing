@@ -1,0 +1,31 @@
+{# Shared pieces of the editorial design. #}
+
+{% macro nameplate(title) -%}
+{% set words = title.split(' ') %}<h1>{{ words[:-1] | join(' ') }} <em>{{ words[-1] }}</em></h1>
+{%- endmacro %}
+
+{% macro kick(s) -%}
+<div class="kicker">{% if s.action and s.action != 'none' %}<span class="flagged f-{{ s.action }}">{{ s | action }}</span>{% endif %}<span>{{ (s.tags[0] if s.tags else s.group) | label }}</span></div>
+{%- endmacro %}
+
+{% macro src(s, b, box) -%}
+{% set ch = b.chapters | selectattr('story_id', 'equalto', s.id) | first %}
+<div class="src"><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.source_name }}</a>{% if ch %}<button class="lis" data-for="{{ box }}" data-seek="{{ ch.start }}">▶ Listen from {{ ch.start | mmss }}</button>{% endif %}</div>
+{%- endmacro %}
+
+{% macro listen(b, ed, rel, box, feeds=False) -%}
+{% if b.podcast %}
+<div class="listen" id="{{ box }}" data-dur="{{ b.podcast.duration_seconds }}" data-chapters='{{ b.chapters | tojson }}'>
+  <img src="{{ rel }}static/cover-{{ ed.id }}.jpg" alt="">
+  <div class="lt">Listen to the briefing<small>{{ b.podcast.duration_seconds | minutes }}{% if b.chapters %} · {{ b.chapters | length }} chapters{% endif %}</small></div>
+  <div class="row">
+    <button class="pp" aria-label="Play or pause"><svg viewBox="0 0 24 24" fill="currentColor"><path class="ic" d="M7 4.5v15l13-7.5z"/></svg></button>
+    <div class="track"><i></i>{% for c in b.chapters[1:] %}<b style="left: {{ (c.start / b.podcast.duration_seconds * 100) | round(3) }}%"></b>{% endfor %}</div>
+    <span class="tm"><span class="cur">0:00</span> / {{ b.podcast.duration_seconds | mmss }}</span>
+  </div>
+  {% if b.chapters %}<div class="now">{{ b.chapters[0].title }}</div>{% endif %}
+  {% if feeds %}<div class="feeds"><a href="{{ rel }}{{ ed.id }}/feed.xml">Podcast RSS</a><a href="{{ local(b.podcast.url, rel) }}" download>Download MP3</a></div>{% endif %}
+  <audio preload="none" src="{{ local(b.podcast.url, rel) }}"></audio>
+</div>
+{% endif %}
+{%- endmacro %}

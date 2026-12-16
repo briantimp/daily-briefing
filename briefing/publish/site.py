@@ -8,6 +8,7 @@ from typing import Any
 
 from .. import analyse
 from ..common import OUT, load_briefings, log, write_json
+from .chapters import chapters
 from .render import env
 
 STATIC = OUT.parent / "briefing" / "static"
@@ -18,7 +19,11 @@ def _public(b: dict[str, Any], full: bool = False) -> dict[str, Any]:
     pod = dict(b["podcast"]) if b.get("podcast") else None
     if pod:
         pod.pop("file", None)
+        if not full:
+            pod.pop("segments", None)
     out = {k: b.get(k) for k in ("edition", "date", "title", "tldr", "sections", "generated_at")}
+    if full and b.get("chapters"):
+        out["chapters"] = b["chapters"]
     out["stories"] = b["stories"]
     out["podcast"] = pod
     if full:
@@ -75,11 +80,15 @@ def build(cfg: dict[str, Any]) -> None:
         eid = ed["id"]
         briefings = load_briefings(eid)
         total += len(briefings)
+        for i, b in enumerate(briefings):
+            b["chapters"] = chapters(b)
+            b["issue_no"] = len(briefings) - i
         latest = briefings[0] if briefings else None
         overview.append({"ed": ed, "b": latest})
         trends = analyse.compute_trends(briefings[:120], latest["date"]) if latest else {}
         daily = _daily_counts(briefings, latest["date"]) if latest else []
-        common = dict(ed=ed, sections=ed["briefing"]["sections"])
+        common = dict(ed=ed, sections=ed["briefing"]["sections"],
+                      source_count=sum(len(v) for v in ed["sources"].values()))
 
         page(f"{eid}/index.html", "index.html", **common, b=latest, earlier=briefings[1:8],
              changing=_changing(trends), daily=daily, peak=max([d["total"] for d in daily] + [1]), page_name="today")

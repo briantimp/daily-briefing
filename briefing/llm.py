@@ -128,8 +128,10 @@ BRIEF_SCHEMA = {
                 "id": {"type": "string"},
                 "headline": {"type": "string"},
                 "takeaway": {"type": "string"},
+                "action": {"type": "string", "enum": ["act_now", "deadline", "patch", "none"]},
+                "due": {"type": "string"},
             },
-            "required": ["id", "headline", "takeaway"], "additionalProperties": False,
+            "required": ["id", "headline", "takeaway", "action", "due"], "additionalProperties": False,
         }},
     },
     "required": ["title", "tldr", "stories"], "additionalProperties": False,
@@ -145,7 +147,14 @@ def write_briefing(cfg: dict[str, Any], ed: dict[str, Any], stories: list[Story]
         + f"Pick the up to {n} most significant stories (skip fluff, listicles and minor updates), "
         "ordered most important first. For each: a plain, specific headline (max 12 words, no clickbait) and a "
         "takeaway of 1-2 sentences saying what happened and why it matters. Only use facts present in the "
-        "story; don't invent numbers. Also write a short title for the day (max 8 words) and a TL;DR of 2-3 "
+        "story; don't invent numbers.\n"
+        "Mark what each story asks of the reader in `action`: 'act_now' when they should act today (an "
+        "actively exploited vulnerability, an emergency fix, an incident that may affect their environment); "
+        "'deadline' for a dated retirement, end of support, licensing or policy change they must prepare for; "
+        "'patch' for an update, fix or known issue they should deploy or check; otherwise 'none'. Most stories "
+        "are 'none'. For 'deadline', put the date in `due` as YYYY-MM-DD when the story gives it, else leave it "
+        "empty; leave `due` empty for other actions.\n"
+        "Also write a short title for the day (max 8 words) and a TL;DR of 2-3 "
         "sentences that names the day's main threads."
     )
     prompt = (f"Date: {day}\n\n<stories>\n" + "\n".join(_story_block(s) for s in stories) + "\n</stories>")

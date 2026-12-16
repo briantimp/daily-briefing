@@ -45,6 +45,7 @@ editions:
   ai:
     title: "Daily AI Briefing"
     short: "AI"
+    ink: "#9c2b1e"          # the edition's accent colour on the site
     tagline: "What changed in AI today, read and spoken."
     topic: "AI"
     audience: "engineers and technical leaders"
@@ -81,6 +82,7 @@ editions:
   euc:
     title: "Daily Workplace Briefing"
     short: "EUC"
+    ink: "#1d3f8f"
     tagline: "End User Computing and Modern Workplace: what changed today, read and spoken."
     topic: "End User Computing and Modern Workplace (Windows, Microsoft 365, Intune, identity, virtual desktops, Apple and ChromeOS management)"
     audience: "IT administrators, endpoint engineers and modern workplace consultants"

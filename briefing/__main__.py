@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import logging
 import sys
 from datetime import datetime, timezone
@@ -92,6 +93,8 @@ def run(cfg: dict[str, Any], ed: dict[str, Any], args: argparse.Namespace) -> No
         if not s:
             continue  # model returned an unknown id; skip it
         s.headline, s.takeaway, s.position = item["headline"], item["takeaway"], pos
+        s.action = item.get("action", "none")
+        s.due = item.get("due", "") if re.fullmatch(r"\d{4}-\d{2}-\d{2}", item.get("due", "")) else ""
         selected.append(s)
     order = list(ed["briefing"]["sections"])
     selected.sort(key=lambda s: (order.index(s.group) if s.group in order else 99, s.position))

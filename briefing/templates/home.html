@@ -1,36 +1,25 @@
 {% extends "base.html" %}
+{% block mastclass %}mast-big{% endblock %}
+{% block dateline %}{% set latest = overview | map(attribute='b') | select | map(attribute='date') | max %}<span>{{ latest | long_date if latest else '' }}</span><span>{{ site.tagline }}</span><span>{{ editions | length }} editions</span>{% endblock %}
 {% block body %}
-<section class="hero">
-  <div class="eyebrow">{{ site.title }}</div>
-  <h1>{{ site.tagline }}</h1>
-</section>
-<div class="edition-grid">
+<section class="fronts">
 {% for o in overview %}
   {% set x = o.ed %}{% set b = o.b %}
-  <article class="panel edition-card">
-    <div class="edition-head">
-      <img src="static/cover-{{ x.id }}.jpg" alt="" width="72" height="72">
-      <div>
-        <div class="label">{{ x.short }}{% if b %} · {{ b.date | nice_date }}{% endif %}</div>
-        <h2><a href="{{ x.id }}/index.html">{{ x.title }}</a></h2>
-      </div>
-    </div>
+  <article class="ed-front" style="--ed: {{ x.ink }}">
+    <div class="kicker"><span>{{ x.title }}</span>{% if b %}<span style="color: var(--muted)">{{ b.date | short_date }}</span>{% endif %}</div>
     {% if b %}
-    <h3 class="day-title"><a href="{{ x.id }}/index.html">{{ b.title }}</a></h3>
-    <p class="tldr small">{{ b.tldr }}</p>
-    {% if b.podcast %}<audio controls preload="none" src="{{ local(b.podcast.url, rel) }}"></audio>{% endif %}
-    <ul class="mini">
-      {% for s in (b.stories | sort(attribute='position'))[:4] %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.headline }}</a></li>{% endfor %}
-    </ul>
-    <div class="edition-links">
-      <a href="{{ x.id }}/index.html">Full briefing →</a>
-      <a href="{{ x.id }}/trends.html">Trends</a>
-      <a href="{{ x.id }}/feed.xml">Podcast RSS</a>
-    </div>
+    <h2><a href="{{ x.id }}/index.html">{{ b.title }}</a></h2>
+    <p class="standfirst">{{ b.tldr }}</p>
+    {{ m.listen(b, x, rel, 'listen-' ~ x.id) }}
+    <ol class="heads">
+      {% for s in (b.stories | sort(attribute='position'))[:5] %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{% if s.action and s.action != 'none' %}<span class="flagged f-{{ s.action }}">{{ s | action }}</span>{% endif %}{{ s.headline }}</a></li>{% endfor %}
+    </ol>
+    <div class="ed-links"><a href="{{ x.id }}/index.html">Read the full edition →</a><a href="{{ x.id }}/trends.html">Trends</a><a href="{{ x.id }}/feed.xml">Podcast RSS</a></div>
     {% else %}
-    <p class="hint">The first briefing appears after the next morning run.</p>
+    <h2><a href="{{ x.id }}/index.html">{{ x.title }}</a></h2>
+    <p class="hint">The first edition appears after the next morning run.</p>
     {% endif %}
   </article>
 {% endfor %}
-</div>
+</section>
 {% endblock %}

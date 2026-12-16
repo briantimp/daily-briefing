@@ -28,6 +28,7 @@ def load_config(path: Path | None = None) -> dict[str, Any]:
         ed["id"] = eid
         ed.setdefault("podcast", {}).setdefault("voice", cfg["podcast"]["voice"])
         ed.setdefault("editor_notes", "")
+        ed.setdefault("ink", "#1d3f8f")
     return cfg
 
 
@@ -74,6 +75,8 @@ class Story:
     headline: str = ""
     takeaway: str = ""
     position: int | None = None
+    action: str = "none"   # act_now | deadline | patch | none (set by the editor)
+    due: str = ""          # YYYY-MM-DD for a deadline, when the story gives one
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

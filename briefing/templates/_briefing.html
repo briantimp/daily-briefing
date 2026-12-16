@@ -1,34 +1,63 @@
-{# Renders one briefing `b`. #}
-<section class="hero">
-  <div class="eyebrow">{{ b.date | nice_date }}</div>
-  <h1>{{ b.title }}</h1>
-  <p class="tldr"><span class="label">TL;DR</span> {{ b.tldr }}</p>
-  {% if b.podcast %}
-  <div class="player">
-    <span class="label">Listen · {{ b.podcast.duration_seconds | minutes }}</span>
-    <audio controls preload="none" src="{{ local(b.podcast.url, rel) }}"></audio>
-  </div>
-  {% endif %}
+{# One briefing `b` in the editorial layout. The sidebar comes from _side.html. #}
+{% set stories = b.stories | sort(attribute='position') %}
+{% set box = 'listen-' ~ ed.id ~ '-' ~ b.date %}
+{% set lead = stories[0] %}
+<section class="front">
+  <article class="lead">
+    {{ m.kick(lead) }}
+    <h2><a href="{{ lead.url }}" target="_blank" rel="noopener">{{ lead.headline }}</a></h2>
+    <p class="standfirst">{{ lead.takeaway }}</p>
+    {{ m.src(lead, b, box) }}
+  </article>
+  <aside class="brief">
+    <div>
+      <h3 class="sh">The day in brief</h3>
+      <p class="day-title">{{ b.title }}</p>
+      <p class="drop">{{ b.tldr }}</p>
+    </div>
+    {{ m.listen(b, ed, rel, box, feeds=True) }}
+  </aside>
 </section>
-{% for group, section_title in b.sections.items() %}
-{% set items = b.stories | selectattr('group', 'equalto', group) | list %}
-{% if items %}
-<section class="section">
-  <h2 class="rule"><span>{{ section_title }}</span><em>{{ items | length }}</em></h2>
-  <ol class="stories">
-  {% for s in items %}
-    <li class="story">
-      <a class="headline" href="{{ s.url }}" target="_blank" rel="noopener">{{ s.headline }}</a>
-      <p>{{ s.takeaway }}</p>
-      <div class="meta">
-        <span class="src">{{ s.source_name }}</span>
-        {% for t in s.tags %}<span class="tag">{{ t }}</span>{% endfor %}
-        {% for p in s.products %}<span class="ent" title="{{ p.quote }}">{{ p.name }}</span>{% endfor %}
-        {% for p in s.ideas %}<span class="ent idea" title="{{ p.quote }}">{{ p.name }}</span>{% endfor %}
-      </div>
-    </li>
+{% if stories | length > 1 %}
+<section class="second">
+  {% for s in stories[1:4] %}
+  <article>
+    {{ m.kick(s) }}
+    <h3><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.headline }}</a></h3>
+    <p>{{ s.takeaway }}</p>
+    {{ m.src(s, b, box) }}
+  </article>
   {% endfor %}
-  </ol>
 </section>
 {% endif %}
-{% endfor %}
+<section class="rest">
+  <div class="list">
+    {% for s in stories[4:] %}
+    <article class="item">
+      <div class="n">{{ loop.index + 4 }}</div>
+      <div>
+        {{ m.kick(s) }}
+        <h4><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.headline }}</a></h4>
+        <p>{{ s.takeaway }}</p>
+        {{ m.src(s, b, box) }}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <aside class="side">
+    {% set flagged = stories | selectattr('action', 'in', ['act_now', 'deadline', 'patch']) | list %}
+    {% if flagged %}
+    <div class="desk">
+      <h3 class="sh">On your desk</h3>
+      <ul>
+        {% for s in flagged %}<li><span class="t-{{ s.action }}">{{ s | action }}</span><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.headline }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+    {% include "_side.html" %}
+    <div>
+      <h3 class="sh">About this paper</h3>
+      <p class="colophon">Gathered each morning from {{ source_count }} sources, checked against what was already reported, edited by Claude and read aloud. Nothing is reported twice.</p>
+    </div>
+  </aside>
+</section>
