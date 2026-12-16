@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ ed.title if ed else site.title }}{% endblock %}</title>
+<meta name="description" content="{{ ed.tagline if ed else site.tagline }}">
+<meta property="og:image" content="{{ site.base_url }}/static/cover-{{ ed.id if ed else editions[0].id }}.jpg">
+<link rel="stylesheet" href="{{ rel }}static/style.css">
+{% if ed %}<link rel="alternate" type="application/rss+xml" title="{{ ed.podcast.title }} (podcast)" href="{{ rel }}{{ ed.id }}/feed.xml">{% endif %}
+</head>
+<body>
+<header class="top">
+  <div class="brandrow">
+    <a class="brand" href="{{ rel }}index.html"><span class="dot"></span>{{ site.title }}</a>
+    <div class="editions">
+      {% for x in editions %}<a href="{{ rel }}{{ x.id }}/index.html" {% if ed and ed.id == x.id %}class="on"{% endif %}>{{ x.short }}</a>{% endfor %}
+    </div>
+  </div>
+  <nav>
+    {% if ed %}
+    <a href="{{ rel }}{{ ed.id }}/index.html" {% if page_name == 'today' %}class="on"{% endif %}>Today</a>
+    <a href="{{ rel }}{{ ed.id }}/trends.html" {% if page_name == 'trends' %}class="on"{% endif %}>Trends</a>
+    <a href="{{ rel }}{{ ed.id }}/archive.html" {% if page_name == 'archive' %}class="on"{% endif %}>Archive</a>
+    {% endif %}
+    <a href="{{ rel }}about.html" {% if page_name == 'about' %}class="on"{% endif %}>How it's made</a>
+    {% if ed %}<a href="{{ rel }}{{ ed.id }}/feed.xml" class="pill">Podcast RSS</a>{% endif %}
+  </nav>
+</header>
+<main>
+{% block body %}{% endblock %}
+</main>
+<footer>
+  <span>{{ ed.tagline if ed else site.tagline }}</span>
+  <span>Data: {% if ed %}<a href="{{ rel }}api/{{ ed.id }}/news.json">api/{{ ed.id }}/news.json</a> · <a href="{{ rel }}api/{{ ed.id }}/trends.json">trends</a>{% else %}<a href="{{ rel }}api/editions.json">api/editions.json</a>{% endif %}</span>
+</footer>
+</body>
+</html>

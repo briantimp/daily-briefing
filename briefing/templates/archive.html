@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Archive · {{ ed.title }}{% endblock %}
+{% block body %}
+<div class="narrow">
+  <section class="hero"><div class="eyebrow">Archive</div><h1>Every briefing</h1></section>
+  <ul class="archive">
+    {% for b in briefings %}
+    <li><a href="briefings/{{ b.date }}.html"><span class="d">{{ b.date | nice_date }}</span><span class="t">{{ b.title }}</span><span class="n">{{ b.stories | length }} stories{% if b.podcast %} · {{ b.podcast.duration_seconds | minutes }}{% endif %}</span></a></li>
+    {% endfor %}
+  </ul>
+</div>
+{% endblock %}

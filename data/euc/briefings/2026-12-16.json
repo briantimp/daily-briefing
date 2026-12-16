@@ -1,0 +1,1452 @@
+{
+  "edition": "euc",
+  "date": "2026-12-16",
+  "title": "IIS exploits, Outlook extension, Office Online deadline",
+  "tldr": "Active exploitation dominates: NemesIIS hits unpatched IIS servers, while the Hostile Harbor AitM kit and the SoftSeal Exchange Online flaw target Microsoft 365 identities. Microsoft stretched classic Outlook support to 2035 and warned that Office Online Server support ends December 31. Admins also face Windows update issues (Windows Hello, TPM) and a UEFI-only requirement signalled for next year's Windows 11.",
+  "generated_at": "2026-12-16T16:51:25+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "c1cbc5fb8ff734e4",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "NemesIIS Attacks Escalate as Hackers Target Vulnerable Microsoft IIS Servers",
+      "url": "https://petri.com/nemesiis-attacks-microsoft-iis-servers/",
+      "published": "2026-12-16T14:47:18+00:00",
+      "excerpt": "Key Takeaways: NemesIIS exploitation is escalating, with researchers observing attempts to deploy web shells, cryptocurrency miners, and remote access malware. Attackers are targeting ASP.NET machine keys, potentially allowing unauthorized access even after vulnerable servers are patched. Microsoft recommends immediate patching and compromise investigations, including machine-key rotation when theft is suspected. Security researchers have warned of escalating attacks targeting CVE-2026-142748, a critical remote code execution vulnerability known as NemesIIS that affects Microsoft Internet Information Services (IIS) servers running ASP.NET on the .NET Framework. Microsoft patched the vulnerability on December 8, 2026, but attackers began exploiting it within hours of disclosure. This flaw carries a CVSS score of 9.8 and allows unauthenticated attackers to execute malicious code through a specially crafted HTTP request. Researchers at watchTowr observed more than 500 exploitation attempts originating from over 50 unique IP addresses within the first 24 hours. Initial activity focused on identifying vulnerable servers, but attackers quickly began testing command execution and deployin",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Internet Information Services",
+          "quote": "affects Microsoft Internet Information Services (IIS) servers running ASP.NET"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "machine-key rotation",
+          "quote": "including machine-key rotation when theft is suspected"
+        }
+      ],
+      "headline": "NemesIIS IIS flaw under escalating attack; rotate ASP.NET machine keys",
+      "takeaway": "CVE-2026-142748 (CVSS 9.8) was patched December 8 but was exploited within hours, with web shells, miners and RAT deployments seen. Attackers steal ASP.NET machine keys that can keep access after patching, so Microsoft advises patching, compromise investigation and key rotation.",
+      "position": 1
+    },
+    {
+      "id": "94401b4565181ab6",
+      "group": "news",
+      "source": "computerworld",
+      "source_name": "Computerworld",
+      "title": "Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds",
+      "url": "https://www.computerworld.com/article/4261463/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds-2.html",
+      "published": "2026-12-16T02:03:58+00:00",
+      "excerpt": "Eighteen seconds is all it can take for a new phishing kit to turn a Microsoft 365 login into an attacker-controlled account, and one that can survive a password reset to boot. The new adversary-in-the-middle (AitM) phishing kit , dubbed “Hostile Harbor” by security company Huntress, lures victims with messages from trusted contacts, opens a Microsoft sign-in app, and quickly enables business email compromise. Huntress reports that it has already been tied to more than 2,890 successful logins across 286 identities in 265 organizations. “Eighteen seconds — that can be all Hostile Harbor needs to turn one approved MFA prompt into a lasting foothold in a Microsoft 365 account,” noted Frank Dickson of Dickson Research. How Hostile Harbor works AitM, as the name suggests, is an attack in which adversaries position themselves between networked devices to intercept sessions. This tactic means attackers retain access to the account via multi-factor authentication (MFA), even if passwords are reset or sessions are revoked. But while most AitM kits hand the stolen session to a human operator, Hostile Harbor can script the takeover itself, Huntress explained. In this attack flow, the victim a",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "identity",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Hostile Harbor",
+          "quote": "new adversary-in-the-middle (AitM) phishing kit, dubbed “Hostile Harbor”"
+        },
+        {
+          "name": "Microsoft 365",
+          "quote": "turn a Microsoft 365 login into an attacker-controlled account"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "adversary-in-the-middle phishing",
+          "quote": "adversary-in-the-middle (AitM) phishing kit"
+        },
+        {
+          "name": "MFA prompt approval attacks",
+          "quote": "Approve one MFA prompt"
+        }
+      ],
+      "headline": "Hostile Harbor AitM phishing kit hijacks Microsoft 365 accounts via MFA approval",
+      "takeaway": "Huntress ties the kit to more than 2,890 successful logins across 265 organizations, with access that can survive password resets. Review session and token revocation processes and push phishing-resistant MFA.",
+      "position": 2
+    },
+    {
+      "id": "8ef4c29adaa4d574",
+      "group": "news",
+      "source": "computerworld",
+      "source_name": "Computerworld",
+      "title": "Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails",
+      "url": "https://www.computerworld.com/article/4261221/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails-2.html",
+      "published": "2026-12-15T18:41:49+00:00",
+      "excerpt": "A flaw in Microsoft 365 allowed attackers to impersonate more than 100 companies in phishing emails that passed authentication checks, even when the companies had properly configured their defenses against domain spoofing , according to the cybersecurity firm Guardio. The campaign, which Guardio named SoftSeal , began in October and impersonated companies including GitHub, Cisco, and Accenture. Researchers detected more than 50,000 fraudulent messages through their own monitoring and estimated that the campaign reached more than 10 million users worldwide. Guardio reported the vulnerability to Microsoft on November 9, who deployed an emergency fix on December 6, a day after confirming the issue. Guardio said it observed no further campaign activity from that date. The attack exploited the way Exchange Online Protection handled messages arriving through certain inbound connector configurations . It abused Enhanced Filtering for Connectors, a feature intended to help Microsoft identify the original source of messages routed through intermediary servers. Operating from their own Microsoft 365 tenant, the attackers manipulated the authentication process using falsified sender informati",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "exchange",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Exchange Online Protection",
+          "quote": "The attack exploited the way Exchange Online Protection handled messages"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "domain spoofing protection",
+          "quote": "properly configured their defenses against domain spoofing"
+        }
+      ],
+      "headline": "Exchange Online flaw let SoftSeal phishing pass authentication for 100+ brands",
+      "takeaway": "Guardio says the flaw in how Exchange Online Protection handled certain inbound connector setups let spoofed mail pass checks, reaching an estimated 10 million users. Microsoft deployed an emergency fix on December 6; admins should review inbound connector configurations.",
+      "position": 3
+    },
+    {
+      "id": "0ea4c10abbc0ecc9",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Microsoft extends classic Outlook's life support to at least 2035",
+      "url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
+      "published": "2026-12-16T14:00:00+00:00",
+      "excerpt": "Microsoft is extending the support timeline for classic Outlook for Windows from 2029 to at least 2035 and adding a button to launch new Outlook without closing its classic predecessor. According to Microsoft, the move brings Classic Outlook into line with the support timeline for on-premises Exchange Server. The company added that it continues to see \"strong adoption of new Outlook, including significant growth among enterprise customers.\" For all that enthusiasm, Microsoft is giving enterprises considerably longer to stay put. Apparently, frogmarching customers onto an email client that still lacks features they rely on has lost its appeal. Microsoft recently changed its documentation for migrating to new Outlook. Previously, the opt-out plan was to make it the default, with users able to revert to classic if needed. It has now softened its stance and recommends admins make new Outlook the default from March 2027, but \"Microsoft won't automatically migrate users or change your organization's configuration as part of this phase.\" This was reiterated in a post in the Microsoft 365 admin center: \"We are no longer planning to automatically switch customers to new Outlook in March 202",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "exchange",
+        "retirements",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Classic Outlook for Windows",
+          "quote": "extending the support timeline for classic Outlook for Windows from 2029 to at least 2035"
+        },
+        {
+          "name": "New Outlook for Windows",
+          "quote": "adding a button to launch new Outlook"
+        },
+        {
+          "name": "Exchange Server",
+          "quote": "support timeline for on-premises Exchange Server"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft extends classic Outlook support from 2029 to at least 2035",
+      "takeaway": "Classic Outlook support now matches on-premises Exchange Server, and migration guidance no longer pushes new Outlook as the default. Enterprises get more time and can plan the move at their own pace.",
+      "position": 4
+    },
+    {
+      "id": "c85d6b2fba6ef58a",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Issues Security Guidance Ahead of Office Online Server End of Support",
+      "url": "https://petri.com/microsoft-office-online-server-security-guidance/",
+      "published": "2026-12-16T12:41:52+00:00",
+      "excerpt": "Key Takeaways: Microsoft will end support for Office Online Server on December 31, 2026, leaving organizations without future bug fixes or technical support. Microsoft has published additional security recommendations for organizations that cannot complete their migration before the deadline. Organizations should evaluate Microsoft 365 or another supported platform, as temporary safeguards cannot eliminate the risks of unsupported software. Microsoft has issued new security guidance for organizations running Office Online Server (OOS) as the product approaches its end-of-support deadline on December 31, 2026. The company is urging IT administrators to migrate to Microsoft 365 or another supported solution to avoid the risks associated with maintaining unsupported infrastructure. Microsoft Office Online Server allows organizations to provide browser-based viewing and editing of Office documents within on-premises environments. However, Microsoft will stop providing bug fixes and technical support after the retirement deadline, leaving organizations responsible for managing issues that emerge after support ends. For businesses that rely on the platform to support internal collaborati",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "retirements",
+        "security",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Office Online Server",
+          "quote": "Microsoft will end support for Office Online Server on December 31, 2026"
+        },
+        {
+          "name": "Microsoft 365",
+          "quote": "urging IT administrators to migrate to Microsoft 365"
+        }
+      ],
+      "ideas": [],
+      "headline": "Office Online Server support ends December 31; Microsoft issues interim security guidance",
+      "takeaway": "Organizations still running OOS will lose fixes and support in two weeks. Migrate to Microsoft 365 or another supported platform, using the new guidance only as a stopgap.",
+      "position": 5
+    },
+    {
+      "id": "a58e7bdec3aad6ea",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "published": "2026-12-16T10:54:04+00:00",
+      "excerpt": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "identity",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Windows Hello",
+          "quote": "Windows Hello sign-in problems after installing the December 2026 Windows security updates"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft fixes Windows Hello sign-in issue from December updates",
+      "takeaway": "The known issue causing Windows Hello sign-in problems after the December 2026 security updates is resolved. Check affected devices and apply the fix.",
+      "position": 6
+    },
+    {
+      "id": "0107375c61aaae4b",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Windows 11 throws a TPM tantrum after November update",
+      "url": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678",
+      "published": "2026-12-15T16:28:00+00:00",
+      "excerpt": "Microsoft is investigating high CPU usage, slow sign-ins, and freezes on some Windows 11 devices without a Trusted Platform Module (TPM) or using certain third-party virtual TPM configurations following November's security update. The Windows Service Host process, svchost.exe, which hosts background services, might show high CPU usage in Task Manager, and there's a chance Event Viewer will report repeated KeyPreGenTask failures with error codes 0x80090010 or 0x80090030 . Microsoft says the issue can also affect virtual desktop infrastructure (VDI) environments. Windows 11 requires TPM 2.0, although workarounds allow installation without meeting that requirement. The reported problems involve missing TPMs and some virtual implementations, but Microsoft has not yet explained the underlying fault. Microsoft recommends enabling TPM 2.0 where available. Administrators unable to do so immediately can apply a Known Issue Rollback through a configured Group Policy, followed by a restart. Hotpatched devices require additional steps before the rollback can apply. In 2024, Microsoft doubled down on TPM 2.0, calling it \"a necessity for a secure and future-proof Windows 11\" and a \"key requireme",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "patching",
+        "virtual-desktops"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "high CPU usage, slow sign-ins, and freezes on some Windows 11 devices"
+        },
+        {
+          "name": "Trusted Platform Module",
+          "quote": "devices without a Trusted Platform Module (TPM)"
+        }
+      ],
+      "ideas": [],
+      "headline": "November Windows 11 update causes high CPU and slow sign-ins without TPM",
+      "takeaway": "Devices lacking a TPM or using some third-party virtual TPMs, including VDI, may see svchost CPU spikes, slow sign-ins and freezes. Microsoft recommends enabling TPM 2.0 where possible and is still investigating.",
+      "position": 7
+    },
+    {
+      "id": "2d3b1ffa177d0660",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "I’ve run Windows 11 on an unsupported PC since 2021, but Microsoft is removing the code that lets it boot the next version",
+      "url": "https://www.windowslatest.com/2026/12/16/ive-run-windows-11-on-an-unsupported-pc-since-2021-but-microsoft-is-removing-the-code-that-lets-it-boot-the-next-version/",
+      "published": "2026-12-15T21:12:53+00:00",
+      "excerpt": "Microsoft recently listed Windows 27H2 as the next version of the OS, then quietly removed the reference . Now, Microsoft has admitted that Windows 11 27H2, aka Windows 11 2027 update, will mandate UEFI and effectively block the existing ‘bypasses’ that let people run the OS on legacy BIOS. Microsoft’s PQC Secure Boot guidance before and after the Windows 27H2 reference was replaced. Credit: Windows Latest This change means your PC could remain stuck on Windows 10 or older versions of Windows 11 if your hardware doesn’t support UEFI. Now, if you’ve been following Windows development closely, you’d probably recall that Windows 11 has always “required” UEFI, so what’s this new system requirement all about? While Microsoft has always asked you to use a PC with UEFI if you want to run Windows 11, as that is required for Secure Boot, it was still possible to bypass these requirements and boot using the traditional BIOS. You could use an app like Rufus or run a simple command in the terminal to modify the Registry and get around the so-called system requirements . Registry entries used to bypass the TPM, Secure Boot and RAM checks during Windows Setup. Credit: Windows Latest The ‘bypasse",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 27H2",
+          "quote": "Windows 11 27H2, aka Windows 11 2027 update, will mandate UEFI"
+        },
+        {
+          "name": "Secure Boot",
+          "quote": "required for Secure Boot"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 27H2 will reportedly require UEFI, blocking legacy BIOS bypasses",
+      "takeaway": "Microsoft's Secure Boot guidance indicates the next Windows 11 version mandates UEFI, which would end workarounds on legacy BIOS hardware. Audit any BIOS-mode or unsupported devices now.",
+      "position": 8
+    },
+    {
+      "id": "47a2fd829abc2f8a",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Exchange Server SE CU1 Requires New Product Keys and Adds TLS 1.3 Support",
+      "url": "https://petri.com/exchange-server-se-cu1-licensing-security/",
+      "published": "2026-12-15T14:27:10+00:00",
+      "excerpt": "Key Takeaways: Exchange Server SE CU1 introduces new product key requirements, replacing the Exchange Server 2019 keys previously accepted during upgrades. Microsoft expands TLS 1.3 support and enables ECC certificates by default, alongside updated software prerequisites. Administrators must install the latest security updates separately and verify licensing, prerequisites, and server health after upgrading. Microsoft has released Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE), introducing new licensing requirements, updated prerequisites, and security enhancements for organizations managing on-premises email infrastructure. This update includes fixes for customer-reported issues and security improvements delivered through October 2026. However, administrators must install the latest security update separately to ensure their servers are fully protected. Exchange Server SE CU1 introduces new product key requirements One of the most significant changes is the requirement for a new Exchange Server SE product key. Previously, Exchange SE accepted Exchange Server 2019 product keys to simplify in-place upgrades. Starting with CU1, organizations upgrading servers",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "licensing",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Exchange Server Subscription Edition CU1",
+          "quote": "Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE)"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "TLS 1.3",
+          "quote": "Microsoft expands TLS 1.3 support"
+        }
+      ],
+      "headline": "Exchange Server SE CU1 needs new product keys and adds TLS 1.3",
+      "takeaway": "CU1 replaces the Exchange 2019 keys accepted during upgrades, enables ECC certificates by default and updates prerequisites. Security updates must be installed separately after upgrading.",
+      "position": 9
+    },
+    {
+      "id": "6f1f5b8de716e212",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+      "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+      "published": "2026-12-15T17:33:00+00:00",
+      "excerpt": "Email client maker Mailbird is advising some Windows users to reinstall their operating system after hackers slipped malware into its official software downloads and in-app updates. In a security advisory, the company said Windows x64 installation and update packages for version 4.38.2 of Mailbird Next, its newer email client, had been modified to include malware. The dodgy downloads and their legitimate counterparts both carried the 4.38.2 version number, so running that version doesn't necessarily mean a user's machine is infected. Mailbird says it has notified all potentially affected customers, but hasn't said how many there are and didn’t respond to The Register’s questions. Mac and mobile users escaped the attack. The company released version 4.39.1, which automatically checks for and removes the identified malware and displays an in-app security alert if it finds anything nasty lurking on the machine. However, Mailbird is recommending that customers whose computers were infected go one step further and perform a clean installation of Windows, since removing the malware doesn't rule out the possibility that attackers made other changes to their machines. The malware appears t",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Mailbird Next",
+          "quote": "version 4.38.2 of Mailbird Next"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "software supply chain attack",
+          "quote": "hackers slipped malware into its official software downloads and in-app updates"
+        }
+      ],
+      "headline": "Mailbird Windows downloads trojanized; company advises reinstalling the OS",
+      "takeaway": "Official x64 installers and updates for version 4.38.2 of Mailbird Next carried malware, and a legitimate build shares that version number. Version 4.39.1 removes the malware, but affected users are told to reinstall Windows.",
+      "position": 10
+    },
+    {
+      "id": "f570bb0cd4cef1ad",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "published": "2026-12-16T16:46:07+00:00",
+      "excerpt": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "RandReaper",
+          "quote": "A Rust-based UEFI wiper named 'RandReaper'"
+        },
+        {
+          "name": "Windows CHKDSK",
+          "quote": "disguising the activity as a legitimate Windows CHKDSK operation"
+        }
+      ],
+      "ideas": [],
+      "headline": "RandReaper UEFI wiper disguises drive erasure as Windows CHKDSK",
+      "takeaway": "The Rust-based wiper was used in a destructive attack on an Israeli company, erasing fixed and removable drives. It shows the rising risk of firmware-level destructive malware.",
+      "position": 11
+    },
+    {
+      "id": "2321f88dc6c9666c",
+      "group": "news",
+      "source": "o365itpros",
+      "source_name": "Office 365 for IT Pros",
+      "title": "Exchange Online Supports New Block for Folder Permissions",
+      "url": "https://office365itpros.com/2026/12/16/restrict-default-folder-permission/?utm_source=rss&utm_medium=rss&utm_campaign=restrict-default-folder-permission",
+      "published": "2026-12-16T07:00:00+00:00",
+      "excerpt": "Tenant-Wide Configuration Option Available to Restrict Default Folder Permission If you’ve had the pleasure of attempting to work with mailbox folder permissions in Exchange Online, you know about the Default and Anonymous permission entries found on each folder. As far as I can tell, Exchange Online doesn’t use the Anonymous permission. The Anonymous permission applies to unauthenticated callers who don’t have access to a folder through something like a calendar sharing relationship. Even scenarios that deliberately expose calendar information anonymously are handled through Exchange Online’s calendar-publishing and sharing mechanisms rather than by simply granting folder permissions to the Anonymous principal. It’s best to leave the permission at None . Perhaps Microsoft will eventually remove the Anonymous entry on the grounds of increased security, which is a lovely catch-all reason to prune obsolete settings. To check if the Anonymous permission exists for a folder, run the Get-ExoMailboxFolderPermission cmdlet: Get-ExoMailboxFolderPermission -Identity \"Tony.Redmond:\\Calendar\" If you see an entry for Anonymous, you can reset its value with the Set-MailboxFolderPermission cmdle",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "security",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Exchange Online",
+          "quote": "Exchange Online Supports New Block for Folder Permissions"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Mailbox folder permissions restriction",
+          "quote": "Tenant-Wide Configuration Option Available to Restrict Default Folder Permission"
+        }
+      ],
+      "headline": "Exchange Online adds tenant-wide block on default folder permissions",
+      "takeaway": "A new tenant-level option restricts the Default folder permission entry on mailbox folders. It gives admins a way to tighten mailbox sharing.",
+      "position": 12
+    },
+    {
+      "id": "a9ff4a93e13679bf",
+      "group": "news",
+      "source": "o365itpros",
+      "source_name": "Office 365 for IT Pros",
+      "title": "Microsoft 365 Copilot Adds AI Provenance Markers to Office Documents",
+      "url": "https://office365itpros.com/2026/12/15/office-provenance-markers/?utm_source=rss&utm_medium=rss&utm_campaign=office-provenance-markers",
+      "published": "2026-12-15T07:00:00+00:00",
+      "excerpt": "Using Provenance Markers to Detect Whether Copilot Helped Create a Document Isn’t Quite as Simple as Microsoft Might Hope Message center notification MC1575972 (December 2, 2026), announces enhancements to content provenance for AI-generated text in Office documents. Microsoft began deploying the changes in mid-November, with completion expected in December 2026. . I used Office version 2612 from the Current Channel (preview) and Word for IOS version 2.117.26120441 for my tests. Paul Robichaux helped by testing with Word for macOS Version 16.120, build 26120835. The idea is straightforward. As AI-generated content becomes increasingly common, organizations need some way to establish whether AI participated in creating or modifying documents. Microsoft also points to transparency requirements in Article 50 of the EU AI Act as a reason for introducing provenance information. Microsoft uses three mechanisms: C2PA Content Credentials : Digitally signed metadata identifying files generated by Copilot. Office provenance markers : Metadata inserted into Word, Excel, and PowerPoint documents when AI functionality creates or modifies content. AI-generated text watermarks : Invisible markers",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365 Copilot",
+          "quote": "Microsoft 365 Copilot Adds AI Provenance Markers to Office Documents"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "AI content provenance",
+          "quote": "enhancements to content provenance for AI-generated text in Office documents"
+        }
+      ],
+      "headline": "Copilot adds AI provenance markers to Office documents",
+      "takeaway": "Message center MC1575972 says provenance information for AI-generated text is rolling out through December 2026, linked to EU AI Act transparency requirements. Detection is less straightforward than Microsoft suggests, so test before relying on it.",
+      "position": 13
+    },
+    {
+      "id": "094527ae0af6ab85",
+      "group": "news",
+      "source": "patchmypc",
+      "source_name": "Patch My PC",
+      "title": "Desktop Onboarding for Windows Autopilot Device Preparation",
+      "url": "https://patchmypc.com/blog/desktop-onboarding-windows-autopilot-device-preparation/?utm_term=rss",
+      "published": "2026-12-15T10:12:55+00:00",
+      "excerpt": "In this blog, I’ll show you how the new desktop onboarding experience in Company Portal works with Windows Autopilot device preparation. We’ll configure it in Intune and, of course, take a look under the hood to see what opens the Company Portal, how it tracks apps and compliance, and when it decides you’re are ready to start using your device. And if you’re wondering what the Digital Markets Act (DMA) has to do with any of this… well, remember that lovely “Continue to sign in?” prompt? What happens after Windows Autopilot device preparation finishes? But first, remember the Account setup phase of the Enrollment Status Page in Windows Autopilot v1? Or did you disable it so long ago that you’ve forgotten what it looked like? I can’t blame you. After staring at Identifying for what felt like an eternity, a lot of us decided to skip Account setup altogether. But as much as we complained about it, at least the user could see Windows was still doing something. With Windows Autopilot device preparation (APDP), there’s no Account setup phase to skip. Once device preparation finishes, the user goes straight to the desktop. Which is great… until someone asks you where Notepad++ is… Even wit",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "autopilot",
+        "intune",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows Autopilot device preparation",
+          "quote": "Desktop Onboarding for Windows Autopilot Device Preparation"
+        },
+        {
+          "name": "Company Portal",
+          "quote": "new desktop onboarding experience in Company Portal"
+        },
+        {
+          "name": "Microsoft Intune",
+          "quote": "We’ll configure it in Intune"
+        },
+        {
+          "name": "Enrollment Status Page",
+          "quote": "Account setup phase of the Enrollment Status Page"
+        }
+      ],
+      "ideas": [],
+      "headline": "Company Portal desktop onboarding now works with Autopilot device preparation",
+      "takeaway": "The new experience tracks apps and compliance after device preparation completes and tells users when the device is ready. Worth reviewing in Intune as a replacement for the old Account setup phase.",
+      "position": 14
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "f570bb0cd4cef1ad",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "published": "2026-12-16T16:46:07+00:00",
+      "excerpt": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "RandReaper",
+          "quote": "A Rust-based UEFI wiper named 'RandReaper'"
+        },
+        {
+          "name": "Windows CHKDSK",
+          "quote": "disguising the activity as a legitimate Windows CHKDSK operation"
+        }
+      ],
+      "ideas": [],
+      "headline": "RandReaper UEFI wiper disguises drive erasure as Windows CHKDSK",
+      "takeaway": "The Rust-based wiper was used in a destructive attack on an Israeli company, erasing fixed and removable drives. It shows the rising risk of firmware-level destructive malware.",
+      "position": 11
+    },
+    {
+      "id": "9c64fead8c950dfc",
+      "group": "news",
+      "source": "msendpointmgr",
+      "source_name": "MSEndpointMgr",
+      "title": "Deep Dive: Testing Intune apps with VM snapshots and PowerShell",
+      "url": "https://msendpointmgr.com/2026/12/16/testing-intune-apps-hyper-v-powershell/",
+      "published": "2026-12-16T15:02:34+00:00",
+      "excerpt": "How do you know what an installer did to your device? If you’ve read my blogs before, you’ll know I spend a lot of time with Win32 apps. This post covers a part of app packaging I don’t see talked about much… testing. Before I assign an app to a few thousand devices, have I tested it properly… and what does “properly” actually mean? For most of us, testing means installing the app on a VM, checking a shortcut appeared and Candy Crush didn’t auto-open, and then moving on. Sometimes we try the uninstall too, if we’ve had enough coffee. We rarely check whether a service was registered to run as LocalSystem, a scheduled task was added to start an updater every hour, a firewall rule appeared, or 400 MB is still sitting in ProgramData after the uninstall reported success. You can check all of that with Hyper-V and PowerShell. A checkpoint gives you a machine you can put back exactly as it was, and PowerShell Direct lets you run commands inside the VM from the host without a network connection. In this post we’ll use a small kit that does some of this extra testing for you. It installs the app as SYSTEM, the way Intune does, uninstalls it again and records what changed at each step. While",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Intune",
+          "quote": "Testing Intune apps with VM snapshots and PowerShell"
+        },
+        {
+          "name": "Hyper-V",
+          "quote": "You can check all of that with Hyper-V and PowerShell"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Win32 app packaging testing",
+          "quote": "This post covers a part of app packaging I don’t see talked about much… testing."
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "c1cbc5fb8ff734e4",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "NemesIIS Attacks Escalate as Hackers Target Vulnerable Microsoft IIS Servers",
+      "url": "https://petri.com/nemesiis-attacks-microsoft-iis-servers/",
+      "published": "2026-12-16T14:47:18+00:00",
+      "excerpt": "Key Takeaways: NemesIIS exploitation is escalating, with researchers observing attempts to deploy web shells, cryptocurrency miners, and remote access malware. Attackers are targeting ASP.NET machine keys, potentially allowing unauthorized access even after vulnerable servers are patched. Microsoft recommends immediate patching and compromise investigations, including machine-key rotation when theft is suspected. Security researchers have warned of escalating attacks targeting CVE-2026-142748, a critical remote code execution vulnerability known as NemesIIS that affects Microsoft Internet Information Services (IIS) servers running ASP.NET on the .NET Framework. Microsoft patched the vulnerability on December 8, 2026, but attackers began exploiting it within hours of disclosure. This flaw carries a CVSS score of 9.8 and allows unauthenticated attackers to execute malicious code through a specially crafted HTTP request. Researchers at watchTowr observed more than 500 exploitation attempts originating from over 50 unique IP addresses within the first 24 hours. Initial activity focused on identifying vulnerable servers, but attackers quickly began testing command execution and deployin",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Internet Information Services",
+          "quote": "affects Microsoft Internet Information Services (IIS) servers running ASP.NET"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "machine-key rotation",
+          "quote": "including machine-key rotation when theft is suspected"
+        }
+      ],
+      "headline": "NemesIIS IIS flaw under escalating attack; rotate ASP.NET machine keys",
+      "takeaway": "CVE-2026-142748 (CVSS 9.8) was patched December 8 but was exploited within hours, with web shells, miners and RAT deployments seen. Attackers steal ASP.NET machine keys that can keep access after patching, so Microsoft advises patching, compromise investigation and key rotation.",
+      "position": 1
+    },
+    {
+      "id": "0ea4c10abbc0ecc9",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Microsoft extends classic Outlook's life support to at least 2035",
+      "url": "https://www.theregister.com/saas/2026/12/16/microsoft-extends-classic-outlooks-life-support-to-at-least-2035/5317008",
+      "published": "2026-12-16T14:00:00+00:00",
+      "excerpt": "Microsoft is extending the support timeline for classic Outlook for Windows from 2029 to at least 2035 and adding a button to launch new Outlook without closing its classic predecessor. According to Microsoft, the move brings Classic Outlook into line with the support timeline for on-premises Exchange Server. The company added that it continues to see \"strong adoption of new Outlook, including significant growth among enterprise customers.\" For all that enthusiasm, Microsoft is giving enterprises considerably longer to stay put. Apparently, frogmarching customers onto an email client that still lacks features they rely on has lost its appeal. Microsoft recently changed its documentation for migrating to new Outlook. Previously, the opt-out plan was to make it the default, with users able to revert to classic if needed. It has now softened its stance and recommends admins make new Outlook the default from March 2027, but \"Microsoft won't automatically migrate users or change your organization's configuration as part of this phase.\" This was reiterated in a post in the Microsoft 365 admin center: \"We are no longer planning to automatically switch customers to new Outlook in March 202",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "exchange",
+        "retirements",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Classic Outlook for Windows",
+          "quote": "extending the support timeline for classic Outlook for Windows from 2029 to at least 2035"
+        },
+        {
+          "name": "New Outlook for Windows",
+          "quote": "adding a button to launch new Outlook"
+        },
+        {
+          "name": "Exchange Server",
+          "quote": "support timeline for on-premises Exchange Server"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft extends classic Outlook support from 2029 to at least 2035",
+      "takeaway": "Classic Outlook support now matches on-premises Exchange Server, and migration guidance no longer pushes new Outlook as the default. Enterprises get more time and can plan the move at their own pace.",
+      "position": 4
+    },
+    {
+      "id": "711247a2d4f8a879",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Even Microsoft’s own engineers are skipping Windows 11’s WinUI, as its rebuilt Xbox app uses Rust and GPUI instead and boots in under two seconds",
+      "url": "https://www.windowslatest.com/2026/12/16/even-microsofts-own-engineers-are-skipping-windows-11s-winui-as-its-rebuilt-xbox-app-uses-rust-and-gpui-instead-and-boots-in-under-two-seconds/",
+      "published": "2026-12-16T13:55:15+00:00",
+      "excerpt": "You might’ve seen it all over the internet. Microsoft’s experimental XBOX PC app, rewritten in Rust by a “small team”, now opens in under two seconds and uses up to 70% less memory , according to Microsoft. On my laptop, it takes less than a second to open, and I can’t remember the last time a Microsoft app felt this snappy. But when we checked the app details, we found it doesn’t use WinUI, the native framework Microsoft has insisted developers use, throughout this year. Instead, the app, which is available only to XBOX Insiders, draws its interface with GPUI, a Rust framework made by a 5-year-old startup; the same one used by Discord. The experimental XBOX PC app written in Rust and GPUI. Credit: Windows Latest Microsoft’s new Rust Xbox app opens in under two seconds “Two weeks after making the XBOX PC app 60% faster, a small team rewrote it in Rust. It now boots in under two seconds and uses 70% less memory,” Xbox CEO Asha Sharma posted on X on December 14. In case you’re confused, Microsoft first redesigned Xbox PC app in November for Insiders, loading Home, Store and Game Pass pages up to 50% faster. The Rust app is another experiment, but the XBOX white knight didn’t say how ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Xbox PC app",
+          "quote": "Microsoft’s experimental XBOX PC app, rewritten in Rust"
+        },
+        {
+          "name": "WinUI",
+          "quote": "it doesn’t use WinUI, the native framework"
+        },
+        {
+          "name": "GPUI",
+          "quote": "draws its interface with GPUI, a Rust framework"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "c85d6b2fba6ef58a",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Issues Security Guidance Ahead of Office Online Server End of Support",
+      "url": "https://petri.com/microsoft-office-online-server-security-guidance/",
+      "published": "2026-12-16T12:41:52+00:00",
+      "excerpt": "Key Takeaways: Microsoft will end support for Office Online Server on December 31, 2026, leaving organizations without future bug fixes or technical support. Microsoft has published additional security recommendations for organizations that cannot complete their migration before the deadline. Organizations should evaluate Microsoft 365 or another supported platform, as temporary safeguards cannot eliminate the risks of unsupported software. Microsoft has issued new security guidance for organizations running Office Online Server (OOS) as the product approaches its end-of-support deadline on December 31, 2026. The company is urging IT administrators to migrate to Microsoft 365 or another supported solution to avoid the risks associated with maintaining unsupported infrastructure. Microsoft Office Online Server allows organizations to provide browser-based viewing and editing of Office documents within on-premises environments. However, Microsoft will stop providing bug fixes and technical support after the retirement deadline, leaving organizations responsible for managing issues that emerge after support ends. For businesses that rely on the platform to support internal collaborati",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "retirements",
+        "security",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Office Online Server",
+          "quote": "Microsoft will end support for Office Online Server on December 31, 2026"
+        },
+        {
+          "name": "Microsoft 365",
+          "quote": "urging IT administrators to migrate to Microsoft 365"
+        }
+      ],
+      "ideas": [],
+      "headline": "Office Online Server support ends December 31; Microsoft issues interim security guidance",
+      "takeaway": "Organizations still running OOS will lose fixes and support in two weeks. Migrate to Microsoft 365 or another supported platform, using the new guidance only as a stopgap.",
+      "position": 5
+    },
+    {
+      "id": "a5cce809156181c1",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft used to make great free apps like Windows Movie Maker, but now Windows 11’s Clipchamp won’t export my own 4K iPhone video unless I pay for Microsoft 365",
+      "url": "https://www.windowslatest.com/2026/12/16/microsoft-used-to-make-great-free-apps-like-windows-movie-maker-but-now-windows-11s-clipchamp-wont-export-my-own-4k-iphone-video-unless-i-pay-for-microsoft-365/",
+      "published": "2026-12-16T11:05:15+00:00",
+      "excerpt": "Windows 11’s in-house video editor, Clipchamp, let me export a video I shot on my iPhone 16 Pro in 1080p for free. But the kicker was, it was actually shot in 4K. The moment I chose that export resolution, the export button disappeared. All I did to change that was trim two seconds and add a single word for aesthetics. Microsoft locks the privilege of 4K exports behind the Microsoft 365 Personal plan that normally costs $9.99 a month in the US. But it was definitely shocking that I need a subscription just to keep the resolution I recorded my own video in. What’s more shocking is that I hadn’t even gotten to touching Clipchamp’s premium stock library yet. So what can Clipchamp export for free? For this experiment, I took my trusty iPhone 16 Pro up to my roof and shot two different videos. Both were recorded in 4K 30 FPS with stabilization on. I picked the second one, which was just under 16 seconds. As always, my test build is my Lenovo Legion 5 Pro running Windows 11 26H2 (build 26300.10253), with Clipchamp version 4.7.10220.0. I used a completely free version of Clipchamp for this test. To add what I like to call aesthetics, I added the text “ Rooftop ” in big white letters for f",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "licensing",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Clipchamp",
+          "quote": "Windows 11’s Clipchamp won’t export my own 4K iPhone video unless I pay"
+        },
+        {
+          "name": "Microsoft 365 Personal",
+          "quote": "4K exports behind the Microsoft 365 Personal plan"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "a58e7bdec3aad6ea",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "published": "2026-12-16T10:54:04+00:00",
+      "excerpt": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "identity",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Windows Hello",
+          "quote": "Windows Hello sign-in problems after installing the December 2026 Windows security updates"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft fixes Windows Hello sign-in issue from December updates",
+      "takeaway": "The known issue causing Windows Hello sign-in problems after the December 2026 security updates is resolved. Check affected devices and apply the fix.",
+      "position": 6
+    },
+    {
+      "id": "2321f88dc6c9666c",
+      "group": "news",
+      "source": "o365itpros",
+      "source_name": "Office 365 for IT Pros",
+      "title": "Exchange Online Supports New Block for Folder Permissions",
+      "url": "https://office365itpros.com/2026/12/16/restrict-default-folder-permission/?utm_source=rss&utm_medium=rss&utm_campaign=restrict-default-folder-permission",
+      "published": "2026-12-16T07:00:00+00:00",
+      "excerpt": "Tenant-Wide Configuration Option Available to Restrict Default Folder Permission If you’ve had the pleasure of attempting to work with mailbox folder permissions in Exchange Online, you know about the Default and Anonymous permission entries found on each folder. As far as I can tell, Exchange Online doesn’t use the Anonymous permission. The Anonymous permission applies to unauthenticated callers who don’t have access to a folder through something like a calendar sharing relationship. Even scenarios that deliberately expose calendar information anonymously are handled through Exchange Online’s calendar-publishing and sharing mechanisms rather than by simply granting folder permissions to the Anonymous principal. It’s best to leave the permission at None . Perhaps Microsoft will eventually remove the Anonymous entry on the grounds of increased security, which is a lovely catch-all reason to prune obsolete settings. To check if the Anonymous permission exists for a folder, run the Get-ExoMailboxFolderPermission cmdlet: Get-ExoMailboxFolderPermission -Identity \"Tony.Redmond:\\Calendar\" If you see an entry for Anonymous, you can reset its value with the Set-MailboxFolderPermission cmdle",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "security",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Exchange Online",
+          "quote": "Exchange Online Supports New Block for Folder Permissions"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Mailbox folder permissions restriction",
+          "quote": "Tenant-Wide Configuration Option Available to Restrict Default Folder Permission"
+        }
+      ],
+      "headline": "Exchange Online adds tenant-wide block on default folder permissions",
+      "takeaway": "A new tenant-level option restricts the Default folder permission entry on mailbox folders. It gives admins a way to tighten mailbox sharing.",
+      "position": 12
+    },
+    {
+      "id": "94401b4565181ab6",
+      "group": "news",
+      "source": "computerworld",
+      "source_name": "Computerworld",
+      "title": "Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds",
+      "url": "https://www.computerworld.com/article/4261463/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds-2.html",
+      "published": "2026-12-16T02:03:58+00:00",
+      "excerpt": "Eighteen seconds is all it can take for a new phishing kit to turn a Microsoft 365 login into an attacker-controlled account, and one that can survive a password reset to boot. The new adversary-in-the-middle (AitM) phishing kit , dubbed “Hostile Harbor” by security company Huntress, lures victims with messages from trusted contacts, opens a Microsoft sign-in app, and quickly enables business email compromise. Huntress reports that it has already been tied to more than 2,890 successful logins across 286 identities in 265 organizations. “Eighteen seconds — that can be all Hostile Harbor needs to turn one approved MFA prompt into a lasting foothold in a Microsoft 365 account,” noted Frank Dickson of Dickson Research. How Hostile Harbor works AitM, as the name suggests, is an attack in which adversaries position themselves between networked devices to intercept sessions. This tactic means attackers retain access to the account via multi-factor authentication (MFA), even if passwords are reset or sessions are revoked. But while most AitM kits hand the stolen session to a human operator, Hostile Harbor can script the takeover itself, Huntress explained. In this attack flow, the victim a",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "identity",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Hostile Harbor",
+          "quote": "new adversary-in-the-middle (AitM) phishing kit, dubbed “Hostile Harbor”"
+        },
+        {
+          "name": "Microsoft 365",
+          "quote": "turn a Microsoft 365 login into an attacker-controlled account"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "adversary-in-the-middle phishing",
+          "quote": "adversary-in-the-middle (AitM) phishing kit"
+        },
+        {
+          "name": "MFA prompt approval attacks",
+          "quote": "Approve one MFA prompt"
+        }
+      ],
+      "headline": "Hostile Harbor AitM phishing kit hijacks Microsoft 365 accounts via MFA approval",
+      "takeaway": "Huntress ties the kit to more than 2,890 successful logins across 265 organizations, with access that can survive password resets. Review session and token revocation processes and push phishing-resistant MFA.",
+      "position": 2
+    },
+    {
+      "id": "d9cf34522908c178",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Agent 365: FinOps - Agent value metrics",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583100",
+      "published": "2026-12-16T00:25:33+00:00",
+      "excerpt": "Admins can view AI value and task completion rate metrics for agents in the Microsoft 365 admin center. The metrics appear in the agent registry and in a new Cost tab in agent details, allowing admins to compare what an agent costs with the work it completes. GA date: April CY2027 Preview date: February CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "copilot",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Agent 365",
+          "quote": "Microsoft Agent 365: FinOps - Agent value metrics"
+        },
+        {
+          "name": "Microsoft 365 admin center",
+          "quote": "metrics for agents in the Microsoft 365 admin center"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "FinOps",
+          "quote": "compare what an agent costs with the work it completes"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "87a4f3417f946a70",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "SharePoint: Prompt Gallery in Copilot",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583101",
+      "published": "2026-12-16T00:15:09+00:00",
+      "excerpt": "The Prompt Gallery in Copilot in SharePoint offers ready-to-use prompts for common SharePoint tasks. It helps users get started quickly, discover what Copilot can do across sites, pages, lists, and libraries, and customize prompts to fit their needs. Users can open the Prompt Gallery from the Copilot button in the bottom-right corner of SharePoint or the + button in the Copilot chat pane, then explore prompts across categories such as Create, Edit, Organize, Automate, Find, and Analyze. GA date: January CY2026",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "sharepoint-onedrive",
+        "copilot",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Copilot in SharePoint",
+          "quote": "The Prompt Gallery in Copilot in SharePoint offers ready-to-use prompts"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "223dee2da699f27c",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Copilot (Microsoft 365): Learning Agent personalization updates",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=579904",
+      "published": "2026-12-16T00:11:17+00:00",
+      "excerpt": "Learning Agent now personalizes learning for each user. Based on the memory across Teams, chats, emails, meeting transcripts, it provides a personalized homepage and learning experience in the agent. GA date: December CY2026 Preview date: November CY2026",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365 Copilot Learning Agent",
+          "quote": "Learning Agent now personalizes learning for each user"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "6fdc795275ec9951",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Planner: Manual task dependencies for unified plans",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=581738",
+      "published": "2026-12-16T00:03:58+00:00",
+      "excerpt": "Microsoft Planner is adding manual task dependencies to unified plans, enabling users to define relationships between tasks and understand how work is connected across a plan. Users can create the four standard dependency types: Finish-to-Start, Start-to-Start, Start-to-Finish, and Finish-to-Finish, and visualize dependencies in the Timeline view. In this initial release, task dates do not automatically shift when predecessor dates change. Planner will identify and highlight tasks that violate their dependency relationships, helping users understand where changes to one task may affect related work. Planner will also prevent invalid relationships such as circular dependencies and unsupported dependencies between summary and child tasks. Automatic date shifting and additional scheduling capabilities will come in a future update. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Planner",
+          "quote": "Microsoft Planner is adding manual task dependencies to unified plans"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "be06ab2f285e54cb",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Outlook: Status bar in Outlook for Windows and web",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583068",
+      "published": "2026-12-16T00:02:55+00:00",
+      "excerpt": "Get key information at a glance with the new status bar at the bottom of Outlook. View item and unread counts for the current folder, see your reminder count, and quickly adjust your zoom level—all without leaving your inbox. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Outlook for Windows",
+          "quote": "new status bar at the bottom of Outlook"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "8acdf29f6f7e3225",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
+      "published": "2026-12-15T23:22:40+00:00",
+      "excerpt": "Eligible Google Workspace customers can now enable their teams to use Google Antigravity with their existing Workspace accounts with no separate Google Cloud project required. Antigravity, Google's agentic development platform, is built to help your technical teams code with AI agents. With this update, developers get a direct path to build with AI agents on their work accounts without switching to personal accounts or asking administrators to set up cloud infrastructure. And to make it easier for everyone in your organization to find and launch Antigravity alongside other Google AI tools, we are also introducing the AI discovery hub . The AI discovery hub brings together the Google AI apps, Workspace AI features, and AI models available to users in your organization in one place. Sign in with your Workspace account and get started in minutes Eligible organizations (direct, online-billed Google Workspace Business and Enterprise customers — see pay-as-you-go eligibility and the Availability section below) can enable Antigravity directly for their existing Workspace accounts: Use existing Workspace credentials: Developers can sign in with their Workspace accounts using the Antigravit",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Google Antigravity",
+          "quote": "use Google Antigravity with their existing Workspace accounts"
+        },
+        {
+          "name": "AI discovery hub",
+          "quote": "introducing the AI discovery hub"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "2d3b1ffa177d0660",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "I’ve run Windows 11 on an unsupported PC since 2021, but Microsoft is removing the code that lets it boot the next version",
+      "url": "https://www.windowslatest.com/2026/12/16/ive-run-windows-11-on-an-unsupported-pc-since-2021-but-microsoft-is-removing-the-code-that-lets-it-boot-the-next-version/",
+      "published": "2026-12-15T21:12:53+00:00",
+      "excerpt": "Microsoft recently listed Windows 27H2 as the next version of the OS, then quietly removed the reference . Now, Microsoft has admitted that Windows 11 27H2, aka Windows 11 2027 update, will mandate UEFI and effectively block the existing ‘bypasses’ that let people run the OS on legacy BIOS. Microsoft’s PQC Secure Boot guidance before and after the Windows 27H2 reference was replaced. Credit: Windows Latest This change means your PC could remain stuck on Windows 10 or older versions of Windows 11 if your hardware doesn’t support UEFI. Now, if you’ve been following Windows development closely, you’d probably recall that Windows 11 has always “required” UEFI, so what’s this new system requirement all about? While Microsoft has always asked you to use a PC with UEFI if you want to run Windows 11, as that is required for Secure Boot, it was still possible to bypass these requirements and boot using the traditional BIOS. You could use an app like Rufus or run a simple command in the terminal to modify the Registry and get around the so-called system requirements . Registry entries used to bypass the TPM, Secure Boot and RAM checks during Windows Setup. Credit: Windows Latest The ‘bypasse",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 27H2",
+          "quote": "Windows 11 27H2, aka Windows 11 2027 update, will mandate UEFI"
+        },
+        {
+          "name": "Secure Boot",
+          "quote": "required for Secure Boot"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 27H2 will reportedly require UEFI, blocking legacy BIOS bypasses",
+      "takeaway": "Microsoft's Secure Boot guidance indicates the next Windows 11 version mandates UEFI, which would end workarounds on legacy BIOS hardware. Audit any BIOS-mode or unsupported devices now.",
+      "position": 8
+    },
+    {
+      "id": "8ef4c29adaa4d574",
+      "group": "news",
+      "source": "computerworld",
+      "source_name": "Computerworld",
+      "title": "Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails",
+      "url": "https://www.computerworld.com/article/4261221/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails-2.html",
+      "published": "2026-12-15T18:41:49+00:00",
+      "excerpt": "A flaw in Microsoft 365 allowed attackers to impersonate more than 100 companies in phishing emails that passed authentication checks, even when the companies had properly configured their defenses against domain spoofing , according to the cybersecurity firm Guardio. The campaign, which Guardio named SoftSeal , began in October and impersonated companies including GitHub, Cisco, and Accenture. Researchers detected more than 50,000 fraudulent messages through their own monitoring and estimated that the campaign reached more than 10 million users worldwide. Guardio reported the vulnerability to Microsoft on November 9, who deployed an emergency fix on December 6, a day after confirming the issue. Guardio said it observed no further campaign activity from that date. The attack exploited the way Exchange Online Protection handled messages arriving through certain inbound connector configurations . It abused Enhanced Filtering for Connectors, a feature intended to help Microsoft identify the original source of messages routed through intermediary servers. Operating from their own Microsoft 365 tenant, the attackers manipulated the authentication process using falsified sender informati",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "exchange",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Exchange Online Protection",
+          "quote": "The attack exploited the way Exchange Online Protection handled messages"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "domain spoofing protection",
+          "quote": "properly configured their defenses against domain spoofing"
+        }
+      ],
+      "headline": "Exchange Online flaw let SoftSeal phishing pass authentication for 100+ brands",
+      "takeaway": "Guardio says the flaw in how Exchange Online Protection handled certain inbound connector setups let spoofed mail pass checks, reaching an estimated 10 million users. Microsoft deployed an emergency fix on December 6; admins should review inbound connector configurations.",
+      "position": 3
+    },
+    {
+      "id": "672d84f68422fcaf",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Build Your Own Active Directory Health Check Tool with PowerShell",
+      "url": "https://petri.com/active-directory-health-check-tool-powershell/",
+      "published": "2026-12-15T18:03:26+00:00",
+      "excerpt": "Although the Active Directory is normally extremely reliable, things can, and sometimes do go wrong. A domain controller might be reachable while replication is failing, DNS records are missing, or critical services have stopped. Regular monitoring can help admins to catch small issues before they become problems. In this article, I’ll show you how to build a PowerShell Active Directory health check tool that tests domain controller availability, services, replication, DNS, FSMO roles, and disk space. PowerShell vs. DCDiag for Active Directory health checks? It’s worth noting that Microsoft does provide a native tool for assessing Active Directory health. The tool is called DCDiag . DCDiag can be an extremely useful tool and there is nothing wrong with using it. Figure 1 – This is Microsoft’s native DCDiag tool The advantage to building a custom tool like the one that we are about to create is that you can choose what you want to test, you can customize the outputs, and you can set your own threshold values. Prerequisites for running the PowerShell health check Before I start writing code, there are a few requirements that we need to talk about. First, this tool is designed to run ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "identity",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Active Directory",
+          "quote": "build a PowerShell Active Directory health check tool"
+        },
+        {
+          "name": "DCDiag",
+          "quote": "Microsoft does provide a native tool... called DCDiag"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "3668dedceaeed4c0",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Make and receive 1:1 calls across Google Meet in Gmail",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/make-and-receive-1-1-calls-across-google-meet-in-gmail.html",
+      "published": "2026-12-15T18:01:41+00:00",
+      "excerpt": "Users can now make and answer 1:1 calls in the Google Meet tab inside the Gmail iOS mobile app. This capability is coming to Android devices and to Web soon. Note: This launch only applies to Workspace users, it is not impacting personal Google accounts. With this update, Google Workspace users can: Start and manage 1:1 calls from the Meet tab in the Gmail iOS app. Previously, Gmail's Meet tab on iOS only showed scheduled Google Calendar meetings. It now includes contact search, a New call button, and 1:1 call history. Users can also verify and manage their phone number so contacts can reach them by phone number or email. Soon, the changes will come to Android devices and Web too. Recommendation: To ensure reachability, users should start a Google Chat conversation or add each other as contacts. Getting started Admins: This feature is only impacting end users. However, admins still can manage their existing Google Meet calling controls in the Admin console. Controls can be configured at the domain, organizational unit (OU), or group level. Previously configured admin controls will not be changed as part of this release. Visit the Help Center to learn more about managing Google Meet",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Google Meet",
+          "quote": "Make and receive 1:1 calls across Google Meet in Gmail"
+        },
+        {
+          "name": "Gmail",
+          "quote": "Meet tab inside the Gmail iOS mobile app"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "6f1f5b8de716e212",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+      "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+      "published": "2026-12-15T17:33:00+00:00",
+      "excerpt": "Email client maker Mailbird is advising some Windows users to reinstall their operating system after hackers slipped malware into its official software downloads and in-app updates. In a security advisory, the company said Windows x64 installation and update packages for version 4.38.2 of Mailbird Next, its newer email client, had been modified to include malware. The dodgy downloads and their legitimate counterparts both carried the 4.38.2 version number, so running that version doesn't necessarily mean a user's machine is infected. Mailbird says it has notified all potentially affected customers, but hasn't said how many there are and didn’t respond to The Register’s questions. Mac and mobile users escaped the attack. The company released version 4.39.1, which automatically checks for and removes the identified malware and displays an in-app security alert if it finds anything nasty lurking on the machine. However, Mailbird is recommending that customers whose computers were infected go one step further and perform a clean installation of Windows, since removing the malware doesn't rule out the possibility that attackers made other changes to their machines. The malware appears t",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Mailbird Next",
+          "quote": "version 4.38.2 of Mailbird Next"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "software supply chain attack",
+          "quote": "hackers slipped malware into its official software downloads and in-app updates"
+        }
+      ],
+      "headline": "Mailbird Windows downloads trojanized; company advises reinstalling the OS",
+      "takeaway": "Official x64 installers and updates for version 4.38.2 of Mailbird Next carried malware, and a legitimate build shares that version number. Version 4.39.1 removes the malware, but affected users are told to reinstall Windows.",
+      "position": 10
+    },
+    {
+      "id": "c6029a329cbb578a",
+      "group": "vendors",
+      "source": "jamf",
+      "source_name": "Jamf",
+      "title": "Beyond the CVE Count: What “in-the-wild” Exploits Reveal About 0-day Mobile Attacks",
+      "url": "https://www.jamf.com/blog/mobile-zero-day-attacks-in-the-wild-cves/",
+      "published": "2026-12-15T16:54:00+00:00",
+      "excerpt": "Exploited mobile zero-days cluster in browsers, GPU drivers and kernel privilege escalation, showing what attackers target beyond raw CVE counts.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "apple"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "mobile zero-day exploits",
+          "quote": "What “in-the-wild” Exploits Reveal About 0-day Mobile Attacks"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "0107375c61aaae4b",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Windows 11 throws a TPM tantrum after November update",
+      "url": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678",
+      "published": "2026-12-15T16:28:00+00:00",
+      "excerpt": "Microsoft is investigating high CPU usage, slow sign-ins, and freezes on some Windows 11 devices without a Trusted Platform Module (TPM) or using certain third-party virtual TPM configurations following November's security update. The Windows Service Host process, svchost.exe, which hosts background services, might show high CPU usage in Task Manager, and there's a chance Event Viewer will report repeated KeyPreGenTask failures with error codes 0x80090010 or 0x80090030 . Microsoft says the issue can also affect virtual desktop infrastructure (VDI) environments. Windows 11 requires TPM 2.0, although workarounds allow installation without meeting that requirement. The reported problems involve missing TPMs and some virtual implementations, but Microsoft has not yet explained the underlying fault. Microsoft recommends enabling TPM 2.0 where available. Administrators unable to do so immediately can apply a Known Issue Rollback through a configured Group Policy, followed by a restart. Hotpatched devices require additional steps before the rollback can apply. In 2024, Microsoft doubled down on TPM 2.0, calling it \"a necessity for a secure and future-proof Windows 11\" and a \"key requireme",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "patching",
+        "virtual-desktops"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "high CPU usage, slow sign-ins, and freezes on some Windows 11 devices"
+        },
+        {
+          "name": "Trusted Platform Module",
+          "quote": "devices without a Trusted Platform Module (TPM)"
+        }
+      ],
+      "ideas": [],
+      "headline": "November Windows 11 update causes high CPU and slow sign-ins without TPM",
+      "takeaway": "Devices lacking a TPM or using some third-party virtual TPMs, including VDI, may see svchost CPU spikes, slow sign-ins and freezes. Microsoft recommends enabling TPM 2.0 where possible and is still investigating.",
+      "position": 7
+    },
+    {
+      "id": "1e5e2a11b7a7eb3b",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+      "published": "2026-12-15T16:18:25+00:00",
+      "excerpt": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "coverage": "syndicated",
+      "duplicate_of": "94401b4565181ab6",
+      "tags": [
+        "security",
+        "identity",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Hostile Harbor",
+          "quote": "A phishing kit called Hostile Harbor"
+        },
+        {
+          "name": "Microsoft 365",
+          "quote": "2,800 Microsoft 365 accounts"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "adversary-in-the-middle phishing",
+          "quote": "automate more than 2,800 Microsoft 365 account takeovers"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "a25a99e0abffa7ff",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Expanded nested filtering across Google Workspace log events in the Admin console",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/expanded-nested-filtering-across-google-Workspace-log-events-in-the-Admin-console.html",
+      "published": "2026-12-15T16:01:40+00:00",
+      "excerpt": "Earlier this year, we introduced expanded event fields in Workspace audit logs and nested log filtering for Gmail and Google Drive . We are now expanding nested filtering across all applicable log event data sources in the security investigation tool and the audit and investigation tool, using both the linear filter and the condition builder. Administrators can now filter investigations across supported data sources using four nested attribute groups: Network info (new filter): Filter by IP ASN, Region code, and Subdivision code across applicable log event data sources (such as Admin, Drive, Gmail, Chat, Chrome, Calendar, Meet, Groups, SAML, OAuth, Gemini App, Gemini for Workspace, Gemini Notebook, and Workspace Studio). Resources: Filter by Resource ID, Resource title, Resource type, and Owner details (Owner type and Owner identity) across additional log event data sources where the Resources column is available, including Admin, Assignments, Calendar, Chat, Chrome, Data Migration, Directory Sync, Gemini App, Gemini Notebook, Groups, Groups Enterprise, Keep, Looker Studio, Meet, Meet Hardware, Vault, Voice, and Workspace Studio. Note that classification label filters remain availa",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Google Workspace audit logs",
+          "quote": "nested filtering across Google Workspace log events in the Admin console"
+        },
+        {
+          "name": "Security investigation tool",
+          "quote": "security investigation tool and the audit and investigation tool"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "47a2fd829abc2f8a",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Exchange Server SE CU1 Requires New Product Keys and Adds TLS 1.3 Support",
+      "url": "https://petri.com/exchange-server-se-cu1-licensing-security/",
+      "published": "2026-12-15T14:27:10+00:00",
+      "excerpt": "Key Takeaways: Exchange Server SE CU1 introduces new product key requirements, replacing the Exchange Server 2019 keys previously accepted during upgrades. Microsoft expands TLS 1.3 support and enables ECC certificates by default, alongside updated software prerequisites. Administrators must install the latest security updates separately and verify licensing, prerequisites, and server health after upgrading. Microsoft has released Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE), introducing new licensing requirements, updated prerequisites, and security enhancements for organizations managing on-premises email infrastructure. This update includes fixes for customer-reported issues and security improvements delivered through October 2026. However, administrators must install the latest security update separately to ensure their servers are fully protected. Exchange Server SE CU1 introduces new product key requirements One of the most significant changes is the requirement for a new Exchange Server SE product key. Previously, Exchange SE accepted Exchange Server 2019 product keys to simplify in-place upgrades. Starting with CU1, organizations upgrading servers",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "licensing",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Exchange Server Subscription Edition CU1",
+          "quote": "Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE)"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "TLS 1.3",
+          "quote": "Microsoft expands TLS 1.3 support"
+        }
+      ],
+      "headline": "Exchange Server SE CU1 needs new product keys and adds TLS 1.3",
+      "takeaway": "CU1 replaces the Exchange 2019 keys accepted during upgrades, enables ECC certificates by default and updates prerequisites. Security updates must be installed separately after upgrading.",
+      "position": 9
+    },
+    {
+      "id": "362a7339d9dc8579",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 Mail app was free, but the new Outlook that replaced it puts ads between your emails, and removing them costs $1.99 a month",
+      "url": "https://www.windowslatest.com/2026/12/15/windows-11-mail-app-was-free-but-the-new-outlook-that-replaced-it-puts-ads-between-your-emails-and-removing-them-costs-1-99-a-month/",
+      "published": "2026-12-15T14:25:05+00:00",
+      "excerpt": "Every Windows 11 PC comes with the new Outlook as its default mail app, and on free accounts, it conveniently places ads between your emails, even if you sign in with a Gmail address instead of Outlook.com. Since Microsoft retired Windows Mail at the end of 2024, Windows 11 no longer has a native built-in mail app without ads, so anyone who doesn’t pay for Microsoft 365 has to put up with them. Apple and the ad-loving Google aren’t this pushy. Windows 11’s default mail app is a web app with Ads I’m someone with multiple inboxes. However, I do notice in this particular inbox that I have six unread emails. But then why do I see seven rows here? I’ve never been very good at math. But I can count that much. Six unread emails, seven rows. (Image Courtesy: Windows Latest) Turns out, that row is an ad for Norton VPN sitting on top of my inbox. These come up in both the free Outlook app and its web version. That is, of course, unless you pony up $1.99 a month. I encountered trouble getting ads in the new Outlook After seeing multiple Booking.com advertisements in the Windows 11 Weather app , I went hunting for ads in my inbox this time. Weirdly, I couldn’t find any for some time. But then ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "microsoft-365",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "New Outlook for Windows",
+          "quote": "the new Outlook that replaced it puts ads between your emails"
+        },
+        {
+          "name": "Windows Mail",
+          "quote": "Microsoft retired Windows Mail at the end of 2024"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "61a5d16e9266ff9a",
+      "group": "news",
+      "source": "directions",
+      "source_name": "Directions on Microsoft",
+      "title": "Limit the Damage from Product Churn",
+      "url": "https://www.directionsonmicrosoft.com/limit-the-damage-from-product-churn/",
+      "published": "2026-12-15T13:27:34+00:00",
+      "excerpt": "Fabric and Azure data management services produced a cluster of retirements and other disruptive changes over the last two years. In 2026 alone we learned: Purview Data Governance , Microsoft’s second but (apparently) not final attempt at centralized policy for databases, will retire in 2027 The Power BI Premium P back-end service will be replaced by Fabric Another scalable PostgreSQL service (HorizonDB) appeared that will compete with two other overlapping services, one of which just came to market. Churn like this imposes direct costs on customers. As Andrew Snodgrass observes here , “Each change costs customers a migration, revalidation, code changes, and retraining.” Opportunity costs could be even more important than direct costs: resources spent on migrations aren’t going to AI or other initiatives that can yield a competitive advantage. Churn in Microsoft product lines is common. The vendor is one of the few who can decide to abandon a market or reset a whole product line with no consequences, at least for itself. But what can customers do to cope with migrations? Andrew’s reports mention some proven strategies, from selecting products to designing deployments, that can help",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "retirements",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Purview Data Governance",
+          "quote": "Purview Data Governance... will retire in 2027"
+        },
+        {
+          "name": "Microsoft Fabric",
+          "quote": "The Power BI Premium P back-end service will be replaced by Fabric"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "product churn",
+          "quote": "Limit the Damage from Product Churn"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "34a5efe7b980c485",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“We’ll… laugh at the idea of prompts”: A top Microsoft exec wants AI to do 10 hours of work for every 10 minutes you spend with it",
+      "url": "https://www.windowslatest.com/2026/12/15/well-laugh-at-the-idea-of-prompts-a-top-microsoft-exec-wants-ai-to-do-10-hours-of-work-for-every-10-minutes-you-spend-with-it/",
+      "published": "2026-12-15T10:25:58+00:00",
+      "excerpt": "Microsoft’s Copilot boss, Charles Lamanna , thinks the way we use AI today will look a bit silly in a few years. He wants people to tell Copilot the outcome they’re after and let it keep working in the background, instead of typing one request after another into a chat box. He also has a clear idea of what that does to your job, and unfortunately, being good at prompts isn’t part of the equation. So, what happens now and what should we do? Here’s what Microsoft thinks: Microsoft’s Copilot chief thinks we might laugh at AI prompts in five years Lamanna, Microsoft’s EVP of Copilot, Agents and Platform, sat down with Hassan Bhatti of the Superhuman AI podcast at Ignite in San Francisco in November, and the episode went up on YouTube on December 6. I watched all 25 minutes, and right at the end, he said this: “I don’t know, in five years we’ll kind of look back a little bit and laugh at the idea of prompts. It’s very skeuomorphic. That’s probably not how we want to use it.” https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-EVP-Charles-Lamanna-says-we-will-laugh-at-the-idea-of-prompts-in-5-years.mp4 We’ve seen the word Skeuomorphic used a lot these days in social media,",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Copilot",
+          "quote": "Microsoft’s Copilot boss, Charles Lamanna"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "outcome-based agentic AI",
+          "quote": "tell Copilot the outcome they’re after and let it keep working in the background"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null
+    },
+    {
+      "id": "094527ae0af6ab85",
+      "group": "news",
+      "source": "patchmypc",
+      "source_name": "Patch My PC",
+      "title": "Desktop Onboarding for Windows Autopilot Device Preparation",
+      "url": "https://patchmypc.com/blog/desktop-onboarding-windows-autopilot-device-preparation/?utm_term=rss",
+      "published": "2026-12-15T10:12:55+00:00",
+      "excerpt": "In this blog, I’ll show you how the new desktop onboarding experience in Company Portal works with Windows Autopilot device preparation. We’ll configure it in Intune and, of course, take a look under the hood to see what opens the Company Portal, how it tracks apps and compliance, and when it decides you’re are ready to start using your device. And if you’re wondering what the Digital Markets Act (DMA) has to do with any of this… well, remember that lovely “Continue to sign in?” prompt? What happens after Windows Autopilot device preparation finishes? But first, remember the Account setup phase of the Enrollment Status Page in Windows Autopilot v1? Or did you disable it so long ago that you’ve forgotten what it looked like? I can’t blame you. After staring at Identifying for what felt like an eternity, a lot of us decided to skip Account setup altogether. But as much as we complained about it, at least the user could see Windows was still doing something. With Windows Autopilot device preparation (APDP), there’s no Account setup phase to skip. Once device preparation finishes, the user goes straight to the desktop. Which is great… until someone asks you where Notepad++ is… Even wit",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "autopilot",
+        "intune",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows Autopilot device preparation",
+          "quote": "Desktop Onboarding for Windows Autopilot Device Preparation"
+        },
+        {
+          "name": "Company Portal",
+          "quote": "new desktop onboarding experience in Company Portal"
+        },
+        {
+          "name": "Microsoft Intune",
+          "quote": "We’ll configure it in Intune"
+        },
+        {
+          "name": "Enrollment Status Page",
+          "quote": "Account setup phase of the Enrollment Status Page"
+        }
+      ],
+      "ideas": [],
+      "headline": "Company Portal desktop onboarding now works with Autopilot device preparation",
+      "takeaway": "The new experience tracks apps and compliance after device preparation completes and tells users when the device is ready. Worth reviewing in Intune as a replacement for the old Account setup phase.",
+      "position": 14
+    },
+    {
+      "id": "a9ff4a93e13679bf",
+      "group": "news",
+      "source": "o365itpros",
+      "source_name": "Office 365 for IT Pros",
+      "title": "Microsoft 365 Copilot Adds AI Provenance Markers to Office Documents",
+      "url": "https://office365itpros.com/2026/12/15/office-provenance-markers/?utm_source=rss&utm_medium=rss&utm_campaign=office-provenance-markers",
+      "published": "2026-12-15T07:00:00+00:00",
+      "excerpt": "Using Provenance Markers to Detect Whether Copilot Helped Create a Document Isn’t Quite as Simple as Microsoft Might Hope Message center notification MC1575972 (December 2, 2026), announces enhancements to content provenance for AI-generated text in Office documents. Microsoft began deploying the changes in mid-November, with completion expected in December 2026. . I used Office version 2612 from the Current Channel (preview) and Word for IOS version 2.117.26120441 for my tests. Paul Robichaux helped by testing with Word for macOS Version 16.120, build 26120835. The idea is straightforward. As AI-generated content becomes increasingly common, organizations need some way to establish whether AI participated in creating or modifying documents. Microsoft also points to transparency requirements in Article 50 of the EU AI Act as a reason for introducing provenance information. Microsoft uses three mechanisms: C2PA Content Credentials : Digitally signed metadata identifying files generated by Copilot. Office provenance markers : Metadata inserted into Word, Excel, and PowerPoint documents when AI functionality creates or modifies content. AI-generated text watermarks : Invisible markers",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365 Copilot",
+          "quote": "Microsoft 365 Copilot Adds AI Provenance Markers to Office Documents"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "AI content provenance",
+          "quote": "enhancements to content provenance for AI-generated text in Office documents"
+        }
+      ],
+      "headline": "Copilot adds AI provenance markers to Office documents",
+      "takeaway": "Message center MC1575972 says provenance information for AI-generated text is rolling out through December 2026, linked to EU AI Act transparency requirements. Detection is less straightforward than Microsoft suggests, so test before relying on it.",
+      "position": 13
+    }
+  ],
+  "podcast": {
+    "file": "euc-2026-12-16.mp3",
+    "url": "https://github.com/briantimp/daily-briefing/releases/download/euc-2026-12-16/euc-2026-12-16.mp3",
+    "bytes": 5668124,
+    "duration_seconds": 708,
+    "words": 1638
+  },
+  "script": "Welcome to the Daily Workplace Briefing for Wednesday, the sixteenth of December, 2026. Today is dominated by active exploitation, with attacks on unpatched IIS servers and on Microsoft 365 identities running side by side. We also have a long extension for classic Outlook, a hard deadline for Office Online Server, several Windows update headaches, and a handful of useful admin changes. Let's get started.\n\nFirst, NemesIIS. This is tracked as CVE-2026-142748, a critical remote code execution flaw with a CVSS score of nine point eight. It affects Internet Information Services servers running ASP.NET on the .NET Framework, and an unauthenticated attacker can run code with a specially crafted HTTP request. Microsoft patched it on December eighth, and attackers began exploiting it within hours of disclosure. Researchers at watchTowr saw more than five hundred attempts from over fifty unique IP addresses in the first twenty-four hours. Early activity was about finding vulnerable servers, then attackers moved on to testing command execution and deploying web shells, cryptocurrency miners and remote access malware. The sting is that attackers are going after ASP.NET machine keys, which can preserve unauthorized access even after a server is patched. So patching alone is not enough. Patch, investigate for compromise, and rotate machine keys wherever theft is suspected.\n\nNext, a phishing kit called Hostile Harbor. Huntress ties it to more than two thousand eight hundred ninety successful logins across two hundred eighty-six identities in two hundred sixty-five organizations. It is an adversary-in-the-middle kit, meaning it sits between the victim and the real service to intercept the session. It lures people with messages that appear to come from trusted contacts, opens a Microsoft sign-in app, and quickly enables business email compromise. Unlike most kits, which hand the stolen session to a human operator, this one can script the takeover itself. One approved MFA prompt can become a lasting foothold in as little as eighteen seconds, and access can survive password resets and even session revocation. That makes your response process the key question. Review how you revoke sessions and tokens, and push phishing-resistant MFA, because a simple approval prompt is exactly what this kit exploits.\n\nStaying with Microsoft 365 identity and mail security, Guardio disclosed a flaw it named SoftSeal. It let phishing emails impersonating more than one hundred companies, including GitHub, Cisco and Accenture, pass authentication checks, even where those companies had properly configured their defenses against domain spoofing. The campaign began in October. Guardio detected more than fifty thousand fraudulent messages through its own monitoring and estimates the campaign reached more than ten million users worldwide. The flaw lay in how Exchange Online Protection handled messages arriving through certain inbound connector configurations, abusing Enhanced Filtering for Connectors, a feature meant to help identify the original source of mail routed through intermediary servers. Working from their own Microsoft 365 tenant, the attackers manipulated authentication using falsified sender information. Guardio reported the problem on November ninth, and Microsoft deployed an emergency fix on December sixth, a day after confirming the issue. Guardio has seen no further campaign activity since. Even so, review your inbound connector configurations.\n\nNow some calmer news. Microsoft is extending support for classic Outlook for Windows from twenty twenty-nine to at least twenty thirty-five, bringing it into line with the support timeline for on-premises Exchange Server. A new button will also let users launch new Outlook without closing classic Outlook. Microsoft says it sees strong adoption of new Outlook, including significant growth among enterprise customers, but it is giving enterprises far longer to stay put. Migration guidance has softened as well. Microsoft now recommends making new Outlook the default from March twenty twenty-seven, but says it will not automatically migrate users or change your organization's configuration. An admin center post repeats that it no longer plans to switch customers automatically. For organizations still missing features in new Outlook, that is real breathing room to plan the move at your own pace.\n\nLess relaxed is the deadline for Office Online Server, whose support ends on December thirty-first, just two weeks away. After that date there will be no bug fixes and no technical support, leaving you responsible for any problems that emerge. Office Online Server provides browser-based viewing and editing of Office documents inside on-premises environments, so anything built on it for internal collaboration is affected. Microsoft has published interim security recommendations for organizations that cannot finish migrating in time, but it is clear that temporary safeguards cannot eliminate the risk of unsupported software. Evaluate Microsoft 365 or another supported platform, and treat the new guidance strictly as a stopgap.\n\nOn to Windows updates. Microsoft has resolved a known issue that caused Windows Hello sign-in problems after the December twenty twenty-six security updates were installed. If you saw affected devices in your fleet, check them and apply the fix, and confirm that users can sign in with their usual Windows Hello method again.\n\nA separate issue dates from November's update. Microsoft is investigating high CPU usage, slow sign-ins and freezes on some Windows 11 devices that lack a Trusted Platform Module or use certain third-party virtual TPM configurations. The Windows Service Host process, svchost, may show high CPU in Task Manager, and Event Viewer may log repeated KeyPreGenTask failures with error codes zero x eight zero zero nine zero zero one zero or zero x eight zero zero nine zero zero three zero. Virtual desktop infrastructure environments can be affected too. Windows 11 requires TPM 2.0, though workarounds allow installation without it, and Microsoft has not yet explained the underlying fault. It recommends enabling TPM 2.0 where available. Otherwise, you can apply a Known Issue Rollback through a configured Group Policy and then restart. Hotpatched devices need additional steps before the rollback can apply.\n\nRelated to hardware requirements, Microsoft has reportedly admitted that the next Windows 11 version, twenty-seven H two, will mandate UEFI. Microsoft recently listed Windows twenty-seven H two in its Secure Boot guidance, then quietly removed the reference. Windows 11 has always officially required UEFI, but tools like Rufus and a simple registry change let people bypass the checks and boot on legacy BIOS. The change would effectively block those bypasses, so hardware without UEFI could remain stuck on Windows 10 or older Windows 11 releases. Start auditing now for devices running in BIOS mode or relying on unsupported workarounds, so you know what will need replacing.\n\nFor Exchange admins, Cumulative Update 1 for Exchange Server Subscription Edition is out. The biggest change is a new product key requirement. Exchange Subscription Edition previously accepted Exchange Server 2019 keys to simplify in-place upgrades, and starting with this update that no longer works. The update expands TLS one point three support, enables ECC certificates by default, and updates software prerequisites. It includes customer-reported fixes and security improvements delivered through October, but you must install the latest security update separately to be fully protected. After upgrading, verify licensing, prerequisites and server health.\n\nA supply chain warning now. Mailbird says its Windows x64 installation and update packages for version four point three eight point two of Mailbird Next were modified to include malware, both in official downloads and in-app updates. Legitimate builds carry the same version number, so running that version does not prove a machine is infected. Mailbird says it has notified potentially affected customers but has not said how many there are. Version four point three nine point one automatically checks for and removes the malware and shows an in-app security alert if it finds anything. Because removal does not rule out other changes by the attackers, Mailbird recommends a clean Windows installation for infected machines. Mac and mobile users were not affected.\n\nAnother reminder of firmware-level risk: a Rust-based UEFI wiper called RandReaper was used in a destructive attack against an Israeli company. It is designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. Disk checks are routine, so users may not react to one. It is a useful prompt to think about firmware protections, Secure Boot posture and recovery plans that assume a device may need to be rebuilt.\n\nNow to some admin improvements. Exchange Online has a new tenant-wide option to restrict the Default permission entry on mailbox folders, giving administrators another way to tighten mailbox sharing. Each folder carries Default and Anonymous entries. Exchange Online does not appear to use Anonymous, which applies to unauthenticated callers, so it is best left at None. You can check it with the Get-ExoMailboxFolderPermission cmdlet and reset it with Set-MailboxFolderPermission.\n\nCopilot is also adding provenance markers to Office documents, according to message center post MC1575972. Deployment began in mid-November and should finish in December. Microsoft points to transparency requirements in Article 50 of the EU AI Act. It uses three mechanisms: C2PA Content Credentials, digitally signed metadata identifying files generated by Copilot; Office provenance markers, metadata inserted into Word, Excel and PowerPoint documents when AI creates or modifies content; and invisible watermarks in AI-generated text. Testing across Office, Word for iOS and Word for macOS shows detection is not as simple as Microsoft might hope, so test in your own environment before relying on it for compliance.\n\nFinally, Company Portal's new desktop onboarding experience now works with Autopilot device preparation. Autopilot device preparation has no Account setup phase, so once it finishes, users go straight to the desktop, often unsure what is still installing. The new experience opens Company Portal, tracks apps and compliance, and tells users when the device is ready. It is configured in Intune, and it is worth reviewing as a replacement for the old Account setup phase.\n\nThat's the briefing for today. Patch and rotate keys on IIS, tighten your identity defenses, and mark that December thirty-first date for Office Online Server. Thanks for listening, and I'll be back tomorrow."
+}

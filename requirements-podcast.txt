@@ -1,0 +1,6 @@
+# Text-to-speech. Install torch from the CPU index first (see the workflow) to avoid CUDA wheels.
+kokoro>=0.9.4
+soundfile>=0.12
+numpy
+# English model that Kokoro's text front end (misaki) otherwise downloads on first use
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

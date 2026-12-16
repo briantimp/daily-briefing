@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}How it's made · {{ site.title }}{% endblock %}
+{% block body %}
+<section class="hero">
+  <div class="eyebrow">How it's made</div>
+  <h1>One run each morning, start to finish</h1>
+  <p class="tldr">A scheduled GitHub Actions job runs each edition in turn: gather the feeds, ask Claude to tag and write, then publish in order. Coverage and trend labels are plain code.</p>
+</section>
+<div class="pipeline">
+  <div class="stage">
+    <h3 class="label"><b>01</b> Sources</h3>
+    {% for x in editions %}
+    <div class="card"><strong>{{ x.short }} · {{ x.title }}</strong>
+      {% for group, srcs in x.sources.items() %}<small><em>{{ x.briefing.sections.get(group, group) }}:</em> {{ srcs | map(attribute='name') | join(', ') }}</small><br>{% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+  <div class="stage">
+    <h3 class="label"><b>02</b> Gather</h3>
+    <div class="card"><strong>Feeds &amp; pages</strong><small>RSS (keyword-filtered for broad outlets), link scraping and JSON indexes for vendors without a feed</small></div>
+    <div class="card"><strong>Memory</strong><small>{% for x in editions %}{{ x.short }}: {% for g, d in x.memory.items() %}{{ d }}d{% if not loop.last %}/{% endif %}{% endfor %}{% if not loop.last %} · {% endif %}{% endfor %}<br>never report it twice</small></div>
+  </div>
+  <div class="stage">
+    <h3 class="label"><b>03</b> Analyse</h3>
+    <div class="card"><strong>Tagger</strong><small>Claude: categories, products, ideas, same-event matching</small></div>
+    <div class="card"><strong>Coverage</strong><small>code: independent, syndicated or repeat</small></div>
+    <div class="card"><strong>Lifecycle</strong><small>code: new, rising, back, steady, cooling, quiet</small></div>
+  </div>
+  <div class="stage">
+    <h3 class="label"><b>04</b> Write</h3>
+    <div class="card"><strong>Editor</strong><small>Claude picks the day's most important stories, with a headline and takeaway each</small></div>
+    <div class="card"><strong>Script</strong><small>Claude writes {% for x in editions %}~{{ x.podcast.target_minutes }} min ({{ x.short }}){% if not loop.last %}, {% endif %}{% endfor %} of spoken prose</small></div>
+  </div>
+  <div class="stage">
+    <h3 class="label"><b>05</b> Publish</h3>
+    <div class="card"><strong>1 · Email</strong><small>Microsoft Graph or SMTP, recipients per edition</small></div>
+    <div class="card"><strong>2 · Podcast</strong><small>Kokoro TTS → MP3 → one RSS feed per edition</small></div>
+    <div class="card"><strong>3 · Site &amp; API</strong><small>static pages + JSON on GitHub Pages</small></div>
+  </div>
+</div>
+<div class="narrow">
+  <h2 class="rule"><span>API</span></h2>
+  <ul class="api">
+    <li><code>api/editions.json</code> the editions and where their data lives</li>
+    <li><code>api/&lt;edition&gt;/news.json</code> the last seven briefings</li>
+    <li><code>api/&lt;edition&gt;/news/YYYY-MM-DD.json</code> one day, with every story considered and its coverage label</li>
+    <li><code>api/&lt;edition&gt;/trends.json</code> products, ideas and categories with their lifecycle state</li>
+    <li><code>&lt;edition&gt;/feed.xml</code> the podcast</li>
+  </ul>
+  <p class="hint">Editions: {% for x in editions %}<code>{{ x.id }}</code> ({{ x.title }}){% if not loop.last %}, {% endif %}{% endfor %}</p>
+</div>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}{{ b.title }} · {{ ed.title }}{% endblock %}
+{% block body %}
+<div class="narrow">
+  {% include "_briefing.html" %}
+  <nav class="pager">
+    {% if prev %}<a href="{{ prev.date }}.html">← {{ prev.date | short_date }}</a>{% else %}<span></span>{% endif %}
+    <a href="{{ rel }}api/{{ ed.id }}/news/{{ b.date }}.json">JSON</a>
+    {% if next %}<a href="{{ next.date }}.html">{{ next.date | short_date }} →</a>{% else %}<span></span>{% endif %}
+  </nav>
+</div>
+{% endblock %}

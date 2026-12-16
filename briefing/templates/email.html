@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html><body style="margin:0;background:#f4f4f2;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1d1d1b">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#fff;border-radius:10px">
+<tr><td style="padding:28px 28px 8px">
+  <div style="font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#8a6d1f">{{ ed.title }} · {{ b.date | nice_date }}</div>
+  <h1 style="font-size:22px;line-height:1.25;margin:10px 0 12px">{{ b.title }}</h1>
+  <p style="font-size:15px;line-height:1.55;margin:0 0 8px;color:#444">{{ b.tldr }}</p>
+  {% if b.podcast %}<p style="margin:12px 0 0"><a href="{{ b.podcast.url }}" style="color:#8a6d1f;font-weight:600">▶ Listen ({{ b.podcast.duration_seconds | minutes }})</a></p>{% endif %}
+</td></tr>
+{% for group, section_title in b.sections.items() %}
+{% set items = b.stories | selectattr('group', 'equalto', group) | list %}
+{% if items %}
+<tr><td style="padding:18px 28px 0"><div style="font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:#888;border-bottom:1px solid #eee;padding-bottom:8px">{{ section_title }}</div></td></tr>
+{% for s in items %}
+<tr><td style="padding:14px 28px 0">
+  <a href="{{ s.url }}" style="font-size:16px;font-weight:600;color:#1d1d1b;text-decoration:none">{{ s.headline }}</a>
+  <p style="font-size:14px;line-height:1.5;color:#444;margin:4px 0 2px">{{ s.takeaway }}</p>
+  <div style="font-size:12px;color:#999">{{ s.source_name }}</div>
+</td></tr>
+{% endfor %}
+{% endif %}
+{% endfor %}
+<tr><td style="padding:24px 28px 28px;font-size:12px;color:#999">
+  <a href="{{ cfg.site.base_url }}/{{ ed.id }}/briefings/{{ b.date }}.html" style="color:#8a6d1f">Read on the web</a> · <a href="{{ cfg.site.base_url }}/{{ ed.id }}/trends.html" style="color:#8a6d1f">Trends</a>
+</td></tr>
+</table></td></tr></table>
+</body></html>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>{{ ed.podcast.title }}</title>
+  <link>{{ site.base_url }}/{{ ed.id }}/</link>
+  <atom:link href="{{ site.base_url }}/{{ ed.id }}/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>{{ ed.podcast.description }}</description>
+  <language>en</language>
+  <copyright>{{ site.author }}</copyright>
+  <image>
+    <url>{{ site.base_url }}/static/cover-{{ ed.id }}.jpg</url>
+    <title>{{ ed.podcast.title }}</title>
+    <link>{{ site.base_url }}/{{ ed.id }}/</link>
+  </image>
+  <itunes:image href="{{ site.base_url }}/static/cover-{{ ed.id }}.jpg"/>
+  <itunes:author>{{ site.author }}</itunes:author>
+  <itunes:summary>{{ ed.podcast.description }}</itunes:summary>
+  <itunes:owner>
+    <itunes:name>{{ site.author }}</itunes:name>
+    <itunes:email>{{ cfg.podcast.owner_email }}</itunes:email>
+  </itunes:owner>
+  <itunes:type>episodic</itunes:type>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="{{ cfg.podcast.category }}"/>
+  {% for b in episodes %}
+  <item>
+    <title>{{ b.date }}: {{ b.title }}</title>
+    <description>{{ b.tldr }}</description>
+    <link>{{ site.base_url }}/{{ ed.id }}/briefings/{{ b.date }}.html</link>
+    <guid isPermaLink="false">{{ ed.id }}-{{ b.date }}</guid>
+    <pubDate>{{ b.date | rfc822 }}</pubDate>
+    <enclosure url="{{ b.podcast.url }}" length="{{ b.podcast.bytes }}" type="audio/mpeg"/>
+    <itunes:duration>{{ b.podcast.duration_seconds }}</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  {% endfor %}
+</channel>
+</rss>

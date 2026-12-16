@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block body %}
+{% if b %}
+<div class="grid">
+  <div class="col-main">
+    {% include "_briefing.html" %}
+  </div>
+  <aside class="col-side">
+    <div class="panel">
+      <h3 class="label">What's changing</h3>
+      <p class="hint">Last 14 days vs the 14 before. Only independent stories count.</p>
+      {% if changing %}
+      <ul class="changes">
+        {% for r in changing %}
+        <li><span class="state {{ r.state }}">{{ r.state }}</span><span class="name">{{ r.name }}</span><span class="n">{{ r.recent }}{% if r.previous %} <s>{{ r.previous }}</s>{% endif %}</span></li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p class="hint">Trends appear once a few days of briefings are stored.</p>
+      {% endif %}
+      <a class="more" href="trends.html">All trends →</a>
+    </div>
+    <div class="panel">
+      <h3 class="label">Stories per day · 90 days</h3>
+      <div class="bars" role="img" aria-label="Independent stories per day over the last 90 days">
+        {% for d in daily %}<i style="height: {{ (d.total / peak * 100) | round(1) }}%" title="{{ d.date }}: {{ d.total }}"></i>{% endfor %}
+      </div>
+    </div>
+    {% if earlier %}
+    <div class="panel">
+      <h3 class="label">Earlier briefings</h3>
+      <ul class="earlier">
+        {% for e in earlier %}
+        <li><a href="briefings/{{ e.date }}.html"><span class="d">{{ e.date | short_date }}</span>{{ e.title }}</a></li>
+        {% endfor %}
+      </ul>
+      <a class="more" href="archive.html">Archive →</a>
+    </div>
+    {% endif %}
+  </aside>
+</div>
+{% else %}
+<section class="hero"><h1>No briefing yet</h1><p class="tldr">The first one appears after the next morning run.</p></section>
+{% endif %}
+{% endblock %}

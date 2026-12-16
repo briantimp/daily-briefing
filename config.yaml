@@ -1,0 +1,133 @@
+# Daily briefings: everything you would normally tweak lives here.
+# Each entry under `editions` is its own briefing, podcast, email and section of the site.
+
+site:
+  title: "Daily Briefings"
+  tagline: "What changed today, read and spoken."
+  # Public URL of the GitHub Pages site (no trailing slash). Used in emails and the podcast feeds.
+  base_url: "https://briantimp.github.io/daily-briefing"
+  author: "Your Name"
+  timezone: "Europe/Amsterdam"
+
+llm:
+  model: "claude-sonnet-5-5"
+  # Effort per step: tagging is routine, writing the briefing deserves more care.
+  tag_effort: "low"
+  brief_effort: "medium"
+  script_effort: "medium"
+
+gather:
+  # Only items published within this many hours are considered "today".
+  window_hours: 36
+  max_items_per_source: 15
+
+podcast:
+  enabled: true
+  voice: "af_heart"   # Kokoro voice id, used unless an edition sets its own
+  # Apple Podcasts and Spotify send ownership-verification mail here. It is visible in the public feeds.
+  owner_email: "you@example.com"
+  category: "Technology"
+  # GitHub repo that hosts episodes as release assets, e.g. "you/daily-briefing".
+  # Leave empty to use $GITHUB_REPOSITORY in Actions.
+  repo: "briantimp/daily-briefing"
+
+email:
+  enabled: true
+  # Recipients come from EMAIL_TO_<EDITION ID> (e.g. EMAIL_TO_EUC), falling back to EMAIL_TO.
+
+# Source types:
+#   rss   a feed. Optional `keywords`: keep only items whose title mentions one of them.
+#   html  a news index page, scraped for links that match `link_pattern`.
+#   json  a site's JSON page index (Adobe/Franklin sites), filtered by `path_pattern`.
+# Optional per source: max_items, timeout (seconds), browser_ua: true (for sites that block bots).
+
+editions:
+  ai:
+    title: "Daily AI Briefing"
+    short: "AI"
+    tagline: "What changed in AI today, read and spoken."
+    topic: "AI"
+    audience: "engineers and technical leaders"
+    memory: {ai-news: 7, lab-blogs: 30}   # days a reported URL is remembered, per section
+    briefing:
+      max_stories: 14
+      sections:
+        ai-news: "AI News"
+        lab-blogs: "From the Labs"
+    categories: [models, agents, coding, research, open-source, infrastructure, chips, safety, policy,
+                 business, funding, products, robotics, enterprise]
+    podcast:
+      title: "Daily AI Briefing"
+      description: "A short daily briefing on what changed in AI: model releases, lab announcements, research and policy, read aloud each morning."
+      target_minutes: 12
+    sources:
+      ai-news:
+        - {id: techcrunch-ai,  name: "TechCrunch",        type: rss, url: "https://techcrunch.com/category/artificial-intelligence/feed/"}
+        - {id: verge-ai,       name: "The Verge",         type: rss, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"}
+        - {id: venturebeat-ai, name: "VentureBeat",       type: rss, url: "https://venturebeat.com/category/ai/feed/", browser_ua: true}
+        - {id: ars-ai,         name: "Ars Technica",      type: rss, url: "https://arstechnica.com/ai/feed/"}
+        - {id: mit-tr-ai,      name: "MIT Tech Review",   type: rss, url: "https://www.technologyreview.com/topic/artificial-intelligence/feed"}
+        - {id: simonw,         name: "Simon Willison",    type: rss, url: "https://simonwillison.net/atom/everything/"}
+      lab-blogs:
+        - {id: openai,         name: "OpenAI",            type: rss, url: "https://openai.com/news/rss.xml"}
+        - {id: deepmind,       name: "Google DeepMind",   type: rss, url: "https://deepmind.google/blog/rss.xml"}
+        - {id: google-ai,      name: "Google AI",         type: rss, url: "https://blog.google/technology/ai/rss/"}
+        - {id: huggingface,    name: "Hugging Face",      type: rss, url: "https://huggingface.co/blog/feed.xml"}
+        - {id: nvidia,         name: "NVIDIA",            type: rss, url: "https://blogs.nvidia.com/feed/"}
+        - {id: aws-ml,         name: "AWS Machine Learning", type: rss, url: "https://aws.amazon.com/blogs/machine-learning/feed/"}
+        - {id: anthropic,      name: "Anthropic",         type: html, url: "https://www.anthropic.com/news", link_pattern: "^/news/[a-z0-9-]+$"}
+        - {id: mistral,        name: "Mistral AI",        type: html, url: "https://mistral.ai/news", link_pattern: "^/news/[a-z0-9-]+/?$"}
+
+  euc:
+    title: "Daily Workplace Briefing"
+    short: "EUC"
+    tagline: "End User Computing and Modern Workplace: what changed today, read and spoken."
+    topic: "End User Computing and Modern Workplace (Windows, Microsoft 365, Intune, identity, virtual desktops, Apple and ChromeOS management)"
+    audience: "IT administrators, endpoint engineers and modern workplace consultants"
+    editor_notes: >-
+      Prioritise what admins need to know or act on: retirements, deprecations and deadlines; security updates
+      and actively exploited vulnerabilities affecting endpoints or Microsoft 365; licensing and pricing changes;
+      new management, deployment and security capabilities; general availability over previews. Include a
+      Microsoft 365 Roadmap entry only when it is a notable change. Skip consumer gaming, hardware deals and
+      consumer-only features.
+    memory: {news: 7, microsoft: 30, vendors: 30}
+    briefing:
+      max_stories: 14
+      sections:
+        news: "News & Analysis"
+        microsoft: "From Microsoft"
+        vendors: "Vendors & Platforms"
+    categories: [windows, microsoft-365, teams, copilot, intune, autopilot, identity, security, patching,
+                 virtual-desktops, apple, chromeos, google-workspace, licensing, retirements, roadmap,
+                 exchange, sharepoint-onedrive, frontline]
+    podcast:
+      title: "Daily Workplace Briefing"
+      description: "A short daily briefing on End User Computing and the Modern Workplace: Windows, Microsoft 365, Intune, identity and virtual desktops, read aloud each morning."
+      target_minutes: 12
+    sources:
+      news:
+        - {id: petri,          name: "Petri",             type: rss, url: "https://petri.com/feed/"}
+        - {id: windowslatest,  name: "Windows Latest",    type: rss, url: "https://www.windowslatest.com/feed/"}
+        - {id: o365itpros,     name: "Office 365 for IT Pros", type: rss, url: "https://office365itpros.com/feed/"}
+        - {id: directions,     name: "Directions on Microsoft", type: rss, url: "https://directionsonmicrosoft.com/feed/"}
+        - {id: msendpointmgr,  name: "MSEndpointMgr",     type: rss, url: "https://msendpointmgr.com/feed/"}
+        - {id: patchmypc,      name: "Patch My PC",       type: rss, url: "https://patchmypc.com/feed"}
+        - {id: bleeping,       name: "BleepingComputer",  type: rss, url: "https://www.bleepingcomputer.com/feed/", keywords: &euc_kw [Windows, Microsoft 365, Office, Outlook, Teams, Intune, Entra, Copilot, Exchange, SharePoint, OneDrive, Edge, Defender, Autopilot, Patch Tuesday, Citrix, NetScaler, Omnissa, Horizon, macOS, ChromeOS, Chromebook, VDI, Windows 365, Azure Virtual Desktop, endpoint]}
+        - {id: theregister,    name: "The Register",      type: rss, url: "https://www.theregister.com/headlines.atom", keywords: *euc_kw}
+        - {id: computerworld,  name: "Computerworld",     type: rss, url: "https://www.computerworld.com/feed/", keywords: *euc_kw}
+      microsoft:
+        - {id: m365-blog,      name: "Microsoft 365 Blog", type: rss, url: "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft_365blog"}
+        - {id: windows-itpro,  name: "Windows IT Pro Blog", type: rss, url: "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Windows-ITPro-blog"}
+        - {id: windows-blog,   name: "Windows Blog",      type: rss, url: "https://blogs.windows.com/feed/"}
+        - {id: intune,         name: "Intune Customer Success", type: rss, url: "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=IntuneCustomerSuccess"}
+        - {id: teams-blog,     name: "Microsoft Teams Blog", type: rss, url: "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftTeamsBlog"}
+        - {id: exchange-blog,  name: "Exchange Team Blog", type: rss, url: "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Exchange"}
+        - {id: avd-blog,       name: "Azure Virtual Desktop Blog", type: rss, url: "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=AzureVirtualDesktopBlog"}
+        - {id: ms-security,    name: "Microsoft Security Blog", type: rss, url: "https://www.microsoft.com/en-us/security/blog/feed/", keywords: *euc_kw}
+        - {id: m365-roadmap,   name: "Microsoft 365 Roadmap", type: rss, url: "https://www.microsoft.com/releasecommunications/api/v2/m365/rss", max_items: 25,
+           exclude_keywords: [Dynamics 365, Power Automate, Power Apps, Power BI, Power Pages, Dataverse, Copilot Studio, Customer Insights, Contact Center, Fabric, Viva Glint, Viva Sales]}
+      vendors:
+        - {id: citrix,         name: "Citrix",            type: json, url: "https://www.citrix.com/query-index.json?limit=5000", path_pattern: "^/blogs/\\d{4}-\\d{2}/[a-z0-9-]+$"}
+        - {id: omnissa,        name: "Omnissa",           type: html, url: "https://www.omnissa.com/newsroom/", link_pattern: "^/newsroom/(blog|news|press-releases?)/[a-z0-9-]+/?$", browser_ua: true, timeout: 60}
+        - {id: jamf,           name: "Jamf",              type: rss, url: "https://www.jamf.com/blog/rss/"}
+        - {id: workspace,      name: "Google Workspace Updates", type: rss, url: "https://workspaceupdates.googleblog.com/feeds/posts/default"}

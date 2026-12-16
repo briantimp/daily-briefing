@@ -1,0 +1,92 @@
+name: Daily briefings
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # 05:00 UTC = 06:00 Amsterdam in winter (07:00 in summer)
+  workflow_dispatch:
+    inputs:
+      skip_email:
+        description: "Skip sending the email"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # commit data/ and create episode releases
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-briefing
+  cancel-in-progress: false
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install system packages (TTS)
+        run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
+
+      - name: Install Python packages
+        run: |
+          pip install -r requirements.txt
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-podcast.txt
+
+      - name: Run pipeline
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          EMAIL_TO: ${{ vars.EMAIL_TO }}          # fallback for every edition
+          EMAIL_TO_AI: ${{ vars.EMAIL_TO_AI }}
+          EMAIL_TO_EUC: ${{ vars.EMAIL_TO_EUC }}
+          GRAPH_TENANT_ID: ${{ secrets.GRAPH_TENANT_ID }}
+          GRAPH_CLIENT_ID: ${{ secrets.GRAPH_CLIENT_ID }}
+          GRAPH_CLIENT_SECRET: ${{ secrets.GRAPH_CLIENT_SECRET }}
+          GRAPH_SENDER: ${{ vars.GRAPH_SENDER }}
+          SMTP_HOST: ${{ vars.SMTP_HOST }}
+          SMTP_PORT: ${{ vars.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_FROM: ${{ vars.EMAIL_FROM }}
+        run: python -m briefing run ${{ inputs.skip_email && '--skip-email' || '' }}
+
+      # The steps below also run when one edition failed, so the others still publish.
+      - name: Publish podcast episodes as release assets
+        if: ${{ !cancelled() && hashFiles('out/audio/*.mp3') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for f in out/audio/*.mp3; do
+            tag=$(basename "$f" .mp3)   # <edition>-YYYY-MM-DD
+            gh release create "$tag" "$f" --title "Episode $tag" --notes "Daily briefing $tag" --latest=false \
+              || gh release upload "$tag" "$f" --clobber
+          done
+
+      - name: Commit briefing data and memory
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Briefing $(date -u +%F)"
+          git push
+
+      - if: ${{ !cancelled() }}
+        uses: actions/configure-pages@v5
+      - if: ${{ !cancelled() }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: out/site
+      - id: deploy
+        if: ${{ !cancelled() }}
+        uses: actions/deploy-pages@v4
