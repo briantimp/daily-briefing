@@ -1,0 +1,1063 @@
+{
+  "edition": "ai",
+  "date": "2026-12-17",
+  "title": "AI safety scrutiny, agent security, and Google's school reversal",
+  "tldr": "Former OpenAI and Anthropic researchers allege safety standards were bent under competitive pressure, while AI labs disclosed disrupting a Russian recruitment campaign that used their tools. Agent security drew money and deals, with Cyera raising $1B and Cognition buying Zellic. Google backed off forcing AI features on school Search in an FTC settlement, and Meta's Muse expanded to images, video and glasses.",
+  "generated_at": "2026-12-17T11:33:48+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "92c9fe143be75153",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published": "2026-12-17T00:21:58+00:00",
+      "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Former OpenAI and Anthropic researchers allege safety standards were bent for competitiveness",
+      "takeaway": "Sworn statements from ex-researchers raise questions about whether commercial pressure, employee financial incentives and competition undermine the labs' ability to police their own safety practices. It matters for how far self-governance can be trusted.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e12dc474d54c7d89",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "published": "2026-12-16T18:47:34+00:00",
+      "excerpt": "A shadowy operation trying to recruit foreign nationals to fight for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Facebook and Instagram. This revelation comes as Russia attempts to replenish its military ranks while experiencing record battlefield casualties during Russian President Vladimir Putin’s invasion of Ukraine . The Russian recruitment campaign was revealed in several posts by Anthropic , OpenAI , and Meta , with each US tech company explaining how it subsequently disrupted the Russian recruiters’ use of their respective AI and social media tools. The Russian recruiters The Russian campaign originated from a supposed software company registered in Moscow that acted as a front for “recruiting economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador,” according to the Anthropic blog post published on December 15, 2026. Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "vibe coding",
+          "quote": "vibe-coded software"
+        }
+      ],
+      "headline": "Russian operation used AI tools to recruit foreign fighters for Ukraine",
+      "takeaway": "Anthropic, OpenAI and Meta each reported disrupting a Moscow-fronted campaign that used AI-generated images, vibe-coded software and social apps to recruit job seekers from low-income countries. It shows state-linked misuse of mainstream AI tools.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "0d725b944e4203ef",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "published": "2026-12-16T18:20:59+00:00",
+      "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts. Google will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\" As par … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "AI Overviews",
+          "quote": "a version of Search that does not have AI Overviews, AI Mode, or Lens"
+        },
+        {
+          "name": "AI Mode",
+          "quote": "does not have AI Overviews, AI Mode, or Lens"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google reverses forced AI features in school Search under FTC settlement",
+      "takeaway": "Google will let school administrators choose a Search version without AI Overviews, AI Mode or Lens, and parents will get similar options. Education admins should expect new controls soon.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "202d35a873e19cd7",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "published": "2026-12-16T19:13:34+00:00",
+      "excerpt": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "funding",
+        "safety",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Cyera",
+          "quote": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior"
+        }
+      ],
+      "ideas": [],
+      "headline": "Cyera raises $1B at $20B valuation for agent safety",
+      "takeaway": "The startup sells a platform to monitor and approve AI agent behavior. The round signals strong investor demand for agent governance tooling.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b19ef37a760b6bcf",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "published": "2026-12-16T18:00:00+00:00",
+      "excerpt": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "coding",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "Devin",
+          "quote": "The maker of the AI coding agent Devin has acquired another startup"
+        }
+      ],
+      "ideas": [],
+      "headline": "Cognition acquires Zellic, its second cyber acquisition in two months",
+      "takeaway": "The maker of the Devin coding agent is building out cybersecurity offerings, pointing to AI coding vendors moving into security.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "30892329e164d0fc",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "published": "2026-12-16T16:33:19+00:00",
+      "excerpt": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom. In an interview with The Verge , Sottiaux says OpenAI … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "products",
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "OpenAI says next year's agent focus is simplicity",
+      "takeaway": "OpenAI's Thibault Sottiaux says the goal for 2027 is making agentic AI as easy as possible to use, as labs seek wider customer bases amid public concern.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "aaac714959859e17",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "published": "2026-12-17T01:09:22+00:00",
+      "excerpt": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Muse",
+          "quote": "Users of Meta's Muse agent can now generate images and video"
+        }
+      ],
+      "ideas": [],
+      "headline": "Meta's Muse agent can now generate images and video",
+      "takeaway": "Users can create and share images and video across Meta's apps, widening generative content on its platforms.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "68f5c09a5ec9fbba",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "published": "2026-12-16T20:38:07+00:00",
+      "excerpt": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Muse",
+          "quote": "access Muse's connected apps and services"
+        },
+        {
+          "name": "Meta AI glasses",
+          "quote": "Muse arrives on Meta AI glasses in the US"
+        }
+      ],
+      "ideas": [],
+      "headline": "Muse arrives on Meta AI glasses in the US",
+      "takeaway": "Wearers can access Muse's connected apps and services, continue conversations across devices and set a custom wake word.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3b39e73c89f9729a",
+      "group": "ai-news",
+      "source": "mit-tr-ai",
+      "source_name": "MIT Tech Review",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "published": "2026-12-17T09:40:09+00:00",
+      "excerpt": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself . At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. AI is propping up the US economy and profoundly changing people’s lives, yet the public has very little say in how it’s governed. Little wonder, then, that this year also saw a backlash pick up speed. Here’s what happened in AI in 2026, as captured in 10 charts. Scaling is under pressure Until now, large language models behind chatbots like ChatGPT and Claude have improved by getting bigger. AI companies trained them on enormous amounts of text scraped from the internet using vast banks of computer chips. But this approach, called scaling, is now under pressure because new data is scarce and chips are getting astronomically expensive. The models have already been trained on most of the good-quality data available, and companies are now hunting for new sources, including synthetic data that is itself generated by AI. Computing power is getting harder to co",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research",
+        "business",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "scaling",
+          "quote": "this approach, called scaling, is now under pressure"
+        }
+      ],
+      "headline": "MIT Tech Review charts how AI changed in 2026",
+      "takeaway": "The review cites AI-driven cyberattacks, pressure on scaling, power concentrating in a few countries and companies with China catching up, and a growing public backlash.",
+      "position": 12,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c18d2d13348b14fc",
+      "group": "lab-blogs",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "published": "2026-12-16T20:03:38+00:00",
+      "excerpt": "",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Gemini Live 1",
+          "quote": "Gemini Live 1 and Gemini Live Duplex 1"
+        },
+        {
+          "name": "Gemini Live Duplex 1",
+          "quote": "Gemini Live 1 and Gemini Live Duplex 1"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1",
+      "takeaway": "DeepMind announced new models aimed at more natural voice conversations. The post excerpt gives no further detail.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "30f148b3656e2817",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "published": "2026-12-16T16:43:51+00:00",
+      "excerpt": "AI agents can now move money, make consequential decisions, and act on a company’s behalf. Their value grows with the responsibility we can safely give them. So what work are we ready to trust agents with? In my first post , I introduced Trust in Depth, a way to earn the confidence to give agents more autonomy without losing control. Earning that confidence starts with understanding what makes an agent’s work hard to trust. Giving an agent a job means trusting more than a single decision. Agents work in loops: taking a step, seeing what happened, and deciding what to do next. They might repeat that process hundreds or thousands of times on the way to a goal, and they can take different paths. Say an agent gets each step right 99.9 percent of the time. That sounds great. But if none of its mistakes were caught, a 1,000-step task would finish correctly only about 37 percent of the time. Agents can catch many of their own mistakes, but not all, and some steps, like canceling a reservation, can’t be undone. The system must account for what happens when a step goes wrong. One response is keeping a person in the loop to approve every step. But approvals slow the work and can become a rub",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "safety",
+        "enterprise"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "Trust in Depth",
+          "quote": "I introduced Trust in Depth, a way to earn the confidence to give agents more autonomy"
+        }
+      ],
+      "headline": "AWS outlines 'Trust in Depth' for giving agents more autonomy",
+      "takeaway": "AWS argues long agent loops compound errors: 99.9% per-step accuracy yields only about 37% success on a 1,000-step task if mistakes go uncaught. It frames layered controls as the way to extend autonomy safely.",
+      "position": 10,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4aa231e980a9aa15",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "published": "2026-12-16T19:53:32+00:00",
+      "excerpt": "Organizations with large, distributed estates must protect a growing attack surface as alert volume grows. A security operations center (SOC) can prioritize urgent detections, but it often can’t investigate each signal before a threat actor moves through an environment, which can take only minutes. To address this challenge, Sevii built an Autonomous Defense and Remediation (ADR) platform on Amazon Web Services (AWS) . ADR uses Amazon Bedrock to execute autonomous agents known as Cyber Warriors. In this post, we explore Sevii’s AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation for your own environment. Sevii offers an award-winning ADR platform that it classified as Level 6 on the company’s autonomy scale. At this level, the platform uses external and internally generated cyber intelligence to identify threats relevant to a customer, investigate hypotheses, and remediate confirmed threats. Customers define which actions agents can perform autonomously and which require human approval. The problem: Alert volume outpaces SOC speed and scale During a security event, a surge in detections can increase the investigation",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock",
+          "quote": "ADR uses Amazon Bedrock to execute autonomous agents"
+        },
+        {
+          "name": "Sevii Autonomous Defense and Remediation",
+          "quote": "Sevii built an Autonomous Defense and Remediation (ADR) platform"
+        }
+      ],
+      "ideas": [],
+      "headline": "Sevii builds autonomous cyber defense agents on Amazon Bedrock",
+      "takeaway": "Sevii's platform runs Bedrock-based agents to investigate and remediate threats faster than SOC teams can. The post covers architecture and security controls to weigh before adopting autonomous remediation.",
+      "position": 11,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "3b39e73c89f9729a",
+      "group": "ai-news",
+      "source": "mit-tr-ai",
+      "source_name": "MIT Tech Review",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "published": "2026-12-17T09:40:09+00:00",
+      "excerpt": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself . At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. AI is propping up the US economy and profoundly changing people’s lives, yet the public has very little say in how it’s governed. Little wonder, then, that this year also saw a backlash pick up speed. Here’s what happened in AI in 2026, as captured in 10 charts. Scaling is under pressure Until now, large language models behind chatbots like ChatGPT and Claude have improved by getting bigger. AI companies trained them on enormous amounts of text scraped from the internet using vast banks of computer chips. But this approach, called scaling, is now under pressure because new data is scarce and chips are getting astronomically expensive. The models have already been trained on most of the good-quality data available, and companies are now hunting for new sources, including synthetic data that is itself generated by AI. Computing power is getting harder to co",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research",
+        "business",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "scaling",
+          "quote": "this approach, called scaling, is now under pressure"
+        }
+      ],
+      "headline": "MIT Tech Review charts how AI changed in 2026",
+      "takeaway": "The review cites AI-driven cyberattacks, pressure on scaling, power concentrating in a few countries and companies with China catching up, and a growing public backlash.",
+      "position": 12,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d38864acedf2e5e3",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "published": "2026-12-17T04:53:24+00:00",
+      "excerpt": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Higgsfield",
+          "quote": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "aaac714959859e17",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "published": "2026-12-17T01:09:22+00:00",
+      "excerpt": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Muse",
+          "quote": "Users of Meta's Muse agent can now generate images and video"
+        }
+      ],
+      "ideas": [],
+      "headline": "Meta's Muse agent can now generate images and video",
+      "takeaway": "Users can create and share images and video across Meta's apps, widening generative content on its platforms.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "92c9fe143be75153",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published": "2026-12-17T00:21:58+00:00",
+      "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Former OpenAI and Anthropic researchers allege safety standards were bent for competitiveness",
+      "takeaway": "Sworn statements from ex-researchers raise questions about whether commercial pressure, employee financial incentives and competition undermine the labs' ability to police their own safety practices. It matters for how far self-governance can be trusted.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a3b6b3dc0232cb19",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "enterprise",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "ChatGPT",
+          "quote": "PerfectTed uses ChatGPT, Codex and the OpenAI API"
+        },
+        {
+          "name": "Codex",
+          "quote": "PerfectTed uses ChatGPT, Codex and the OpenAI API"
+        },
+        {
+          "name": "OpenAI API",
+          "quote": "PerfectTed uses ChatGPT, Codex and the OpenAI API"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b73be5befe4e4c39",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "published": "2026-12-16T23:54:15+00:00",
+      "excerpt": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "products",
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "Datasette Enrichments",
+          "quote": "Datasette Enrichments provides a way to apply row-by-row transformations to a table"
+        },
+        {
+          "name": "Datasette Agent",
+          "quote": "The latest release adds support for Datasette Agent"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a1f889bda2d5c64e",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "published": "2026-12-16T22:17:40+00:00",
+      "excerpt": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ed5ba5242edb101e",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "published": "2026-12-16T22:01:11+00:00",
+      "excerpt": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "coverage": "repeat",
+      "duplicate_of": "dfe2ff371af286e8",
+      "tags": [
+        "models",
+        "safety",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Gemini Titanium",
+          "quote": "Google launches Titanium, its first dedicated frontier cyber model"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8195dd3023e62261",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "published": "2026-12-16T20:48:54+00:00",
+      "excerpt": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "coverage": "repeat",
+      "duplicate_of": "d915026b37ebb46a",
+      "tags": [
+        "policy",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "36772ae28dc62255",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "published": "2026-12-16T20:40:00+00:00",
+      "excerpt": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "68f5c09a5ec9fbba",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "published": "2026-12-16T20:38:07+00:00",
+      "excerpt": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Muse",
+          "quote": "access Muse's connected apps and services"
+        },
+        {
+          "name": "Meta AI glasses",
+          "quote": "Muse arrives on Meta AI glasses in the US"
+        }
+      ],
+      "ideas": [],
+      "headline": "Muse arrives on Meta AI glasses in the US",
+      "takeaway": "Wearers can access Muse's connected apps and services, continue conversations across devices and set a custom wake word.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c537745b043f1a10",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "published": "2026-12-16T20:36:31+00:00",
+      "excerpt": "This post is co-written with Allie Rawson, Jin Baik, and Erica Won from Listen Labs. A product team has three early messaging directions for onboarding and one launch date. Before writing the final copy, the team wants to hear what customers care about and why. Teams often A/B test the finished copy after launch. Interviews help earlier, while the messaging is still taking shape. Today, that question starts a long chain of work. A researcher writes the goal, drafts the study guide and screener questions, recruits respondents, reads the transcripts, and builds the slide deck. Each handoff takes time. The findings end up in slides, far from the business data that the team uses to decide. Your research team needs one workspace where an agent runs a study from goal to findings. The agent keeps the context between steps and asks for your approval before launch. You can describe a research question in plain language. The same conversation then produces a study design, a live study, and findings with sourced quotes. This post shows how to build that workspace with AWS Quick and the Listen Labs MCP server . AWS Quick is the agent workspace, Listen Labs runs AI-moderated customer interviews",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "AWS Quick",
+          "quote": "Build agentic customer research workflows with AWS Quick and Listen Labs"
+        },
+        {
+          "name": "Listen Labs",
+          "quote": "co-written with ... Listen Labs"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c18d2d13348b14fc",
+      "group": "lab-blogs",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "published": "2026-12-16T20:03:38+00:00",
+      "excerpt": "",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Gemini Live 1",
+          "quote": "Gemini Live 1 and Gemini Live Duplex 1"
+        },
+        {
+          "name": "Gemini Live Duplex 1",
+          "quote": "Gemini Live 1 and Gemini Live Duplex 1"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google DeepMind introduces Gemini Live 1 and Gemini Live Duplex 1",
+      "takeaway": "DeepMind announced new models aimed at more natural voice conversations. The post excerpt gives no further detail.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4aa231e980a9aa15",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "published": "2026-12-16T19:53:32+00:00",
+      "excerpt": "Organizations with large, distributed estates must protect a growing attack surface as alert volume grows. A security operations center (SOC) can prioritize urgent detections, but it often can’t investigate each signal before a threat actor moves through an environment, which can take only minutes. To address this challenge, Sevii built an Autonomous Defense and Remediation (ADR) platform on Amazon Web Services (AWS) . ADR uses Amazon Bedrock to execute autonomous agents known as Cyber Warriors. In this post, we explore Sevii’s AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation for your own environment. Sevii offers an award-winning ADR platform that it classified as Level 6 on the company’s autonomy scale. At this level, the platform uses external and internally generated cyber intelligence to identify threats relevant to a customer, investigate hypotheses, and remediate confirmed threats. Customers define which actions agents can perform autonomously and which require human approval. The problem: Alert volume outpaces SOC speed and scale During a security event, a surge in detections can increase the investigation",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock",
+          "quote": "ADR uses Amazon Bedrock to execute autonomous agents"
+        },
+        {
+          "name": "Sevii Autonomous Defense and Remediation",
+          "quote": "Sevii built an Autonomous Defense and Remediation (ADR) platform"
+        }
+      ],
+      "ideas": [],
+      "headline": "Sevii builds autonomous cyber defense agents on Amazon Bedrock",
+      "takeaway": "Sevii's platform runs Bedrock-based agents to investigate and remediate threats faster than SOC teams can. The post covers architecture and security controls to weigh before adopting autonomous remediation.",
+      "position": 11,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "202d35a873e19cd7",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "published": "2026-12-16T19:13:34+00:00",
+      "excerpt": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "funding",
+        "safety",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Cyera",
+          "quote": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior"
+        }
+      ],
+      "ideas": [],
+      "headline": "Cyera raises $1B at $20B valuation for agent safety",
+      "takeaway": "The startup sells a platform to monitor and approve AI agent behavior. The round signals strong investor demand for agent governance tooling.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e12dc474d54c7d89",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "published": "2026-12-16T18:47:34+00:00",
+      "excerpt": "A shadowy operation trying to recruit foreign nationals to fight for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Facebook and Instagram. This revelation comes as Russia attempts to replenish its military ranks while experiencing record battlefield casualties during Russian President Vladimir Putin’s invasion of Ukraine . The Russian recruitment campaign was revealed in several posts by Anthropic , OpenAI , and Meta , with each US tech company explaining how it subsequently disrupted the Russian recruiters’ use of their respective AI and social media tools. The Russian recruiters The Russian campaign originated from a supposed software company registered in Moscow that acted as a front for “recruiting economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador,” according to the Anthropic blog post published on December 15, 2026. Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "vibe coding",
+          "quote": "vibe-coded software"
+        }
+      ],
+      "headline": "Russian operation used AI tools to recruit foreign fighters for Ukraine",
+      "takeaway": "Anthropic, OpenAI and Meta each reported disrupting a Moscow-fronted campaign that used AI-generated images, vibe-coded software and social apps to recruit job seekers from low-income countries. It shows state-linked misuse of mainstream AI tools.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9275ebe2ac62daf2",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "published": "2026-12-16T18:30:00+00:00",
+      "excerpt": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone. Meta says the beta is \"starting with a focused set of expe … Read the full story at The Verge.",
+      "coverage": "syndicated",
+      "duplicate_of": "68f5c09a5ec9fbba",
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Muse",
+          "quote": "Meta is starting to roll out Muse on its AI smart glasses"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "0d725b944e4203ef",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "published": "2026-12-16T18:20:59+00:00",
+      "excerpt": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts. Google will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\" As par … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "AI Overviews",
+          "quote": "a version of Search that does not have AI Overviews, AI Mode, or Lens"
+        },
+        {
+          "name": "AI Mode",
+          "quote": "does not have AI Overviews, AI Mode, or Lens"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google reverses forced AI features in school Search under FTC settlement",
+      "takeaway": "Google will let school administrators choose a Search version without AI Overviews, AI Mode or Lens, and parents will get similar options. Education admins should expect new controls soon.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b19ef37a760b6bcf",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "published": "2026-12-16T18:00:00+00:00",
+      "excerpt": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "coding",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "Devin",
+          "quote": "The maker of the AI coding agent Devin has acquired another startup"
+        }
+      ],
+      "ideas": [],
+      "headline": "Cognition acquires Zellic, its second cyber acquisition in two months",
+      "takeaway": "The maker of the Devin coding agent is building out cybersecurity offerings, pointing to AI coding vendors moving into security.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "46b9f3270f04e9ec",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "published": "2026-12-16T17:49:10+00:00",
+      "excerpt": "On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children's data. An FTC official told Reuters that the settlement also represents a big win for parents who objected to Google's initial plan to offer no way to disable AI features when kids use its search tools at school. Amid calls for AI moratoriums in public schools in major cities, Google insisted that the inclusion of the features was “non-negotiable,” but the FTC deal forced a reversal. Google will now “let parents and schools use its online search engine without AI mode,” Reuters reported. Read full article Comments",
+      "coverage": "syndicated",
+      "duplicate_of": "0d725b944e4203ef",
+      "tags": [
+        "policy",
+        "business"
+      ],
+      "products": [
+        {
+          "name": "Gemini",
+          "quote": "deceptively rolled out Gemini to users under the age of 13"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "395f6404293c7bca",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "published": "2026-12-16T17:39:53+00:00",
+      "excerpt": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "coverage": "syndicated",
+      "duplicate_of": "0d725b944e4203ef",
+      "tags": [
+        "policy",
+        "products"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "30f148b3656e2817",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "published": "2026-12-16T16:43:51+00:00",
+      "excerpt": "AI agents can now move money, make consequential decisions, and act on a company’s behalf. Their value grows with the responsibility we can safely give them. So what work are we ready to trust agents with? In my first post , I introduced Trust in Depth, a way to earn the confidence to give agents more autonomy without losing control. Earning that confidence starts with understanding what makes an agent’s work hard to trust. Giving an agent a job means trusting more than a single decision. Agents work in loops: taking a step, seeing what happened, and deciding what to do next. They might repeat that process hundreds or thousands of times on the way to a goal, and they can take different paths. Say an agent gets each step right 99.9 percent of the time. That sounds great. But if none of its mistakes were caught, a 1,000-step task would finish correctly only about 37 percent of the time. Agents can catch many of their own mistakes, but not all, and some steps, like canceling a reservation, can’t be undone. The system must account for what happens when a step goes wrong. One response is keeping a person in the loop to approve every step. But approvals slow the work and can become a rub",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "safety",
+        "enterprise"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "Trust in Depth",
+          "quote": "I introduced Trust in Depth, a way to earn the confidence to give agents more autonomy"
+        }
+      ],
+      "headline": "AWS outlines 'Trust in Depth' for giving agents more autonomy",
+      "takeaway": "AWS argues long agent loops compound errors: 99.9% per-step accuracy yields only about 37% success on a 1,000-step task if mistakes go uncaught. It frames layered controls as the way to extend autonomy safely.",
+      "position": 10,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6b0fccccf5abfd0f",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "published": "2026-12-16T16:35:00+00:00",
+      "excerpt": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds . They have a large number of pelican patients right now, and would appreciate your financial support . Tags: wildlife",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "30892329e164d0fc",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "published": "2026-12-16T16:33:19+00:00",
+      "excerpt": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom. In an interview with The Verge , Sottiaux says OpenAI … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "products",
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "OpenAI says next year's agent focus is simplicity",
+      "takeaway": "OpenAI's Thibault Sottiaux says the goal for 2027 is making agentic AI as easy as possible to use, as labs seek wider customer bases amid public concern.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e221b2fc995f732d",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "published": "2026-12-16T00:00:00+00:00",
+      "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "enterprise",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "Daybreak",
+          "quote": "Brex is testing Daybreak in application security"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily AI Briefing for December seventeenth, twenty twenty-six. Today we look at fresh allegations about safety standards at two leading labs, a Russian recruitment campaign that ran on mainstream AI tools, and big money moving into agent security. We also cover product and policy shifts from Google, Meta and OpenAI, and we finish with some practical thinking on how much to trust agents, plus a look back at the year in AI.\n\nFirst, safety. TechCrunch reports on sworn statements from former OpenAI and Anthropic researchers. According to the report, those statements raise questions about whether commercial pressure, employee financial incentives and fierce competition undermine the labs' ability to police their own safety practices. The excerpt is short, and the specific allegations are not in the material we have, so treat the details with care and avoid reading more into it than is there. Still, the broader point matters for engineers and technical leaders. Much of today's approach to frontier AI safety rests on self-governance, meaning the companies set their own thresholds, run their own evaluations and decide whether they have been met. Sworn statements are a different kind of evidence from blog posts or open letters, because they carry legal weight. If people who worked inside these companies say standards bent under competitive pressure, and that financial incentives played a part, it weakens the case that voluntary commitments are enough. For anyone building on these models, it is a reminder to ask what independent checks exist. Watch for responses from the labs and for any interest from regulators.\n\nNext, a story about misuse. Anthropic, OpenAI and Meta each published posts describing how they disrupted a Russian recruitment operation. According to Ars Technica, the campaign tried to recruit foreign nationals to fight for the Russian military in Ukraine. It used AI-generated images, vibe-coded software, and social apps such as Facebook and Instagram. Anthropic's post, dated December fifteenth, says the operation came from a supposed software company registered in Moscow that served as a front. Its targets were economically vulnerable job seekers in low-income countries, including Zimbabwe, the Democratic Republic of Congo and Ecuador. The context is Russia trying to replenish its ranks while it suffers record battlefield casualties in its invasion of Ukraine. Two things stand out. First, state-linked actors are using mainstream tools for ordinary operational work, such as making images and quickly building software, rather than anything exotic. Second, three companies disclosing the same campaign from their own vantage points suggests coordinated reporting is becoming a pattern. Security teams should expect more of these joint disclosures.\n\nNow to education. Google has reversed its policy of requiring AI Overviews and other AI features in school-focused products, as part of a settlement with the Federal Trade Commission. In a blog post on Wednesday, Chris Phillips, Google's vice president and general manager of education, said administrators will soon be able to choose a version of Search that does not have AI Overviews, AI Mode or Lens. That version will still include the Web, Images, Videos, News and Books tabs. Parents will also get similar options for their children's accounts. The notable part is the reversal itself, since the features had been required rather than optional in these products. If you administer Google for Education, expect new controls to appear soon, and start thinking now about which version students should get and how you will explain that choice to teachers and families. It also shows that regulators are willing to press on how AI is switched on for children by default.\n\nOn to money in agent security. Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at twenty billion dollars after raising one billion. The pitch is simple. As companies hand agents more responsibility, someone has to watch what those agents do and approve what they are allowed to do. A round of this size signals strong investor demand for governance tooling, and it suggests that buyers see agent oversight as its own product category rather than a feature of existing security suites. Related, Cognition, the maker of the coding agent Devin, has acquired Zellic, its second cybersecurity acquisition in two months. The excerpt says only that Cognition is building out its cybersecurity offerings, but the direction is clear. AI coding vendors appear to be moving into security, which makes sense when agents that write and change code also create new risks that someone has to check. Watch whether other coding tool makers follow with similar deals.\n\nStaying with agents, OpenAI's Thibault Sottiaux, head of core products and platforms, told The Verge that the theme for next year is simplicity. The industry has informally labeled each year since the agent hype took off. There was a year of ideation, then experimentation, then deployment, and most recently a year of agents becoming able to handle real-world tasks. Sottiaux frames twenty twenty-seven as a year of streamlining, with the goal of making agentic AI as easy as possible for people to use. OpenAI and other labs hope that approach will expand their customer bases, even as public concern about AI looms in the background. For technical leaders, the implication is that setup, configuration and everyday friction may become the main battleground, and that the buyers will increasingly be people who are not engineers.\n\nGoogle DeepMind also announced two new models, Gemini Live one and Gemini Live Duplex one, aimed at more natural voice conversations. The post excerpt gives no further detail, so we do not know how they differ or when developers can use them. The name Duplex hints at conversation that flows in both directions, but that is an inference, not something the material confirms. We will wait for specifics before judging.\n\nMeta had two Muse updates. First, users of the Muse agent can now generate images and video and share them across Meta's various apps. That widens the amount of generative content flowing through the platforms, which matters given the Russian campaign we discussed earlier, since the same services host both creation and distribution. Second, Muse is arriving on Meta AI glasses in the US. The upgrade lets wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word. Taken together, Meta is pushing Muse from a chat assistant toward something that follows users across screens, feeds and wearable hardware.\n\nTwo posts from AWS follow. The first outlines an approach called Trust in Depth, a way to earn the confidence to give agents more autonomy without losing control. Its core argument is about compounding error. Agents can now move money and make consequential decisions, and their value grows with the responsibility we can safely give them. But agents work in loops, taking a step, seeing what happened and deciding what to do next, sometimes hundreds or thousands of times, and they can take different paths. If an agent is right ninety-nine point nine percent of the time per step, and none of its mistakes are caught, a thousand-step task finishes correctly only about thirty-seven percent of the time. Agents catch many of their own errors but not all, and some actions, like canceling a reservation, cannot be undone. Putting a person on every approval is one answer, but approvals slow the work and can become a rubber stamp. The post argues for layered controls instead.\n\nThe second AWS post describes how Sevii built an autonomous defense and remediation platform on Amazon Bedrock. Its agents, called Cyber Warriors, investigate and remediate threats. The problem it targets is that a security operations center can prioritize urgent detections but often cannot investigate every signal before an attacker moves through an environment, which can take only minutes. Sevii rates its platform Level six on its own autonomy scale, where it uses external and internal intelligence to identify relevant threats, investigate hypotheses and remediate confirmed ones. Customers define which actions agents may take alone and which need human approval. The post covers the architecture, a customer deployment and the security controls to weigh before adopting autonomous remediation, which pairs neatly with the Trust in Depth argument.\n\nFinally, MIT Technology Review charts how AI changed in twenty twenty-six, in ten charts. It describes a crazy year in which the technology was used to launch massive cyberattacks, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the boom concentrated power among a handful of countries and companies, with China quickly catching up to the US. AI is propping up the US economy and changing lives, yet the public has little say in how it is governed, so a backlash picked up speed. The review also says scaling is under pressure. Models have improved by getting bigger, but good new data is scarce, companies are turning to synthetic data generated by AI, and chips are getting astronomically expensive.\n\nThat is the briefing for today. Thanks for listening, and we will be back tomorrow."
+}

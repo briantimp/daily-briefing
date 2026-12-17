@@ -1,0 +1,754 @@
+{
+  "edition": "euc",
+  "date": "2026-12-17",
+  "title": "Exploited HTTP.sys flaw and Secure Boot gating",
+  "tldr": "Microsoft says a recently patched Windows HTTP.sys flaw is now being exploited, and it has confirmed that future Windows 11 versions will require the Windows UEFI CA 2023 Secure Boot certificate. Intune ended CNAME auto-discovery for Windows MDM-only enrollment on December 15, and Microsoft is adding Edge data to Copilot personalization behind an admin policy.",
+  "generated_at": "2026-12-17T11:35:01+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "d334b4e949920d9d",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "published": "2026-12-17T11:19:46+00:00",
+      "excerpt": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "HTTP.sys",
+          "quote": "flaw recently patched in the Windows HTTP.sys kernel driver"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows HTTP.sys 'IIS2Bleed' flaw now exploited in attacks",
+      "takeaway": "Microsoft warned that attackers are exploiting a high-severity flaw, recently patched, in the Windows HTTP.sys kernel driver. Confirm the fix is deployed, prioritising systems that expose HTTP.sys.",
+      "position": 1,
+      "action": "act_now",
+      "due": ""
+    },
+    {
+      "id": "1815bcd80105e282",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft confirms it’ll block future Windows 11 versions on fully supported PCs missing one Secure Boot certificate, and how to check yours",
+      "url": "https://www.windowslatest.com/2026/12/17/microsoft-confirms-itll-block-future-windows-11-versions-on-fully-supported-pcs-missing-one-secure-boot-certificate-and-how-to-check-yours/",
+      "published": "2026-12-17T11:34:14+00:00",
+      "excerpt": "Microsoft has quietly confirmed that it’ll block you from installing future major versions of Windows 11 on a PC that’s missing a specific Secure Boot certificate update. This could affect you even if your PC officially supports Windows 11 and uses UEFI with Secure Boot turned on. In a support document seen by Windows Latest, Microsoft has warned that you’ll need a certificate called Windows UEFI CA 2023 , as it’s becoming a new system requirement for future releases. Even if you have fully capable hardware, you won’t be able to download or install newer versions of Windows without the CA 2023 certificate. It is worth noting that Windows 11 has always required UEFI with support for Secure Boot, but you’ve never had to turn it on to meet that requirement. Microsoft allowed you to bypass the requirements and keep using Windows. That isn’t changing, but Microsoft is adding another requirement, which mandates CA 2023 certificates Now, if you look at the System Information window on one of my Lenovo PCs, you’ll notice that it ticks both boxes, with BIOS Mode set to UEFI and Secure Boot State set to On. But even a PC that meets all the requirements on paper could be missing Windows UEFI ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "block you from installing future major versions of Windows 11"
+        },
+        {
+          "name": "Windows UEFI CA 2023",
+          "quote": "you’ll need a certificate called Windows UEFI CA 2023"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Secure Boot",
+          "quote": "missing one Secure Boot certificate"
+        }
+      ],
+      "headline": "Future Windows 11 versions will require the Windows UEFI CA 2023 certificate",
+      "takeaway": "Microsoft confirmed that PCs missing the Windows UEFI CA 2023 Secure Boot certificate will be blocked from installing future major Windows 11 versions, even on fully supported hardware. Check certificate status across your fleet and plan the update.",
+      "position": 2,
+      "action": "deadline",
+      "due": ""
+    },
+    {
+      "id": "5a1b77e7177e45db",
+      "group": "news",
+      "source": "directions",
+      "source_name": "Directions on Microsoft",
+      "title": "Compass Point: AI Flex Payment Plans, Outlook Reprieve, Ignite’s Data Impact",
+      "url": "https://www.directionsonmicrosoft.com/compass-point-ai-flex-payment-plans-outlook-reprieve-ignites-data-impact/",
+      "published": "2026-12-17T04:03:39+00:00",
+      "excerpt": "Welcome to our latest installment of the monthly Directions on Microsoft Compass Point report, where we look ahead at emerging Microsoft technologies and product strategies that may impact your operations in the future. In this issue, we touch on a new unified payment plan for AI consumption and offer a recap of Microsoft’s surprisingly busy database dance card at the Ignite conference last month. Also explored, Outlook’s delayed migration schedule and the uncertain future of the Microsoft Priva privacy management family. AI Flex Plan: A Unified Consumption Commitment Quick Take: AI Flex Plan looks to be the successor to a number of Microsoft’s Pre-Purchase plans that focus on managing AI consumption in the enterprise. In Sep. 2026, Microsoft began testing a new “Flex Plan” purchasing option among its Cloud Solution Provider (CSP) partners. At Ignite in November, it took the wraps off one of these plans, the AI Flex Plan . Microsoft’s AI Flex Plan pitch, as articulated at Ignite: “Instead of managing separate budgets for Copilot credits, GitHub services, Foundry tokens, and security workloads, customers can commit to a single AI investment pool that spans Microsoft’s AI portfolio.”",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "licensing",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "AI Flex Plan",
+          "quote": "AI Flex Plan looks to be the successor to a number of Microsoft’s Pre-Purchase plans"
+        },
+        {
+          "name": "Microsoft Priva",
+          "quote": "uncertain future of the Microsoft Priva privacy management family"
+        },
+        {
+          "name": "Classic Outlook for Windows",
+          "quote": "Outlook’s delayed migration schedule"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft tests AI Flex Plan as unified AI consumption commitment",
+      "takeaway": "Directions on Microsoft says the AI Flex Plan looks set to succeed several pre-purchase plans for AI consumption. It was tested with CSP partners from September and announced at Ignite. The report also notes a delayed Outlook migration schedule.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ccc2327040bc1ae7",
+      "group": "microsoft",
+      "source": "intune",
+      "source_name": "Intune Customer Success",
+      "title": "Preparing for end of support for CNAME auto-discovery in Windows MDM-only enrollment",
+      "url": "https://techcommunity.microsoft.com/t5/intune-customer-success/preparing-for-end-of-support-for-cname-auto-discovery-in-windows/ba-p/4564973",
+      "published": "2026-12-16T00:21:42+00:00",
+      "excerpt": "Today, some organizations use an EnterpriseEnrollment DNS CNAME record to automatically direct devices to the Microsoft enrollment service during Windows MDM-only enrollment. Starting December 15, 2026, as part of our ongoing efforts to simplify and modernize enrollment experiences, Microsoft Intune will end support for CNAME-based auto-discovery in Windows MDM-only enrollment scenarios. This change reduces dependency on DNS-based discovery while providing a more consistent enrollment experience moving forward. After this change, users may need to enter the Microsoft enrollment server URL if it’s not already provided by the enrollment experience: https://enrollment.manage.microsoft.com/enrollmentserver/discovery.svc Who this change affects Your organization may be affected if: You use Windows MDM-only enrollment. You have configured an EnterpriseEnrollment DNS CNAME record. Your enrollment process depends on DNS record to automatically discover the enrollment service. You likely aren't affected if you exclusively use: Microsoft Entra join enrollment Microsoft Entra hybrid join enrollment Other enrollment methods that don't rely on EnterpriseEnrollment CNAME discovery How the user e",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "windows",
+        "retirements"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Intune",
+          "quote": "Microsoft Intune will end support for CNAME-based auto-discovery"
+        },
+        {
+          "name": "Windows MDM-only enrollment",
+          "quote": "Windows MDM-only enrollment"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "CNAME auto-discovery",
+          "quote": "EnterpriseEnrollment DNS CNAME record"
+        }
+      ],
+      "headline": "Intune ends CNAME auto-discovery for Windows MDM-only enrollment",
+      "takeaway": "From December 15, 2026, Intune no longer supports EnterpriseEnrollment CNAME auto-discovery in Windows MDM-only enrollment. Affected users may need to enter the enrollment server URL manually, so review your DNS-based enrollment setup and user guidance.",
+      "position": 3,
+      "action": "deadline",
+      "due": "2026-12-15"
+    },
+    {
+      "id": "11ed496abe00a12f",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
+      "published": "2026-12-17T00:15:34+00:00",
+      "excerpt": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue. This feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot. Browsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared. GA date: February CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "Personalize Microsoft 365 Copilot responses with Edge browsing data"
+        },
+        {
+          "name": "Microsoft 365 Copilot",
+          "quote": "Microsoft 365 Copilot can use Microsoft Edge browsing data"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge browsing data can personalize Microsoft 365 Copilot responses",
+      "takeaway": "Copilot can use Edge browsing data, including page content, for more relevant answers. The feature is off by default and requires an admin to enable a new Edge policy before users can opt in. Review the data handling implications.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9387aecebb6332e3",
+      "group": "microsoft",
+      "source": "windows-blog",
+      "source_name": "Windows Blog",
+      "title": "Announcing Experimental build for 16 December 2026",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026/",
+      "published": "2026-12-16T22:05:24+00:00",
+      "excerpt": "Hello Windows Insiders, Today, we’re releasing a new Windows 11 Insider Preview build to the Experimental channel, following Monday’s releases to the Beta, Beta (26H1) and Experimental (Future Platforms) channels. Release notes can be found here: Experimental: Build 26340.10280 Notable new features: [New Windows Search] More capabilities are continuing to roll out in the new Windows Search experience, making it easier to get things done directly from search. You can now perform calculations and unit conversions inline and use new actions to open Terminal or Command Prompt as an administrator, connect to your VPN, and adjust the taskbar position. New Windows Search showing a VPN connection action, an inline unit conversion, and an inline calculation. [File Explorer] The drag-and-drop experience in File Explorer is being improved to make it more reliable and visually consistent. Updates include dependable icon and thumbnail previews, better scaling, and improved tooltips that support dark mode. Thanks, Stephen and the Windows Insider Program team",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 Insider Preview Build 26340.10280",
+          "quote": "Experimental: Build 26340.10280"
+        },
+        {
+          "name": "New Windows Search",
+          "quote": "new Windows Search experience"
+        },
+        {
+          "name": "File Explorer",
+          "quote": "drag-and-drop experience in File Explorer is being improved"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows Experimental build adds Search actions and File Explorer drag-and-drop fixes",
+      "takeaway": "Build 26340.10280 extends the new Windows Search with inline calculations and unit conversions, plus actions such as opening an elevated Terminal or connecting to a VPN. File Explorer drag-and-drop is also being improved.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d6995c33d8b70779",
+      "group": "microsoft",
+      "source": "windows-blog",
+      "source_name": "Windows Blog",
+      "title": "Edge makes the most of your memory with improved sleeping tabs",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/",
+      "published": "2026-12-16T17:05:51+00:00",
+      "excerpt": "Sleeping tabs have been quietly saving memory in Microsoft Edge since their debut in 2020 . With new improvements, we're now able to return even more memory by default, freeing up your system resources for other tasks. What are sleeping tabs? Sleeping tabs free up memory used by tabs you haven't looked at in a while. When Microsoft Edge spots an inactive background tab, it pauses everything running in it, so your device can put that memory to better use. Come back, and the tab picks up right where you left off, without a full reload. The result: 17.5 trillion MB of memory saved in 2026, without interruptions to your browsing. Sooner to sleep, more memory saved We tested a simple idea: what if tabs went to sleep faster? We cut the timer from 2 hours to 15 minutes . Among devices with the highest memory usage, Edge used about 138 MB 1 less. Savings and performance may vary by usage and device. So, starting with Microsoft Edge 152, tabs sleep after 15 minutes by default. Prefer a different timing? Go to Settings and more ( … ) > Settings > System and performance and pick a duration from the dropdown menu under Memory . Fewer discarded tabs, faster comebacks Less memory pressure means ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "improved sleeping tabs"
+        },
+        {
+          "name": "Sleeping tabs",
+          "quote": "Sleeping tabs free up memory used by tabs you haven't looked at in a while"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge sleeping tabs improved to save more memory by default",
+      "takeaway": "Microsoft cut the sleeping tab timer from 2 hours to 15 minutes in testing. Among devices with the highest memory usage, Edge used about 138 MB less.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "88c6efc608835d92",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+      "published": "2026-12-16T17:36:05+00:00",
+      "excerpt": "We’re now including Gemini for business, Google’s AI assistant and agent for multi-step work with business privacy and admin controls, in eligible Google Workspace Business plans. Using the Gemini agent across web, mobile, and Workspace apps, teams can turn Gmail threads and Drive files into reports, run Deep Research, and build reusable skills. What is included in Google Workspace Business plans: Business Standard and Business Plus: Gemini for business on web and mobile with higher built-in usage limits. The same Gemini agent works inside Gmail, Docs, Drive, Calendar, Chat 1:1 direct messages, and Workspace Studio. It carries shared context across apps, runs multi-step and scheduled tasks, and uses admin-approved connectors under one policy set. Business Starter: Gemini for business on web and mobile. Admins stay in control Keep existing work intact: Opted-in accounts retain access to the classic Gemini app, preserving past chats and Gems. Predictable billing and usage: Per-user Gemini usage limits are included to get started and scale based on your Workspace edition, with options to expand capacity through a higher Business edition, a Gemini for business Team plan, or prepaid pay",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Gemini for business",
+          "quote": "including Gemini for business... in eligible Google Workspace Business plans"
+        },
+        {
+          "name": "Google Workspace Studio",
+          "quote": "Workspace Studio"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google adds Gemini agent to Workspace Business plans with admin controls",
+      "takeaway": "Gemini for business is now included in eligible Workspace Business plans, with the agent working across Gmail, Docs, Drive and Calendar under admin-managed policies. Admins should review the controls and connectors.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "1815bcd80105e282",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft confirms it’ll block future Windows 11 versions on fully supported PCs missing one Secure Boot certificate, and how to check yours",
+      "url": "https://www.windowslatest.com/2026/12/17/microsoft-confirms-itll-block-future-windows-11-versions-on-fully-supported-pcs-missing-one-secure-boot-certificate-and-how-to-check-yours/",
+      "published": "2026-12-17T11:34:14+00:00",
+      "excerpt": "Microsoft has quietly confirmed that it’ll block you from installing future major versions of Windows 11 on a PC that’s missing a specific Secure Boot certificate update. This could affect you even if your PC officially supports Windows 11 and uses UEFI with Secure Boot turned on. In a support document seen by Windows Latest, Microsoft has warned that you’ll need a certificate called Windows UEFI CA 2023 , as it’s becoming a new system requirement for future releases. Even if you have fully capable hardware, you won’t be able to download or install newer versions of Windows without the CA 2023 certificate. It is worth noting that Windows 11 has always required UEFI with support for Secure Boot, but you’ve never had to turn it on to meet that requirement. Microsoft allowed you to bypass the requirements and keep using Windows. That isn’t changing, but Microsoft is adding another requirement, which mandates CA 2023 certificates Now, if you look at the System Information window on one of my Lenovo PCs, you’ll notice that it ticks both boxes, with BIOS Mode set to UEFI and Secure Boot State set to On. But even a PC that meets all the requirements on paper could be missing Windows UEFI ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "block you from installing future major versions of Windows 11"
+        },
+        {
+          "name": "Windows UEFI CA 2023",
+          "quote": "you’ll need a certificate called Windows UEFI CA 2023"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Secure Boot",
+          "quote": "missing one Secure Boot certificate"
+        }
+      ],
+      "headline": "Future Windows 11 versions will require the Windows UEFI CA 2023 certificate",
+      "takeaway": "Microsoft confirmed that PCs missing the Windows UEFI CA 2023 Secure Boot certificate will be blocked from installing future major Windows 11 versions, even on fully supported hardware. Check certificate status across your fleet and plan the update.",
+      "position": 2,
+      "action": "deadline",
+      "due": ""
+    },
+    {
+      "id": "d334b4e949920d9d",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "published": "2026-12-17T11:19:46+00:00",
+      "excerpt": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "HTTP.sys",
+          "quote": "flaw recently patched in the Windows HTTP.sys kernel driver"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows HTTP.sys 'IIS2Bleed' flaw now exploited in attacks",
+      "takeaway": "Microsoft warned that attackers are exploiting a high-severity flaw, recently patched, in the Windows HTTP.sys kernel driver. Confirm the fix is deployed, prioritising systems that expose HTTP.sys.",
+      "position": 1,
+      "action": "act_now",
+      "due": ""
+    },
+    {
+      "id": "656753777b5707b5",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
+      "url": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
+      "published": "2026-12-17T10:15:00+00:00",
+      "excerpt": "Microsoft's Raymond Chen explained why notification icons hung around in the Windows notification area until the mouse pointer moved over them. Part of the reason was to shame developers into fixing buggy code. The notification area turned up with Windows 95. It's the area to the far right of the Windows taskbar, next to the clock, and shows a variety of icons. Some come from Windows; others come from third-party applications. Some are orphans, left over when an application doesn't tidy up after itself when it closes. According to Chen, this lingering of icons was the result of an engineering trade-off in Windows 95: \"a bias toward not wasting code and memory to mitigate the effects of people doing things that should have been caught during acceptance testing.\" In those days, Windows didn't have a thread pool (Chen wrote that one wouldn't arrive until Windows 2000), so the Windows Explorer team would have had to come up with their own miniature thread pool. Then Explorer could have monitored the process that created the notification icon and removed it when the process exited. \"I mean they could have,\" writes Chen in his Old New Thing blog, \"but that would be a lot of code to write",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows notification area",
+          "quote": "notification icons hung around in the Windows notification area"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1fb79d3060669837",
+      "group": "news",
+      "source": "o365itpros",
+      "source_name": "Office 365 for IT Pros",
+      "title": "Outlook Classic Extends Support to at Least 2035",
+      "url": "https://office365itpros.com/2026/12/17/outlook-classic-support-2035/?utm_source=rss&utm_medium=rss&utm_campaign=outlook-classic-support-2035",
+      "published": "2026-12-17T07:00:00+00:00",
+      "excerpt": "Microsoft Moves Outlook Classic’s Support Date Out Six Years In a Christmas present for the Outlook community, Microsoft published message center notification MC1594989 on 16 December 2026 to announce that they are “ extending the support timeline for classic Outlook for Windows from 2029 to at least 2035 .” Pushing out the previously announced date of “ at least 2029 ” by a minimum of six years is just good sense. It follows the move to remove automatic migration from the opt-out stage earlier this month, a move that was universally welcomed by fans of the classic client. Aside from the message center post, Microsoft says that they don’t plan to publish a public announcement until January 2027. If you don’t have access to message center posts, you can read the text of MC1594989 here . Microsoft emphasized that their direction is to move customers to the New Outlook for Windows. The new Outlook can run alongside its classic counterpart, and Microsoft recently introduced a classic Outlook style to make the new client more closely resemble its predecessor (Figure 1). Figure 1: The New Outlook styled to look like Outlook classic Collectively, these signs point to a gradual realization",
+      "coverage": "repeat",
+      "duplicate_of": "0ea4c10abbc0ecc9",
+      "tags": [
+        "microsoft-365",
+        "exchange",
+        "retirements"
+      ],
+      "products": [
+        {
+          "name": "Classic Outlook for Windows",
+          "quote": "extending the support timeline for classic Outlook for Windows from 2029 to at least 2035"
+        },
+        {
+          "name": "New Outlook for Windows",
+          "quote": "move customers to the New Outlook for Windows"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5a1b77e7177e45db",
+      "group": "news",
+      "source": "directions",
+      "source_name": "Directions on Microsoft",
+      "title": "Compass Point: AI Flex Payment Plans, Outlook Reprieve, Ignite’s Data Impact",
+      "url": "https://www.directionsonmicrosoft.com/compass-point-ai-flex-payment-plans-outlook-reprieve-ignites-data-impact/",
+      "published": "2026-12-17T04:03:39+00:00",
+      "excerpt": "Welcome to our latest installment of the monthly Directions on Microsoft Compass Point report, where we look ahead at emerging Microsoft technologies and product strategies that may impact your operations in the future. In this issue, we touch on a new unified payment plan for AI consumption and offer a recap of Microsoft’s surprisingly busy database dance card at the Ignite conference last month. Also explored, Outlook’s delayed migration schedule and the uncertain future of the Microsoft Priva privacy management family. AI Flex Plan: A Unified Consumption Commitment Quick Take: AI Flex Plan looks to be the successor to a number of Microsoft’s Pre-Purchase plans that focus on managing AI consumption in the enterprise. In Sep. 2026, Microsoft began testing a new “Flex Plan” purchasing option among its Cloud Solution Provider (CSP) partners. At Ignite in November, it took the wraps off one of these plans, the AI Flex Plan . Microsoft’s AI Flex Plan pitch, as articulated at Ignite: “Instead of managing separate budgets for Copilot credits, GitHub services, Foundry tokens, and security workloads, customers can commit to a single AI investment pool that spans Microsoft’s AI portfolio.”",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "licensing",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "AI Flex Plan",
+          "quote": "AI Flex Plan looks to be the successor to a number of Microsoft’s Pre-Purchase plans"
+        },
+        {
+          "name": "Microsoft Priva",
+          "quote": "uncertain future of the Microsoft Priva privacy management family"
+        },
+        {
+          "name": "Classic Outlook for Windows",
+          "quote": "Outlook’s delayed migration schedule"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft tests AI Flex Plan as unified AI consumption commitment",
+      "takeaway": "Directions on Microsoft says the AI Flex Plan looks set to succeed several pre-purchase plans for AI consumption. It was tested with CSP partners from September and announced at Ignite. The report also notes a delayed Outlook migration schedule.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "11ed496abe00a12f",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583238",
+      "published": "2026-12-17T00:15:34+00:00",
+      "excerpt": "Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue. This feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot. Browsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared. GA date: February CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "Personalize Microsoft 365 Copilot responses with Edge browsing data"
+        },
+        {
+          "name": "Microsoft 365 Copilot",
+          "quote": "Microsoft 365 Copilot can use Microsoft Edge browsing data"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge browsing data can personalize Microsoft 365 Copilot responses",
+      "takeaway": "Copilot can use Edge browsing data, including page content, for more relevant answers. The feature is off by default and requires an admin to enable a new Edge policy before users can opt in. Review the data handling implications.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9387aecebb6332e3",
+      "group": "microsoft",
+      "source": "windows-blog",
+      "source_name": "Windows Blog",
+      "title": "Announcing Experimental build for 16 December 2026",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026/",
+      "published": "2026-12-16T22:05:24+00:00",
+      "excerpt": "Hello Windows Insiders, Today, we’re releasing a new Windows 11 Insider Preview build to the Experimental channel, following Monday’s releases to the Beta, Beta (26H1) and Experimental (Future Platforms) channels. Release notes can be found here: Experimental: Build 26340.10280 Notable new features: [New Windows Search] More capabilities are continuing to roll out in the new Windows Search experience, making it easier to get things done directly from search. You can now perform calculations and unit conversions inline and use new actions to open Terminal or Command Prompt as an administrator, connect to your VPN, and adjust the taskbar position. New Windows Search showing a VPN connection action, an inline unit conversion, and an inline calculation. [File Explorer] The drag-and-drop experience in File Explorer is being improved to make it more reliable and visually consistent. Updates include dependable icon and thumbnail previews, better scaling, and improved tooltips that support dark mode. Thanks, Stephen and the Windows Insider Program team",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 Insider Preview Build 26340.10280",
+          "quote": "Experimental: Build 26340.10280"
+        },
+        {
+          "name": "New Windows Search",
+          "quote": "new Windows Search experience"
+        },
+        {
+          "name": "File Explorer",
+          "quote": "drag-and-drop experience in File Explorer is being improved"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows Experimental build adds Search actions and File Explorer drag-and-drop fixes",
+      "takeaway": "Build 26340.10280 extends the new Windows Search with inline calculations and unit conversions, plus actions such as opening an elevated Terminal or connecting to a VPN. File Explorer drag-and-drop is also being improved.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "da6af6a7a52aaeba",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Exclusive: Lenovo Legion 7n is the first gaming laptop with NVIDIA RTX Spark, and it’s built on the Legion 7a 15",
+      "url": "https://www.windowslatest.com/2026/12/17/exclusive-lenovo-legion-7n-is-the-first-gaming-laptop-with-nvidia-rtx-spark-and-its-built-on-the-legion-7a-15/",
+      "published": "2026-12-16T22:00:04+00:00",
+      "excerpt": "Lenovo is getting ready to launch a Legion gaming laptop powered by NVIDIA’s RTX Spark , and Windows Latest has obtained its official images. The Lenovo Legion 7n puts NVIDIA’s Arm-based superchip inside a white Legion body with a lit-up keyboard, a speaker grille on the hinge, and exhaust vents at the back. Apart from the chip, there’s no word on specs or price, but the launch is likely a few weeks away. As you might know, every RTX Spark laptop on sale right now, from the Surface Laptop Ultra to the Dell XPS 16, is a slim creator or work machine (which I like, by the way). As far as we can tell, the Legion 7n is the first one that looks like a proper gaming laptop, for people who want a Legion that can also run local AI models and heavy creative apps. Lenovo Legion 7n is the first RTX Spark laptop that looks like it’s meant for gaming To no one’s surprise, “n” stands for NVIDIA, as with the Yoga Pro 9n and the Yoga 9n 2-in-1 , Lenovo’s two RTX Spark laptops so far, and both of them look gorgeous. Lenovo Legion 7n with NVIDIA RTX Spark, front view. Credit: Windows Latest The lid has the shiny Legion logo, and a small lip at the top holds the webcam. Open it, and you’ll see a speak",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Lenovo Legion 7n",
+          "quote": "Lenovo Legion 7n is the first gaming laptop with NVIDIA RTX Spark"
+        },
+        {
+          "name": "NVIDIA RTX Spark",
+          "quote": "powered by NVIDIA’s RTX Spark"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ef643490de0d7338",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Classic Outlook just won: Microsoft adds six more years of support, to at least 2035, and stops forcing the switch to new Outlook on Windows",
+      "url": "https://www.windowslatest.com/2026/12/16/classic-outlook-just-won-microsoft-adds-six-more-years-of-support-to-at-least-2035-and-stops-forcing-the-switch-to-new-outlook-on-windows/",
+      "published": "2026-12-16T18:02:42+00:00",
+      "excerpt": "It looks like Microsoft has finally come to the realization that a lot of us who use Outlook Classic would rather use it for another decade than switch to New Outlook. As exclusively reported by Windows Latest last week, Microsoft quietly abandoned its plan to force New Outlook on users in March 2027. Now, it’s also extending support for Outlook Classic by six years, until at least 2035. “Support for classic Outlook for Windows is extended from 2029 to at least 2035, aligning with Exchange Server on-premises,” Microsoft noted in an admin alert first seen by Windows Latest. You can only see the alert if you’re an admin of a Microsoft 365 organization, but I’m expecting a public announcement soon. “Both Outlook desktop apps will remain fully supported as we continue to deliver Copilot capabilities, visual improvements, and a more consistent experience across both apps,” Microsoft added. At this point, I wouldn’t be surprised if Outlook Classic sticks around beyond 2035, and I believe Microsoft is no longer confident in New Outlook. But what exactly was supposed to happen to Outlook Classic in 2029? Microsoft announced plans to kill off Outlook Classic a long time ago, but it was in M",
+      "coverage": "repeat",
+      "duplicate_of": "0ea4c10abbc0ecc9",
+      "tags": [
+        "microsoft-365",
+        "exchange",
+        "retirements"
+      ],
+      "products": [
+        {
+          "name": "Classic Outlook for Windows",
+          "quote": "extending support for Outlook Classic by six years, until at least 2035"
+        },
+        {
+          "name": "New Outlook for Windows",
+          "quote": "abandoned its plan to force New Outlook on users in March 2027"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "88c6efc608835d92",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Bringing the Gemini agent and new admin controls to Google Workspace Business plans",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+      "published": "2026-12-16T17:36:05+00:00",
+      "excerpt": "We’re now including Gemini for business, Google’s AI assistant and agent for multi-step work with business privacy and admin controls, in eligible Google Workspace Business plans. Using the Gemini agent across web, mobile, and Workspace apps, teams can turn Gmail threads and Drive files into reports, run Deep Research, and build reusable skills. What is included in Google Workspace Business plans: Business Standard and Business Plus: Gemini for business on web and mobile with higher built-in usage limits. The same Gemini agent works inside Gmail, Docs, Drive, Calendar, Chat 1:1 direct messages, and Workspace Studio. It carries shared context across apps, runs multi-step and scheduled tasks, and uses admin-approved connectors under one policy set. Business Starter: Gemini for business on web and mobile. Admins stay in control Keep existing work intact: Opted-in accounts retain access to the classic Gemini app, preserving past chats and Gems. Predictable billing and usage: Per-user Gemini usage limits are included to get started and scale based on your Workspace edition, with options to expand capacity through a higher Business edition, a Gemini for business Team plan, or prepaid pay",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Gemini for business",
+          "quote": "including Gemini for business... in eligible Google Workspace Business plans"
+        },
+        {
+          "name": "Google Workspace Studio",
+          "quote": "Workspace Studio"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google adds Gemini agent to Workspace Business plans with admin controls",
+      "takeaway": "Gemini for business is now included in eligible Workspace Business plans, with the agent working across Gmail, Docs, Drive and Calendar under admin-managed policies. Admins should review the controls and connectors.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d6995c33d8b70779",
+      "group": "microsoft",
+      "source": "windows-blog",
+      "source_name": "Windows Blog",
+      "title": "Edge makes the most of your memory with improved sleeping tabs",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/16/edge-makes-the-most-of-your-memory-with-improved-sleeping-tabs/",
+      "published": "2026-12-16T17:05:51+00:00",
+      "excerpt": "Sleeping tabs have been quietly saving memory in Microsoft Edge since their debut in 2020 . With new improvements, we're now able to return even more memory by default, freeing up your system resources for other tasks. What are sleeping tabs? Sleeping tabs free up memory used by tabs you haven't looked at in a while. When Microsoft Edge spots an inactive background tab, it pauses everything running in it, so your device can put that memory to better use. Come back, and the tab picks up right where you left off, without a full reload. The result: 17.5 trillion MB of memory saved in 2026, without interruptions to your browsing. Sooner to sleep, more memory saved We tested a simple idea: what if tabs went to sleep faster? We cut the timer from 2 hours to 15 minutes . Among devices with the highest memory usage, Edge used about 138 MB 1 less. Savings and performance may vary by usage and device. So, starting with Microsoft Edge 152, tabs sleep after 15 minutes by default. Prefer a different timing? Go to Settings and more ( … ) > Settings > System and performance and pick a duration from the dropdown menu under Memory . Fewer discarded tabs, faster comebacks Less memory pressure means ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "improved sleeping tabs"
+        },
+        {
+          "name": "Sleeping tabs",
+          "quote": "Sleeping tabs free up memory used by tabs you haven't looked at in a while"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge sleeping tabs improved to save more memory by default",
+      "takeaway": "Microsoft cut the sleeping tab timer from 2 hours to 15 minutes in testing. Among devices with the highest memory usage, Edge used about 138 MB less.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "251202de11183254",
+      "group": "microsoft",
+      "source": "windows-blog",
+      "source_name": "Windows Blog",
+      "title": "Announcing the Microsoft Store Awards 2026 winners",
+      "url": "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/",
+      "published": "2026-12-16T17:00:50+00:00",
+      "excerpt": "The Microsoft Store Awards celebrate the apps and games that set a high bar for experiences on Windows. This year’s winners show that great Windows experiences can take many forms, from tools that help people create and learn, to apps that make everyday tasks simpler, entertainment more immersive, and technology more accessible. This year’s winners also reflect the breadth of the Windows developer community. More than half were built by solo developers, open-source communities, or small independent teams, recognized alongside some of the biggest names in software and entertainment. Great ideas on Windows can come from anywhere, and these awards celebrate the craft and ambition behind them, regardless of the size of the team. We looked beyond popularity to find apps and games that deliver great experiences on Windows. From thoughtful design and reliability to innovation and everyday value, each finalist was carefully considered and reviewed hands-on to identify the standouts in each category. We're excited to introduce the Microsoft Store Awards 2026 winners! Creativity Winner: Markerpad by Jenius Apps Markerpad captures the freedom of a real whiteboard on Windows. Its large, pen-fi",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Store",
+          "quote": "Microsoft Store Awards 2026 winners"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "361353c9805b433a",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "AI agents in Google Chat now support message streaming and sessions for an improved experience",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html",
+      "published": "2026-12-16T16:23:16+00:00",
+      "excerpt": "With enhancements to the Google Chat API, developers can now build AI agents in Google Chat using real-time message streaming and conversation sessions to provide responsive, multi-turn agent experiences across web, Android, and iOS. Organize conversations into sessions Turning on Agentic features in the Google Cloud console adds an Agent label to your Chat app and moves your app to the Agents Section. It will also organize 1:1 direct messages into separate sessions. Multi-turn task threads: You can start a fresh session for a new topic and revisit past threads from the Recent list Session management APIs: Agents can start sessions, list threads, and update session titles and icons through the Google Chat API. Opt into Agentic features in the Google Cloud console Organize conversation into sessions Stream real-time progress and responses With message streaming, you can follow an agent's progress in 1:1 direct messages, group DMs, and spaces: Live progress and steps: Show a real-time status label (such as \"Thinking…\" or \"Searching documentation…\") with a list of intermediate steps. Incremental text responses: You can view textual responses as they are generated instead of waiting fo",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Google Chat API",
+          "quote": "enhancements to the Google Chat API"
+        },
+        {
+          "name": "Google Chat",
+          "quote": "AI agents in Google Chat"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "AI agents",
+          "quote": "build AI agents in Google Chat using real-time message streaming"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ccc2327040bc1ae7",
+      "group": "microsoft",
+      "source": "intune",
+      "source_name": "Intune Customer Success",
+      "title": "Preparing for end of support for CNAME auto-discovery in Windows MDM-only enrollment",
+      "url": "https://techcommunity.microsoft.com/t5/intune-customer-success/preparing-for-end-of-support-for-cname-auto-discovery-in-windows/ba-p/4564973",
+      "published": "2026-12-16T00:21:42+00:00",
+      "excerpt": "Today, some organizations use an EnterpriseEnrollment DNS CNAME record to automatically direct devices to the Microsoft enrollment service during Windows MDM-only enrollment. Starting December 15, 2026, as part of our ongoing efforts to simplify and modernize enrollment experiences, Microsoft Intune will end support for CNAME-based auto-discovery in Windows MDM-only enrollment scenarios. This change reduces dependency on DNS-based discovery while providing a more consistent enrollment experience moving forward. After this change, users may need to enter the Microsoft enrollment server URL if it’s not already provided by the enrollment experience: https://enrollment.manage.microsoft.com/enrollmentserver/discovery.svc Who this change affects Your organization may be affected if: You use Windows MDM-only enrollment. You have configured an EnterpriseEnrollment DNS CNAME record. Your enrollment process depends on DNS record to automatically discover the enrollment service. You likely aren't affected if you exclusively use: Microsoft Entra join enrollment Microsoft Entra hybrid join enrollment Other enrollment methods that don't rely on EnterpriseEnrollment CNAME discovery How the user e",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "windows",
+        "retirements"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Intune",
+          "quote": "Microsoft Intune will end support for CNAME-based auto-discovery"
+        },
+        {
+          "name": "Windows MDM-only enrollment",
+          "quote": "Windows MDM-only enrollment"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "CNAME auto-discovery",
+          "quote": "EnterpriseEnrollment DNS CNAME record"
+        }
+      ],
+      "headline": "Intune ends CNAME auto-discovery for Windows MDM-only enrollment",
+      "takeaway": "From December 15, 2026, Intune no longer supports EnterpriseEnrollment CNAME auto-discovery in Windows MDM-only enrollment. Affected users may need to enter the enrollment server URL manually, so review your DNS-based enrollment setup and user guidance.",
+      "position": 3,
+      "action": "deadline",
+      "due": "2026-12-15"
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to the Daily Workplace Briefing for Thursday, December seventeenth, twenty twenty-six. Today we have an actively exploited Windows flaw, a Secure Boot certificate requirement that could block future Windows 11 upgrades, an Intune enrollment change that took effect this week, and several updates across Copilot, Microsoft licensing, Windows Insider builds, Google Workspace and Edge. Let's get into it.\n\nFirst, security. Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw in the Windows HTTP.sys kernel driver. The flaw was patched recently, and the reporting from BleepingComputer refers to it as IIS2Bleed. The shift from patched to exploited matters because it changes the urgency. Until now this was a vulnerability you could schedule into a normal cycle. Now attackers have a working method, and the window between a fix and active abuse has closed. HTTP.sys is the kernel-mode driver that handles HTTP requests on Windows, and it sits underneath IIS and other services that listen for web traffic. Because it runs in the kernel, a flaw here deserves more attention than a typical application bug. So the first job is to confirm that the fix is actually deployed, not just approved or sitting in a deployment ring. Prioritise servers that expose HTTP.sys to untrusted networks, such as internet-facing web servers and reverse proxy roles, and then work inward to internal systems. Check your patch compliance reporting for gaps, including machines that were skipped because of maintenance windows or pending reboots. Watch for further guidance from Microsoft on indicators of compromise, and make sure your security team knows the exploitation status has changed.\n\nNext, a change that could affect your Windows 11 upgrade plans. Microsoft has quietly confirmed, in a support document seen by Windows Latest, that PCs missing the Windows UEFI CA twenty twenty-three Secure Boot certificate will be blocked from installing future major versions of Windows 11. That applies even to fully supported hardware. Some background helps here. Windows 11 has always required UEFI with support for Secure Boot, but you never had to actually turn Secure Boot on to meet that requirement, and Microsoft allowed people to bypass the requirements and keep using Windows. That is not changing. What is changing is that Microsoft is adding another requirement on top, which mandates the twenty twenty-three certificate. The tricky part is that a machine can look perfect on paper. System Information can show BIOS Mode as UEFI and Secure Boot State as On, as it did on a Lenovo PC the author tested, and the device can still lack the new certificate. So do not rely on those two checks. Inventory certificate status across your fleet, find the devices that are missing it, and plan how the update will reach them, including any firmware and servicing dependencies. Start now, because this requirement will gate the next major release, and discovering gaps at upgrade time is a painful way to learn about them.\n\nStaying with Microsoft management, Intune ended support for CNAME auto-discovery in Windows MDM-only enrollment on December fifteenth, twenty twenty-six. Some organisations use an EnterpriseEnrollment DNS CNAME record to point devices to the Microsoft enrollment service automatically during enrollment. Microsoft says it is simplifying and modernising enrollment, reducing dependency on DNS-based discovery and giving a more consistent experience going forward. After the change, users may need to type the Microsoft enrollment server address themselves if the enrollment experience does not already supply it. That address is the enrollment server discovery endpoint on the manage dot microsoft dot com enrollment service. You are likely affected if you use Windows MDM-only enrollment, have that CNAME configured, and your process depends on the record to find the service. You are likely not affected if you use exclusively Microsoft Entra join, Microsoft Entra hybrid join, or other enrollment methods that do not rely on CNAME discovery. Review your enrollment documentation, onboarding guides and help desk scripts, and tell users where to find the server address. This is exactly the kind of quiet change that shows up as a spike in enrollment tickets, so a short heads-up to support teams is worthwhile.\n\nOn to Copilot. Microsoft three sixty-five Copilot will be able to use Microsoft Edge browsing data, including page content, to give more relevant, personalised responses. For example, a user could ask Copilot to find an article they read last week, or pages they used to troubleshoot an issue. The feature is off by default, and an admin must first enable a new Edge policy before users can turn it on. After that, users who are signed in to Edge with an Entra ID account and hold an eligible Copilot licence can switch it on in Edge settings or in Copilot. Browsing data is shared only after the user opts in. Shared data is stored in the organisation's Microsoft three sixty-five tenant, handled according to the organisation's policies, and not used to train AI models. InPrivate and guest browsing are excluded, and turning the feature off stops sharing and deletes data that was previously shared. The roadmap lists general availability for February twenty twenty-seven. That gives you time to review privacy, retention and compliance implications, and to talk with legal or data protection teams, before deciding whether to enable the policy.\n\nOn the licensing side, Directions on Microsoft reports that the AI Flex Plan looks set to succeed a number of pre-purchase plans focused on managing AI consumption in the enterprise. Microsoft began testing a Flex Plan purchasing option with Cloud Solution Provider partners in September, and unveiled the AI Flex Plan at Ignite in November. The pitch is that instead of managing separate budgets for Copilot credits, GitHub services, Foundry tokens and security workloads, customers commit to a single AI investment pool across Microsoft's AI portfolio. For anyone who has struggled to forecast AI spending across several products, that consolidation could simplify things, though the details of how it works will matter. The same monthly report also recaps Microsoft's busy database announcements at Ignite, and covers a delayed Outlook migration schedule and the uncertain future of the Priva privacy management family. If you manage licensing or advise customers on renewals, the Outlook timing and the Priva question deserve a closer look before you commit to plans.\n\nFor Windows Insiders, Experimental channel build twenty-six three forty point ten two eighty extends the new Windows Search. You can now perform calculations and unit conversions inline, and use new actions to open Terminal or Command Prompt as an administrator, connect to your VPN, and adjust the taskbar position. File Explorer is also getting attention, with drag and drop being made more reliable and visually consistent. Updates include dependable icon and thumbnail previews, better scaling, and improved tooltips that support dark mode. The build follows Monday's releases to the Beta, Beta twenty-six H one, and Experimental Future Platforms channels. These are preview features, so treat them as a signal of direction and not something to deploy, but admin-level actions in search are worth watching from a security and policy standpoint.\n\nOver at Google, Gemini for business is now included in eligible Workspace Business plans. Business Standard and Business Plus get it on web and mobile with higher built-in usage limits, and the same agent works inside Gmail, Docs, Drive, Calendar, Chat direct messages and Workspace Studio. It carries shared context across apps, runs multi-step and scheduled tasks, and uses admin-approved connectors under one policy set. Business Starter gets Gemini for business on web and mobile. Opted-in accounts keep access to the classic Gemini app, preserving past chats and Gems. Usage limits are per user and scale with your Workspace edition, with options to expand capacity through a higher Business edition, a Gemini for business Team plan, or prepaid usage. Admins should review the controls and connectors before users start experimenting, especially if you manage a mixed environment alongside Microsoft Copilot.\n\nFinally, Edge is getting more aggressive about memory. Sleeping tabs have been saving memory since their debut in twenty twenty, pausing inactive background tabs so the device can use that memory elsewhere, and the tab picks up where you left off without a full reload. Microsoft tested cutting the timer from two hours to fifteen minutes, and among devices with the highest memory usage, Edge used about one hundred thirty-eight megabytes less. Savings will vary by usage and device. Starting with Edge one fifty-two, tabs sleep after fifteen minutes by default. Users can pick a different duration under System and performance in Settings. For admins, it is worth checking whether any line-of-business web apps behave badly when background tabs sleep, and deciding whether to keep the new default.\n\nThat's the briefing for today. Check your HTTP.sys patching first, then start counting Secure Boot certificates, and give your help desk a note about Intune enrollment. Thanks for listening, and I'll be back tomorrow."
+}
