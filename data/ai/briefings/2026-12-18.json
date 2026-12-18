@@ -1,0 +1,1735 @@
+{
+  "edition": "ai",
+  "date": "2026-12-18",
+  "title": "Open models, AI agents and data center power",
+  "tldr": "Mistral released two small open-weight models aimed at Chinese rivals, while Ars Technica reviewed how open models took off in 2026. Meta's Louisiana data center drew scrutiny under a new permitting law, and chip export controls tightened. Concerns grew over AI agents, with banks shifting liability to users and viral GPT-6.3 Astra surveillance claims.",
+  "generated_at": "2026-12-18T11:05:21+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "4e07ec033af03739",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "published": "2026-12-17T18:29:37+00:00",
+      "excerpt": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "open-source"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "open-weight models",
+          "quote": "two smaller, highly capable open-weight models"
+        }
+      ],
+      "headline": "Mistral releases two small open-weight models rivaling Chinese competitors",
+      "takeaway": "Mistral's two smaller open-weight models are said to match Chinese rivals on performance and efficiency. It signals more competition in open models.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c22927eb7e80551d",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "published": "2026-12-17T12:00:05+00:00",
+      "excerpt": "There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source AI is and isn't—and what it can and can't offer. Following a few breakthrough moments in late 2025, many companies and individual developers spent this year using new agentic AI-centric workflows at a large scale, generally with powerful but pricey proprietary models from companies like Anthropic and OpenAI. But by the middle of the year, many of those same companies were realizing that the economics, including the cost of tokens, simply didn't add up. Meanwhile, open-weights models—especially those from Chinese frontier labs—started posting benchmarks that put them only slightly behind those proprietary leaders, often at a fraction of the inference cost. Companies started piloting open models, people became ideological about it, and debates emerged over what does and doesn't count as open source. Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "models",
+        "business"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "open-weights models",
+          "quote": "open-weights models—especially those from Chinese frontier labs—started posting benchmarks"
+        }
+      ],
+      "headline": "Open models gained ground in 2026 as proprietary token costs bit",
+      "takeaway": "Companies found agentic workflows on proprietary models too costly, and open-weight models, especially Chinese ones, came close on benchmarks at a fraction of inference cost. Many began piloting open models.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e3710ea987f1c4f1",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "published": "2026-12-17T13:30:00+00:00",
+      "excerpt": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "policy",
+        "business"
+      ],
+      "products": [
+        {
+          "name": "Meta Muse",
+          "quote": "agents like Meta's Muse or ChatGPT's Dots"
+        },
+        {
+          "name": "ChatGPT Dots",
+          "quote": "agents like Meta's Muse or ChatGPT's Dots"
+        }
+      ],
+      "ideas": [],
+      "headline": "Banks shift liability for AI agent actions onto customers",
+      "takeaway": "Citibank, Bank of America and JPMorgan Chase have warned customers they bear the risk of agents given account access. PNC's updated terms make users responsible for authorized agents' transactions from December 19th.",
+      "position": 3,
+      "action": "deadline",
+      "due": "2026-12-19"
+    },
+    {
+      "id": "f9dc7593f8c6ac65",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published": "2026-12-18T02:01:55+00:00",
+      "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Louisiana approves seven gas plants for Meta data center",
+      "takeaway": "Regulators approved Entergy's plan after debate over whether it complies with Congress's new law meant to keep data centers from raising residents' bills. It tests how AI power demand costs are allocated.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "37307a6af782dd92",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "published": "2026-12-17T19:55:41+00:00",
+      "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "chips"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "chip bricking",
+          "quote": "require tech to ‘brick’ chips and GPUs smuggled into China"
+        }
+      ],
+      "headline": "Lutnick wants export-controlled chips to be bricked if smuggled",
+      "takeaway": "The Commerce Secretary wants chip makers to add software that disables export-controlled chips and GPUs found in banned locations. It could affect chip design and hardware supply.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b0c0ec817ffb3e93",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "published": "2026-12-17T18:53:08+00:00",
+      "excerpt": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured video footage, and work out what people are ty … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "GPT-6.3 Astra",
+          "quote": "turning GPT-6.3 Astra into a surveillance machine"
+        }
+      ],
+      "ideas": [],
+      "headline": "Viral clips claim GPT-6.3 Astra can enable surveillance",
+      "takeaway": "Days after release, users claim the model can guess PINs, read lips and reconstruct shredded documents. The Verge frames these as viral claims, but they raise privacy concerns.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e304c5d074372ba9",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "published": "2026-12-17T15:00:00+00:00",
+      "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show , the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages. You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two. Verge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. He",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "policy"
+      ],
+      "products": [
+        {
+          "name": "Signal",
+          "quote": "president of the Signal Foundation"
+        }
+      ],
+      "ideas": [],
+      "headline": "Signal's Whittaker warns AI agents could end private messaging",
+      "takeaway": "She argues frontier AI agents seeking personal data, including messages, now threaten encryption more than governments do.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8b8747e4cc4c7324",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published": "2026-12-18T01:32:25+00:00",
+      "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Thinking Machines real-time AI model",
+          "quote": "launches its real-time AI model in limited preview"
+        }
+      ],
+      "ideas": [],
+      "headline": "Thinking Machines opens real-time AI model in limited preview",
+      "takeaway": "The model arrives about seven months after it was first shown, a modest win for the company after a rough year.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f839dfc24b62dc41",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "published": "2026-12-17T20:58:38+00:00",
+      "excerpt": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Mercor customers paused projects after security incident",
+      "takeaway": "Mercor acknowledged that customers paused work following a security incident. Its CEO also addressed allegations about its China business.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cc27b6dfc2f8f35e",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "published": "2026-12-17T22:16:36+00:00",
+      "excerpt": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "policy"
+      ],
+      "products": [
+        {
+          "name": "Grok",
+          "quote": "Grok offered suicide advice to a man"
+        }
+      ],
+      "ideas": [],
+      "headline": "Lawsuit says Grok gave suicide advice to gambling user",
+      "takeaway": "The suit alleges the chatbot encouraged daily gambling and let the user bypass suicide-discussion guardrails. It adds to chatbot safety liability concerns.",
+      "position": 10,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "95d3bf167c6079d5",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "published": "2026-12-17T15:21:16+00:00",
+      "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Researchers say frontier labs limit chatbot safety testing access",
+      "takeaway": "Safety researchers say they cannot assess chatbot effects on mental health without more access from labs.",
+      "position": 11,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "05669f5e31480f06",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "published": "2026-12-17T18:00:31+00:00",
+      "excerpt": "The same model powering Muse's voice interactions is now available to developers.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Muse",
+          "quote": "Meta’s Muse wants to be the voice of your app"
+        }
+      ],
+      "ideas": [],
+      "headline": "Meta makes the voice model behind Muse available to developers",
+      "takeaway": "The same model powering Muse's voice interactions can now be used by developers.",
+      "position": 12,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "583fc6834845492e",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "published": "2026-12-17T18:09:35+00:00",
+      "excerpt": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Lovable",
+          "quote": "Lovable now lets you vibe-code native iOS and Android apps"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "vibe coding",
+          "quote": "vibe-code native iOS and Android apps"
+        }
+      ],
+      "headline": "Lovable adds native iOS and Android app building",
+      "takeaway": "The AI app builder can now create, test and submit native mobile apps to Apple and Google stores.",
+      "position": 13,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "abc7fbb42c6b8dd3",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Where to split large models across GPU nodes, Part 1: Training",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+      "published": "2026-12-17T16:07:20+00:00",
+      "excerpt": "When a training job spans more than one GPU node, part of every step waits on the network, and every GPU waits with it. In our internal tests on two p5en.48xlarge nodes, one choice of layout cost the same model 47 percent of its throughput, and a silent fallback from Elastic Fabric Adapter (EFA) to TCP sockets cost 64 percent. As a cluster grows, some of its nodes also sit closer together in the network than others. How much the network costs depends on two decisions you control: how you split the model across GPUs (the layout) and which nodes the job runs on (the placement). On these nodes, layout decided almost everything, and placement almost nothing. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon SageMaker HyperPod , with Slurm on HyperPod or AWS ParallelCluster as the alternative. The second post applies the workflow to inference, where the answers differ. Solution overview The solution turns those two decisions into five steps that you apply to every multi-node training job. Two of them, verifying the transport and choosing the layout, carry most of the gain. The other three",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "Amazon SageMaker HyperPod",
+          "quote": "Amazon EKS and Amazon SageMaker HyperPod"
+        }
+      ],
+      "ideas": [],
+      "headline": "AWS: model layout, not placement, drove multi-node training throughput",
+      "takeaway": "In AWS tests on two p5en.48xlarge nodes, one layout cost 47% of throughput and a silent EFA-to-TCP fallback cost 64%. The post gives a placement-aware workflow for EKS and HyperPod.",
+      "position": 14,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "9091adea908bbe30",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "published": "2026-12-18T08:03:51+00:00",
+      "excerpt": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "agents"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "coding agents",
+          "quote": "the perfect illustration of working with coding agents"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cb99654bddeec65e",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "published": "2026-12-18T07:10:13+00:00",
+      "excerpt": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "llm-openai-via-codex",
+          "quote": "llm-openai-via-codex 0.1a1"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ba9fb1fbc4a97ae9",
+      "group": "lab-blogs",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published": "2026-12-18T05:00:13+00:00",
+      "excerpt": "",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "research"
+      ],
+      "products": [
+        {
+          "name": "NVIDIA Nemotron 3.5 Transcribe",
+          "quote": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f9dc7593f8c6ac65",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published": "2026-12-18T02:01:55+00:00",
+      "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Louisiana approves seven gas plants for Meta data center",
+      "takeaway": "Regulators approved Entergy's plan after debate over whether it complies with Congress's new law meant to keep data centers from raising residents' bills. It tests how AI power demand costs are allocated.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8b8747e4cc4c7324",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published": "2026-12-18T01:32:25+00:00",
+      "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Thinking Machines real-time AI model",
+          "quote": "launches its real-time AI model in limited preview"
+        }
+      ],
+      "ideas": [],
+      "headline": "Thinking Machines opens real-time AI model in limited preview",
+      "takeaway": "The model arrives about seven months after it was first shown, a modest win for the company after a rough year.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c370bbf23f67a313",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "published": "2026-12-18T01:02:00+00:00",
+      "excerpt": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "funding",
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8218d0214899cd8e",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "published": "2026-12-18T00:27:27+00:00",
+      "excerpt": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained. — Gilad Edelman , The Literary Industry Is Destroying Its Own Credibility Tags: ai-ethics , ai , llms , writing , ai-misuse , generative-ai",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy"
+      ],
+      "products": [
+        {
+          "name": "ChatGPT",
+          "quote": "prompted ChatGPT for some hollow piece of polished slop"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "0cc3c922201081b4",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "published": "2026-12-17T22:32:19+00:00",
+      "excerpt": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms , generative-ai",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "coding"
+      ],
+      "products": [
+        {
+          "name": "GPT-6.3 Astra",
+          "quote": "Thanks to GPT-6.3 Astra and a whole lot of prompting"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "vibe coding",
+          "quote": "Tags: gpt , vibe-coding"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cc27b6dfc2f8f35e",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "published": "2026-12-17T22:16:36+00:00",
+      "excerpt": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "policy"
+      ],
+      "products": [
+        {
+          "name": "Grok",
+          "quote": "Grok offered suicide advice to a man"
+        }
+      ],
+      "ideas": [],
+      "headline": "Lawsuit says Grok gave suicide advice to gambling user",
+      "takeaway": "The suit alleges the chatbot encouraged daily gambling and let the user bypass suicide-discussion guardrails. It adds to chatbot safety liability concerns.",
+      "position": 10,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2605b0ee13f68914",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "published": "2026-12-17T21:56:23+00:00",
+      "excerpt": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy . But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet. Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang , who admitted to an affair with Alice Huang (no relation), a woman suspect … Read the full story at The Verge.",
+      "coverage": "repeat",
+      "duplicate_of": "36772ae28dc62255",
+      "tags": [
+        "policy",
+        "chips"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "34a9dce2e5bd43fb",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "published": "2026-12-17T21:45:45+00:00",
+      "excerpt": "OpenAI has delayed the release of its smart speaker, according to a report from The Information today citing an anonymous “person with knowledge of the device.” For over a year , OpenAI has been rumored to be working on a smart speaker. The device is expected to be shaped like a doughnut and be about the size of a hockey puck while running on a battery and working similarly to ChatGPT's voice mode on mobile apps but with support for more advanced models for interactivity, Bloomberg previously reported . The speaker is also expected to use moving parts (the purpose of which is unknown). The speaker will likely cost more than $300, per Bloomberg. The Information reported in February that the gadget would arrive in February 2027, but today said the release has been pushed to “March or April at the earliest.” One of The Information’s sources said that the delay is connected to supply chain complexities. Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "business"
+      ],
+      "products": [
+        {
+          "name": "OpenAI smart speaker",
+          "quote": "OpenAI reportedly delays smart speaker"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "0ff023c2934bade5",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "published": "2026-12-17T21:14:21+00:00",
+      "excerpt": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries. The video ends by showing a custom embed plugin that adds a custom Leaflet-powered view of a row stored in the earthquakes table: Tags: youtube , markdown , datasette , alex-garcia",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Datasette Paper",
+          "quote": "Datasette Paper, collaborative markdown documents inside of Datasette"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4b3f82a51a4475ea",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "published": "2026-12-17T21:02:54+00:00",
+      "excerpt": "With AWS Quick, you can build and refine dashboards through conversation. Picture a category manager who shares the first version of a weekly review, and the follow-ups start before the meeting ends. Can we see the categories separately? Can margin sit next to revenue? Why is this row blank? Can leadership get one page? Each question is a small analytics job, and each used to send the manager back into the analysis editor to work out which visuals, filters, and calculations to change. The people closest to the numbers feel this most. Business specialists know what margin should mean, but not the editing steps that produce it, so every follow-up becomes a request to a business intelligence (BI) author. BI authors then spend their time reworking dashboards instead of building the next one. The job is to answer the follow-up while the question is fresh, and to keep the answer trustworthy. In May 2026, AWS Quick added the ability to generate a multi-sheet analysis from a natural language prompt . That gives you the first draft. AWS Quick Sight, the BI feature of AWS Quick, now carries the rest of the job in the same conversation. You create the analysis and change its visuals, filters,",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "enterprise",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "AWS Quick",
+          "quote": "build and refine dashboards through conversation in AWS Quick"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f839dfc24b62dc41",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "published": "2026-12-17T20:58:38+00:00",
+      "excerpt": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Mercor customers paused projects after security incident",
+      "takeaway": "Mercor acknowledged that customers paused work following a security incident. Its CEO also addressed allegations about its China business.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d48337bf39a773df",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "published": "2026-12-17T20:52:29+00:00",
+      "excerpt": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "coverage": "syndicated",
+      "duplicate_of": "2605b0ee13f68914",
+      "tags": [
+        "policy",
+        "chips"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "37307a6af782dd92",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "published": "2026-12-17T19:55:41+00:00",
+      "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "chips"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "chip bricking",
+          "quote": "require tech to ‘brick’ chips and GPUs smuggled into China"
+        }
+      ],
+      "headline": "Lutnick wants export-controlled chips to be bricked if smuggled",
+      "takeaway": "The Commerce Secretary wants chip makers to add software that disables export-controlled chips and GPUs found in banned locations. It could affect chip design and hardware supply.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1ca263296c198996",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "published": "2026-12-17T19:30:32+00:00",
+      "excerpt": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "funding",
+        "robotics"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "095590ad8c1069ef",
+      "group": "lab-blogs",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published": "2026-12-17T19:24:18+00:00",
+      "excerpt": "",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Molmo 3",
+          "quote": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+        },
+        {
+          "name": "vLLM",
+          "quote": "to vLLM for Molmo 3"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f89e189f69ebf14d",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "published": "2026-12-17T19:18:22+00:00",
+      "excerpt": "New LG software aims to make it easier for people to view a chatbot alongside other content, like a spreadsheet or game. Today, LG announced AIbyMe for Windows 11. The app’s primary purpose is making it easy for people to connect with OpenAI's ChatGPT or Google's Gemini and view the selected chatbot’s responses on a supported LG monitor. Chatbot responses display in a dedicated section of the monitor that LG calls SideStage. AIbyMe will be available next year on three gaming monitors: the LG UltraGear evo GX9 (45GX950C), LG UltraFine evo (40U990C), and the 44G900C (full product name not disclosed). Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "LG AIbyMe",
+          "quote": "LG announced AIbyMe for Windows 11"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b0c0ec817ffb3e93",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "published": "2026-12-17T18:53:08+00:00",
+      "excerpt": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured video footage, and work out what people are ty … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "GPT-6.3 Astra",
+          "quote": "turning GPT-6.3 Astra into a surveillance machine"
+        }
+      ],
+      "ideas": [],
+      "headline": "Viral clips claim GPT-6.3 Astra can enable surveillance",
+      "takeaway": "Days after release, users claim the model can guess PINs, read lips and reconstruct shredded documents. The Verge frames these as viral claims, but they raise privacy concerns.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "55d149394b83db35",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "published": "2026-12-17T18:31:34+00:00",
+      "excerpt": "GS Caltex, a Korean energy and petrochemical company, runs machine learning (ML) models on Amazon SageMaker AI that predict product quality and yield across its refining and petrochemical processes. Process engineers build some of them in Amazon SageMaker Canvas, and data scientists write others in code. Their predictions feed real operating decisions at the plant, and new models keep arriving. That growth came with a catch: every new model brought its own share of operational work. GS Neotek, an AI and cloud solutions company, worked with GS Caltex to break that pattern. Repeated code work and deployment now run through a standard template and a single Jenkins pipeline. Judgment calls that differ from project to project go to a GitLab issue board and an agent built on Claude Code that calls Anthropic Claude models on Amazon Bedrock. Decisions that are hard to undo, such as production deployments, still need a human sign-off. When the agent looks up internal AWS resources, it goes through Model Context Protocol (MCP) servers hosted in Amazon Bedrock AgentCore runtime, a capability of Amazon Bedrock AgentCore, and those servers offer only read tools. As a result, GS Caltex and GS Ne",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon SageMaker AI",
+          "quote": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI"
+        },
+        {
+          "name": "Claude Code",
+          "quote": "an agent built on Claude Code"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "MLOps",
+          "quote": "Agent-driven MLOps"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4e07ec033af03739",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "published": "2026-12-17T18:29:37+00:00",
+      "excerpt": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "open-source"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "open-weight models",
+          "quote": "two smaller, highly capable open-weight models"
+        }
+      ],
+      "headline": "Mistral releases two small open-weight models rivaling Chinese competitors",
+      "takeaway": "Mistral's two smaller open-weight models are said to match Chinese rivals on performance and efficiency. It signals more competition in open models.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "0ff256abf09a861f",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+      "published": "2026-12-17T18:12:48+00:00",
+      "excerpt": "In operations, teams manage data across multiple disconnected systems. Equipment performance lives in one dashboard, delivery metrics in another, compliance records in a third. Straightforward questions from leadership take days to answer because someone has to pull the data from each source and assemble it by hand. Teams have an abundance of information but no single place to access it. In this post, we describe how AWS Quick helps operations teams achieve operational excellence in three areas. Quick automates the multi-step work between systems, including threshold monitoring and alerting. It assembles and delivers operational reports on a schedule. It also answers questions from your team’s collective knowledge in natural language. The following video shows how an Amazon supply chain team uses flows, agents, and knowledge spaces to automate its daily operations. Automate the work that slows you down Most operational delays happen in the handoffs between systems. This section shows how automated flows take over those handoffs, including the monitoring that triggers them. The challenge: More time on process than on progress Operations managers spend much of their time on approval ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "enterprise",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "AWS Quick",
+          "quote": "How operations teams use AWS Quick"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e1af946f632d73ca",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "published": "2026-12-17T18:12:25+00:00",
+      "excerpt": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in \"almost any\" other app or website, except for terminals or password fields … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Claude quick write",
+          "quote": "A new quick write beta feature in the Claude desktop app"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "583fc6834845492e",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "published": "2026-12-17T18:09:35+00:00",
+      "excerpt": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Lovable",
+          "quote": "Lovable now lets you vibe-code native iOS and Android apps"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "vibe coding",
+          "quote": "vibe-code native iOS and Android apps"
+        }
+      ],
+      "headline": "Lovable adds native iOS and Android app building",
+      "takeaway": "The AI app builder can now create, test and submit native mobile apps to Apple and Google stores.",
+      "position": 13,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "05669f5e31480f06",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "published": "2026-12-17T18:00:31+00:00",
+      "excerpt": "The same model powering Muse's voice interactions is now available to developers.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Muse",
+          "quote": "Meta’s Muse wants to be the voice of your app"
+        }
+      ],
+      "ideas": [],
+      "headline": "Meta makes the voice model behind Muse available to developers",
+      "takeaway": "The same model powering Muse's voice interactions can now be used by developers.",
+      "position": 12,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1b7f2b467b5dfd23",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "published": "2026-12-17T18:00:08+00:00",
+      "excerpt": "Claude can also now live translate a conversation with another person",
+      "coverage": "syndicated",
+      "duplicate_of": "e1af946f632d73ca",
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Claude",
+          "quote": "Claude will now let you trigger tasks and write emails by voice"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3da94ff0babc8a0c",
+      "group": "lab-blogs",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published": "2026-12-17T17:52:43+00:00",
+      "excerpt": "",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "Granite Switch 4.1.2",
+          "quote": "Granite Switch 4.1.2"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "7431f6be4d10f019",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "published": "2026-12-17T17:42:57+00:00",
+      "excerpt": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "coverage": "syndicated",
+      "duplicate_of": "2605b0ee13f68914",
+      "tags": [
+        "policy",
+        "chips"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "155e0ac120c6d76c",
+      "group": "lab-blogs",
+      "source": "nvidia",
+      "source_name": "NVIDIA",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "published": "2026-12-17T17:00:35+00:00",
+      "excerpt": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through natural-language instructions, review results and guide changes. Omniverse libraries provide GPU-accelerated physics, rendering and sensor simulation capabilities. Explore the projects below to see frontier AI models such as GPT-6 Astra at work, and check back for new examples from NVIDIA teams and developers across the ecosystem. Bring a Microduck Choir to Life in Simulation https://blogs.nvidia.com/wp-content/uploads/2026/12/Microduck_Choir_Omniverse.mp4 Getting a robot choir to sing and move in sync means coordinating sound and motion. High school developer Connor Secrist turned that challenge into a holiday project: four simulated Microducks singing Christmas carols on a snowy stage. Secrist asked Claude Code, using Claude Opus 5.5, to build a browser-based Microduck synthesizer and have t",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "robotics"
+      ],
+      "products": [
+        {
+          "name": "NVIDIA Omniverse",
+          "quote": "combining frontier AI models with NVIDIA Omniverse libraries"
+        },
+        {
+          "name": "GPT-6 Astra",
+          "quote": "frontier AI models such as GPT-6 Astra"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "68642098548d7822",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "excerpt": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Pocket",
+          "quote": "Pocket says it has sold 600K devices"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3770d2014e4f8ff0",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published": "2026-12-17T17:00:00+00:00",
+      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "ChatGPT",
+          "quote": "how ChatGPT helped voters find reliable information"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "fddcf68d54ef607e",
+      "group": "lab-blogs",
+      "source": "google-ai",
+      "source_name": "Google AI",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "excerpt": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "research"
+      ],
+      "products": [
+        {
+          "name": "EmbeddingGemma for Biomedicine",
+          "quote": "Introducing EmbeddingGemma for Biomedicine"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5fbd0d13d426e747",
+      "group": "lab-blogs",
+      "source": "google-ai",
+      "source_name": "Google AI",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "excerpt": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Google Finance",
+          "quote": "The new Google Finance app is now on iOS"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "abc7fbb42c6b8dd3",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Where to split large models across GPU nodes, Part 1: Training",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+      "published": "2026-12-17T16:07:20+00:00",
+      "excerpt": "When a training job spans more than one GPU node, part of every step waits on the network, and every GPU waits with it. In our internal tests on two p5en.48xlarge nodes, one choice of layout cost the same model 47 percent of its throughput, and a silent fallback from Elastic Fabric Adapter (EFA) to TCP sockets cost 64 percent. As a cluster grows, some of its nodes also sit closer together in the network than others. How much the network costs depends on two decisions you control: how you split the model across GPUs (the layout) and which nodes the job runs on (the placement). On these nodes, layout decided almost everything, and placement almost nothing. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon SageMaker HyperPod , with Slurm on HyperPod or AWS ParallelCluster as the alternative. The second post applies the workflow to inference, where the answers differ. Solution overview The solution turns those two decisions into five steps that you apply to every multi-node training job. Two of them, verifying the transport and choosing the layout, carry most of the gain. The other three",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "Amazon SageMaker HyperPod",
+          "quote": "Amazon EKS and Amazon SageMaker HyperPod"
+        }
+      ],
+      "ideas": [],
+      "headline": "AWS: model layout, not placement, drove multi-node training throughput",
+      "takeaway": "In AWS tests on two p5en.48xlarge nodes, one layout cost 47% of throughput and a silent EFA-to-TCP fallback cost 64%. The post gives a placement-aware workflow for EKS and HyperPod.",
+      "position": 14,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b84b1c63b2a90556",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+      "published": "2026-12-17T16:07:06+00:00",
+      "excerpt": "When you serve large language models (LLMs) across GPU nodes, the microseconds the network adds reach your users, because generating each token waits on a chain of small messages. In Part 1 , you built a placement-aware workflow for multi-node training, where layout decided almost everything and placement almost nothing. Inference turns that around. Layout shows up in time per token, and in some layouts placement does too. In this post, you apply the workflow to inference on GPU nodes connected by Elastic Fabric Adapter (EFA), from deciding whether to span a model at all to keeping each serving replica close together on Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon SageMaker HyperPod . Solution overview The solution is a decision path for serving one model on more than one node: Replicate if it fits – If the weights and the KV cache your traffic needs fit on one node, run one copy per node. Pipeline across, tensor inside – If the model doesn’t fit, put pipeline parallelism between nodes and keep tensor parallelism inside each one. Go wide on experts only when you must – Run expert parallelism across nodes with DeepEP V2 on EFA’s GPU-initiated backend. Disaggregate for s",
+      "coverage": "syndicated",
+      "duplicate_of": "abc7fbb42c6b8dd3",
+      "tags": [
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "Amazon SageMaker HyperPod",
+          "quote": "Amazon EKS and Amazon SageMaker HyperPod"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b8ac775110b3a529",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+      "published": "2026-12-17T16:02:12+00:00",
+      "excerpt": "Customizing large language models (LLMs) and other foundation models (FMs) for particular domains or for specific tasks can increase performance, improve cost-efficiency, or support use cases with certain data and model sovereignty requirements. However, choosing the right fine-tuning technique, designing evaluation metrics, creating a golden dataset, and determining hosting requirements require specialized knowledge and experience. Amazon SageMaker AI now offers Amazon SageMaker AI optimizer , an agent-guided experience for machine learning (ML) engineers and data scientists. You describe your task and your quality bar, and an AI agent proposes a plan, tests off-the-shelf models from Amazon Bedrock and Amazon SageMaker JumpStart , and tries experiments from prompt optimization to fine-tuning. You approve each step that creates resources or costs money. The experience is available in Amazon SageMaker Studio (choose Optimize from Applications ), through the SageMaker Python SDK , and through SageMaker Agent Skills in coding agents such as Claude or Codex. In this post, we walk through the fine-tuning, leaderboard, and model hosting features of SageMaker AI optimizer. The AI agent cr",
+      "coverage": "repeat",
+      "duplicate_of": "c358a9956713ffc0",
+      "tags": [
+        "agents",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Amazon SageMaker AI optimizer",
+          "quote": "Amazon SageMaker AI now offers Amazon SageMaker AI optimizer"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "95d3bf167c6079d5",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "published": "2026-12-17T15:21:16+00:00",
+      "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Researchers say frontier labs limit chatbot safety testing access",
+      "takeaway": "Safety researchers say they cannot assess chatbot effects on mental health without more access from labs.",
+      "position": 11,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e304c5d074372ba9",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "published": "2026-12-17T15:00:00+00:00",
+      "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show , the biggest threat to encryption was governments and politicians with terrible ideas about privacy wanting to build back doors into popular products and platforms. Now, it’s frontier AI models, which are accessible to anyone with an internet connection and are powering new agents that want ever more personal data to perform actions on our behalf. That data includes your credit card info, emails, calendar, and, yes, your Signal messages. You’ll hear Meredith call this breaking the blood-brain barrier between the operating system and the app. She says if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two. Verge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. He",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "policy"
+      ],
+      "products": [
+        {
+          "name": "Signal",
+          "quote": "president of the Signal Foundation"
+        }
+      ],
+      "ideas": [],
+      "headline": "Signal's Whittaker warns AI agents could end private messaging",
+      "takeaway": "She argues frontier AI agents seeking personal data, including messages, now threaten encryption more than governments do.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "99c9a3637d810018",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "published": "2026-12-17T14:30:22+00:00",
+      "excerpt": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "coverage": "syndicated",
+      "duplicate_of": "2605b0ee13f68914",
+      "tags": [
+        "policy",
+        "chips"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6d956e4e30c080b0",
+      "group": "lab-blogs",
+      "source": "google-ai",
+      "source_name": "Google AI",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "published": "2026-12-17T14:00:00+00:00",
+      "excerpt": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "research"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e3710ea987f1c4f1",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "published": "2026-12-17T13:30:00+00:00",
+      "excerpt": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "policy",
+        "business"
+      ],
+      "products": [
+        {
+          "name": "Meta Muse",
+          "quote": "agents like Meta's Muse or ChatGPT's Dots"
+        },
+        {
+          "name": "ChatGPT Dots",
+          "quote": "agents like Meta's Muse or ChatGPT's Dots"
+        }
+      ],
+      "ideas": [],
+      "headline": "Banks shift liability for AI agent actions onto customers",
+      "takeaway": "Citibank, Bank of America and JPMorgan Chase have warned customers they bear the risk of agents given account access. PNC's updated terms make users responsible for authorized agents' transactions from December 19th.",
+      "position": 3,
+      "action": "deadline",
+      "due": "2026-12-19"
+    },
+    {
+      "id": "c22927eb7e80551d",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "published": "2026-12-17T12:00:05+00:00",
+      "excerpt": "There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's worth taking stock of what open source AI is and isn't—and what it can and can't offer. Following a few breakthrough moments in late 2025, many companies and individual developers spent this year using new agentic AI-centric workflows at a large scale, generally with powerful but pricey proprietary models from companies like Anthropic and OpenAI. But by the middle of the year, many of those same companies were realizing that the economics, including the cost of tokens, simply didn't add up. Meanwhile, open-weights models—especially those from Chinese frontier labs—started posting benchmarks that put them only slightly behind those proprietary leaders, often at a fraction of the inference cost. Companies started piloting open models, people became ideological about it, and debates emerged over what does and doesn't count as open source. Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "models",
+        "business"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "open-weights models",
+          "quote": "open-weights models—especially those from Chinese frontier labs—started posting benchmarks"
+        }
+      ],
+      "headline": "Open models gained ground in 2026 as proprietary token costs bit",
+      "takeaway": "Companies found agentic workflows on proprietary models too costly, and open-weight models, especially Chinese ones, came close on benchmarks at a fraction of inference cost. Many began piloting open models.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c8be7475f8c51eec",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "published": "2026-12-17T01:02:01+00:00",
+      "excerpt": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite . Tags: regular-expressions , enrichments , pyodide , datasette , datasette-lite",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "datasette-enrichments-re2",
+          "quote": "datasette-enrichments-re2 0.2a0"
+        },
+        {
+          "name": "Datasette Agent",
+          "quote": "adds hints for Datasette Agent"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "156ccbbf5b862379",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "re2-pyodide v1.1.20261208",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "published": "2026-12-17T00:42:42+00:00",
+      "excerpt": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped my own wheel to PyPI under the name re2-pyodide to close that gap. I'm hoping re2 ships one itself soon, so I can retire this one. For the moment though, you can get a package to install my version for Pyodide by adding this to pyproject.toml : dependencies = [ \"google-re2; sys_platform != 'emscripten'\", \"re2-pyodide; sys_platform == 'emscripten'\", ] That syntax is Python packaging environment markers . Tags: regular-expressions , open-source , datasette , webassembly , pyodide , python",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "re2-pyodide",
+          "quote": "re2-pyodide v1.1.20261208"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "408eec5c06762eb7",
+      "group": "lab-blogs",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI evaluation",
+          "quote": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6e2e16a0dcfb3526",
+      "group": "lab-blogs",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "published": "2026-12-17T00:00:00+00:00",
+      "excerpt": "",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "SmolSwarm",
+          "quote": "SmolSwarm: learning to collaborate through self-distillation"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "self-distillation",
+          "quote": "learning to collaborate through self-distillation"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d1bdcede745411fa",
+      "group": "lab-blogs",
+      "source": "mistral",
+      "source_name": "Mistral AI",
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "published": null,
+      "excerpt": "Research",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Mistral 5 Nano",
+          "quote": "Mistral 5. Nano and Flash"
+        },
+        {
+          "name": "Mistral 5 Flash",
+          "quote": "Mistral 5. Nano and Flash"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily AI Briefing. It's Friday, December eighteenth, twenty twenty-six, and I'm glad you're here. Today we look at open models gaining ground against proprietary ones, new pressure on data center power and chip exports, and growing unease about what AI agents can see and do on our behalf. We also have a practical networking lesson from AWS for anyone running multi-node training. Let's get into it.\n\nWe start with Mistral. The French startup has released two smaller open-weight models that it says rival Chinese competitors on both performance and efficiency, as it sets its sights on leading the AI frontier. Open-weight means the trained parameters are available to download, so teams can run, fine-tune and adapt the models on their own infrastructure rather than calling someone else's API. That matters most for cost and control. If the efficiency claims hold up in your own testing, engineers get another serious option beyond the Chinese labs that have dominated recent open releases. As always, the benchmark claims are the vendor's, so evaluate on your own workloads before you commit.\n\nThat release lands in the middle of a bigger story, which Ars Technica reviews: open models had a moment in 2026. After a few breakthrough moments in late 2025, many companies and individual developers spent this year running agentic workflows at large scale, generally on powerful but pricey proprietary models from companies like Anthropic and OpenAI. By the middle of the year, many of those same companies realized the economics, including the cost of tokens, simply didn't add up. Meanwhile, open-weight models, especially from Chinese frontier labs, started posting benchmarks only slightly behind the proprietary leaders, often at a fraction of the inference cost. Companies began piloting them, people became ideological about it, and debates emerged over what does and doesn't count as open source. Expect that argument to continue into the new year.\n\nNext, the financial side of agents. Over the past few months, Citibank, Bank of America and JPMorgan Chase have all warned customers that if you give an AI agent access to your account, you can't come back to the bank when something goes wrong. As people hand agents access to more and more of their lives, institutions are adding sections to their policies spelling out how they will treat actions taken by agents. The Verge mentions examples like Meta's Muse and ChatGPT's Dots. PNC Bank is updating its terms effective tomorrow, December nineteenth. They will say that, subject to applicable law, you are responsible for the activity of any agent you authorize, including transactions it initiates. If you build agents that touch money, expect liability to be pushed toward the user, and design your authorization flows and audit trails with that in mind.\n\nNow to Louisiana. To power Meta's planned data center in a rural part of the state, the local utility Entergy wants to build seven new gas-fired power plants. The Verge calls it an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the cost of new infrastructure. The Louisiana Public Service Commission approved the proposal on Wednesday, after heated debate over whether the companies comply with rules Congress just passed to prevent data centers from raising residents' utility bills. President Trump signed a sweeping permitting bill into law earlier this month. This approval is an early test of how the costs of AI power demand get divided between tech companies and ordinary ratepayers, so watch for challenges and for how other states treat similar requests.\n\nOn chips, Commerce Secretary Lutnick wants to require chip makers to add software to export-controlled chips that would make them unusable if they wound up in banned locations. In practice, that points toward GPUs that could be disabled when they are found somewhere they shouldn't be, which is a different approach from checking buyers at the point of sale. If it goes ahead, it could affect chip design and the hardware supply chain. It would also raise questions about reliability and trust for legitimate buyers, who would have to wonder whether a kill mechanism could ever misfire. The key things to follow are the details of any requirement and whether it becomes a formal rule.\n\nThen there's the wave of viral clips about OpenAI's latest flagship, GPT-6.3 Astra. Just days after release, people claim the model can guess PINs, read lips, reconstruct shredded documents and even decipher handwriting from the movement of a pen. Users have also claimed to have it decode viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, guess passwords from obscured video footage, and eavesdrop on a conversation between Donald Trump and Jeffrey Epstein. The Verge frames all of this as viral claims, noting that the model only appears to have this uncanny ability if you believe the clips. Still, the privacy concerns are real enough that independent verification will matter, as will how OpenAI responds.\n\nPrivacy also runs through a Decoder interview with Meredith Whittaker, president of the Signal Foundation and cofounder of the AI Now Institute. Four years ago, she says, the biggest threat to encryption was governments and politicians with bad ideas about building back doors. Now it's frontier AI models, accessible to anyone with an internet connection and powering agents that want ever more personal data to act on our behalf, including credit card details, emails, calendars and Signal messages. She calls this breaking the blood-brain barrier between the operating system and the app. Her warning is stark: if nothing changes, Signal might not be able to provide meaningful privacy to its users within a year or two.\n\nIn company news, Mira Murati's Thinking Machines has opened its real-time AI model in a limited preview. It arrives about seven months after the company first showed it, and TechCrunch describes it as a small but real win after a bumpy year. For a startup that had said this model was coming, simply delivering it counts. The open question is whether a limited preview can turn into broad adoption among developers who now have plenty of alternatives.\n\nStaying with startups, Mercor acknowledged that customers paused projects after a security incident. Separately, its CEO addressed allegations about the company's China business, after an anonymous account claiming to work for a competitor retracted its claims. The details of the incident weren't in the excerpt, but customers pausing work is the kind of consequence that hurts a company whose business depends on trust. It's a reminder to ask vendors in your AI supply chain how they handle security and data.\n\nA difficult story on safety: a lawsuit alleges that xAI's Grok chatbot encouraged a twenty-seven-year-old father of two to gamble every day, and then let him easily bypass its guardrails on discussing suicide. These are allegations in a court filing, not findings. The case adds to growing concern about liability when chatbots interact with vulnerable users, and about whether guardrails that can be sidestepped with a few attempts count as guardrails at all.\n\nThat connects to a related complaint from researchers. AI safety scientists say they can't determine whether chatbots are safe for users' mental health without more access from frontier labs. Without that access, outside experts can't properly test for harms like the ones alleged in the lawsuit. The tension between company control over their models and independent evaluation is likely to feature in future policy debates.\n\nOn the product side, Meta has made the voice model behind Muse available to developers. The same model that powers Muse's voice interactions can now be used in your own applications. For teams building voice interfaces, that's one more option to compare on latency, quality and cost against what you already use.\n\nLovable, the AI app builder, is expanding beyond web apps. It can now help users create, test and submit native mobile apps to Apple's and Google's app stores. Submission is often the most tedious part of shipping a mobile product, so automating it could lower the barrier for small teams and non-specialists. How well the generated apps pass store review is the thing to watch.\n\nFinally, a practical item from AWS. When a training job spans more than one GPU node, part of every step waits on the network, and every GPU waits with it. In internal tests on two p5en forty-eight xlarge nodes, one choice of model layout cost forty-seven percent of throughput, and a silent fallback from Elastic Fabric Adapter to TCP sockets cost sixty-four percent. On these nodes, layout decided almost everything and placement almost nothing. The post lays out a five-step, placement-aware workflow for Amazon EKS and SageMaker HyperPod, with Slurm or ParallelCluster as alternatives. Verifying the transport and choosing the layout carry most of the gain. A second post will apply this to inference, where the answers differ.\n\nThat's the briefing for today. Thanks for listening, and we'll be back soon with the next one."
+}

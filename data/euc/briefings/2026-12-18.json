@@ -1,0 +1,887 @@
+{
+  "edition": "euc",
+  "date": "2026-12-18",
+  "title": "Windows Update bug, SMTP Basic Auth cutoff looms",
+  "tldr": "Microsoft says a Windows 11 update bug may block December security updates and could require a reinstall, while Exchange Online will begin disabling SMTP AUTH Basic Authentication in late January 2027. Intune adds maintenance windows and automatic app updates, and Windows will roll out per-app camera, microphone and location controls to Win32 apps.",
+  "generated_at": "2026-12-18T11:06:40+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "97bf42d4cd748887",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft warns users to reinstall Windows 11 after an update bug accidentally blocks security updates since December",
+      "url": "https://www.windowslatest.com/2026/12/18/microsoft-warns-users-to-reinstall-windows-11-after-an-update-bug-accidentally-blocks-security-updates-since-december/",
+      "published": "2026-12-17T20:27:21+00:00",
+      "excerpt": "Microsoft is asking users to reinstall Windows 11 as a last resort if this month’s mandatory update keeps failing or if they run into the same problem with a future Windows update. Turns out that a past cumulative update may have accidentally broken Windows Update on some PCs, and users are only finding out now that they’re trying to install the December 2026 update. Microsoft has found that the issue is linked to October 2026’s optional update, and the company may not be able to fix it without your help. “Affected devices might successfully download the December update but encounter error 0x800f081f during installation,” Microsoft warned in a support document updated on December 16 and spotted by Windows Latest today. “In some cases, installation might progress to 99% before failing,” the company noted, adding that the affected devices had previously installed KB5127936 (October 2026 preview update) . But the catch is that these optional updates can actually install automatically without you realizing it. If you turned on the “Get the latest updates as soon as they’re available” toggle in Windows Update in the hope of getting bug fixes or new features faster, Windows 11 could’ve i",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "reinstall Windows 11 as a last resort"
+        },
+        {
+          "name": "KB5127936",
+          "quote": "previously installed KB5127936 (October 2026 pr"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 update bug blocks December security update, reinstall advised",
+      "takeaway": "Devices that installed October's optional update KB5127936 may fail the December update with error 0x800f081f, sometimes at 99%. Microsoft suggests reinstalling Windows as a last resort, so check affected devices.",
+      "position": 1,
+      "action": "patch",
+      "due": ""
+    },
+    {
+      "id": "3216d399d6ebceb9",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
+      "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+      "published": "2026-12-17T14:20:00+00:00",
+      "excerpt": "Microsoft is warning Exchange Online administrators that it will begin disabling Basic Authentication for SMTP AUTH toward the end of January 2027, potentially disrupting email sent by applications and devices that still rely on it. Basic Authentication relies on usernames and passwords rather than modern token-based authentication. It does not itself encrypt those credentials, although Exchange Online's SMTP client submission connections use TLS to protect them in transit. Microsoft has worked for years to get rid of it – its efforts date back to 2019 – and the Windows behemoth has nudged customers ever since with shifting timelines for the deprecation. SMTP AUTH was exempted from the earlier Basic Authentication retirement, but the writing was clearly on the wall. At the beginning of 2026, Microsoft revised the SMTP AUTH timeline . From the end of December 2026, SMTP AUTH Basic Authentication would be disabled by default for existing tenants (although it could still be enabled if needed), and in the second half of 2027, Microsoft would announce the final removal date. The latest announcement puts the start of enforcement toward the end of January 2027, rather than December 2026. ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "retirements",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Exchange Online SMTP AUTH",
+          "quote": "disabling Basic Authentication for SMTP AUTH toward the end of January 2027"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Basic Authentication deprecation",
+          "quote": "Microsoft has worked for years to get rid of it"
+        }
+      ],
+      "headline": "Exchange Online to start blocking SMTP AUTH Basic Auth in January",
+      "takeaway": "Microsoft will begin disabling Basic Authentication for SMTP AUTH toward the end of January 2027, which can break mail sent by applications and devices still using it. Find and migrate those senders to modern authentication.",
+      "position": 2,
+      "action": "deadline",
+      "due": ""
+    },
+    {
+      "id": "76169b4de6a642c7",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Intune Adds Maintenance Windows and Automated App Updates",
+      "url": "https://petri.com/microsoft-intune-maintenance-windows-app-updates/",
+      "published": "2026-12-17T12:33:08+00:00",
+      "excerpt": "Key Takeaways: Microsoft Intune now supports maintenance windows, allowing administrators to schedule Windows updates and restarts around business operations. Automatic application updates are generally available for supported apps managed through Intune Enterprise App Management. New compliance and device management capabilities include restricted software detection, Android shared-device improvements, and Windows Server management in preview. Microsoft has announced its December 2026 updates for Microsoft Intune, introducing new capabilities to simplify endpoint management, automate application updates, and strengthen device security. This release focuses on reducing administrative workloads while giving IT teams greater control over Windows updates, device compliance, and application deployments. Microsoft Intune adds Windows maintenance windows Microsoft has announced the general availability of maintenance windows for Windows updates, allowing IT administrators to schedule updates and device restarts outside business hours. Administrators can configure maintenance windows to download, install, and restart devices, or perform installation and restart actions separately. The sch",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "patching",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Intune",
+          "quote": "December 2026 updates for Microsoft Intune"
+        },
+        {
+          "name": "Intune Enterprise App Management",
+          "quote": "Automatic application updates are generally available"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "maintenance windows",
+          "quote": "schedule Windows updates and restarts around business operations"
+        }
+      ],
+      "headline": "Intune adds Windows maintenance windows and automatic app updates",
+      "takeaway": "The December 2026 Intune release brings maintenance windows for scheduling Windows updates and restarts. Automatic app updates for Enterprise App Management are generally available, and the release also adds restricted software detection and a Windows Server management preview.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "74d8cfeeda78b832",
+      "group": "news",
+      "source": "o365itpros",
+      "source_name": "Office 365 for IT Pros",
+      "title": "LinkedIn Content Removed from Microsoft 365 User Profile Card",
+      "url": "https://office365itpros.com/2026/12/18/linkedin-info-user-profile/?utm_source=rss&utm_medium=rss&utm_campaign=linkedin-info-user-profile",
+      "published": "2026-12-18T07:00:00+00:00",
+      "excerpt": "An Unexplained Service Issue Forces Microsoft to Remove LinkedIn Content Immediately On December 17, 2026, Microsoft announced the immediate retirement of the LinkedIn section from the Microsoft 365 profile card (MC1597155) in an extraordinary rush to action. Microsoft said that the removal should be complete on December 17, after which the LinkedIn section will no longer appear in profile cards viewed through Outlook, Teams , and other apps. Apart from saying that the retirement is “ due to an issue identified within an underlying service ,” Microsoft has given no further information about the nature of the problem that forced the sudden retirement. I assume that the underlying service is the LinkedIn component used to connect LinkedIn accounts with Entra ID , but who knows? The problem might lurk in another service that the connection depends on, or Microsoft might have discovered a security issue in one of the components. Simplifying the User Profile Microsoft also says that “ other profile card functionality will remain available .” Well, that’s true for now, but in MC1596381 (December 16, 2026), Microsoft announced that it is retiring the Files, Messages, and Highlights sectio",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "retirements",
+        "identity"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365 profile card",
+          "quote": "LinkedIn section from the Microsoft 365 profile card (MC1597155)"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft removes LinkedIn section from Microsoft 365 profile card immediately",
+      "takeaway": "Microsoft retired the LinkedIn section from profile cards in Outlook, Teams and other apps on December 17 (MC1597155), citing an issue in an underlying service. No further details were given, so expect user questions.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b4cfb57834c80fbf",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Exchange Online Gets New Message Trace Retention Options With a 365-Day Lock",
+      "url": "https://petri.com/exchange-online-custom-message-trace-retention/",
+      "published": "2026-12-17T13:07:48+00:00",
+      "excerpt": "Key Takeaways: Microsoft is introducing three Message Trace retention options for Exchange Online: 7, 21, and 90 days. Retention changes cannot be reversed for 365 days, making careful planning essential before modifying the default. The setting applies tenant-wide and is initially managed through PowerShell, with no Exchange admin center support at launch. Microsoft has announced that customized Message Trace retention in Exchange Online will become generally available on December 30, 2026. This feature allows organizations to shorten the retention period for email tracking records to meet specific regulatory, legal, or internal compliance requirements. Message Trace helps administrators investigate email delivery issues by tracking messages as they move through Exchange Online. Previously, the service retained these records for 90 days , regardless of an organization’s specific retention requirements. This new capability gives administrators more control over how long this information remains accessible. However, Microsoft emphasizes that the feature is intended for organizations that need to retain Message Trace data for fewer than 90 days. Exchange Online introduces three reten",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Exchange Online Message Trace",
+          "quote": "customized Message Trace retention in Exchange Online will become generally available on December 30, 2026"
+        }
+      ],
+      "ideas": [],
+      "headline": "Exchange Online message trace retention becomes configurable from December 30",
+      "takeaway": "Retention can be set to 7, 21 or 90 days tenant-wide, initially via PowerShell only. Changes cannot be reversed for 365 days, so plan before changing the default.",
+      "position": 6,
+      "action": "deadline",
+      "due": "2026-12-30"
+    },
+    {
+      "id": "37f4f03dc0f4c6cd",
+      "group": "news",
+      "source": "directions",
+      "source_name": "Directions on Microsoft",
+      "title": "Dynamics 365 CRM Customers, It’s Time to Clean House!",
+      "url": "https://www.directionsonmicrosoft.com/dynamics-365-crm-customers-its-time-to-clean-house/",
+      "published": "2026-12-17T20:07:09+00:00",
+      "excerpt": "When was the last time you checked how much storage your Dynamics 365 CRM applications were consuming? Or, more importantly, when was the last time you checked how much storage you’re entitled to use and if you’re over the limit? In our work with Dynamics 365 customers, we’ve found that most run afoul of their Dataverse storage limits. Years of accumulated audit logs, file attachments, obsolete data, and forgotten sandbox environments consume expensive storage capacity. And until recently, Microsoft gave customers little incentive to do anything about it. That’s about to change. Starting Jan. 13, 2027, Microsoft will enforce Dataverse storage entitlements for Dynamics 365 CRM applications and Project Operations. Customers who’ve grown accustomed to ignoring storage-overage warning e-mails will find the consequences considerably more disruptive. Customers exceeding their entitlements will immediately lose the ability to create, copy, or restore environments. Fortunately, production environments will remain accessible, but losing access to development and test environments could bring application updates and new deployments to a standstill. If the overages aren’t resolved within 30 d",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Dynamics 365 CRM",
+          "quote": "Dataverse storage entitlements for Dynamics 365 CRM applications"
+        },
+        {
+          "name": "Microsoft Dataverse",
+          "quote": "enforce Dataverse storage entitlements"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft to enforce Dataverse storage limits for Dynamics 365 CRM",
+      "takeaway": "Starting January 13, 2027, Microsoft will enforce Dataverse storage entitlements for Dynamics 365 CRM and Project Operations. Customers over their limits should clean up data or buy capacity.",
+      "position": 7,
+      "action": "deadline",
+      "due": "2027-01-13"
+    },
+    {
+      "id": "2c5e150724f7f0ec",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 now wants you to move PCs with OneDrive backup, but its free 5GB couldn’t fit two of my iPhone videos, or even my Documents folder",
+      "url": "https://www.windowslatest.com/2026/12/17/windows-11-now-wants-you-to-move-pcs-with-onedrive-backup-but-its-free-5gb-couldnt-fit-two-of-my-iphone-videos-or-even-my-documents-folder/",
+      "published": "2026-12-17T14:30:09+00:00",
+      "excerpt": "Windows 11 asked me to buy storage space for backing up just two iPhone videos . Yes, just two. When I tried them one at a time, the first one got through in five minutes. Even though I had 1.3GB left of my 5GB quota, it wasn’t enough for my second video. Until recently, Windows 11 used to let people transfer their files and settings from their old PC over their local network as they set up their new one. However, since then the company has killed the PC-to-PC Migration feature in Windows 11. It now cheekily recommends Windows Backup instead. But if Microsoft wants me to use its cloud storage to move to a new PC, how much can I actually shift with 5GB for free? OneDrive’s free plan wasn’t even enough for my Documents folder Out of sheer curiosity, I decided to open Windows Backup on the profile I use every day on my trusty Lenovo Legion 5 Pro running Windows 11 build 26300.10253. I have over 1TB of cloud storage on this particular account. All five folders were selected here already. While I didn’t start a backup, I did calculate the sizes Windows showed for each folder. Folder Folder size Desktop 60.15 MB Documents 5.7 GB Pictures 58.56 MB Videos 4.17 GB Music 52.91 KB Approximate",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "sharepoint-onedrive"
+      ],
+      "products": [
+        {
+          "name": "Windows Backup",
+          "quote": "It now cheekily recommends Windows Backup instead"
+        },
+        {
+          "name": "OneDrive",
+          "quote": "OneDrive’s free plan wasn’t even enough"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 steers PC migration to OneDrive-based Windows Backup",
+      "takeaway": "Windows 11 has removed its PC-to-PC migration feature and now recommends Windows Backup. The free 5GB of OneDrive storage may be too small for typical user data.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cfc68985c4276ffa",
+      "group": "microsoft",
+      "source": "windows-itpro",
+      "source_name": "Windows IT Pro Blog",
+      "title": "Get ready for per-app camera, microphone, and location controls",
+      "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/get-ready-for-per-app-camera-microphone-and-location-controls/ba-p/4583436",
+      "published": "2026-12-18T00:15:24+00:00",
+      "excerpt": "Whether you're an IT admin or a developer, you expect to decide which apps can access their camera, microphone, and location. Per-app consent isn't new on Windows. Packaged Windows apps already offer per-app controls: an app asks the first time, and the user can change their decision later in Settings, much as they do on their phones. Classic desktop (Win32) apps have been the exception. Today, a single \"Let desktop apps access your camera\" switch governs desktop apps as a group, so you can't choose app by app. Over the next couple of months, the feature will be moving beyond the Windows Insider Program to become broadly available. Windows is extending its per-app consent model for Camera, Microphone, and Location to every app, including unpackaged Win32 apps. Desktop apps will follow the same per-app model that packaged apps already use. If you build desktop apps or manage Windows devices, you can start preparing now so your apps and fleet are ready on day one. You can already test the new controls in the Windows Insider Program. This post explains how. What's changing for desktop apps A prompt on first use. When a desktop app first tries to use the camera, microphone, or location",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Windows per-app consent for camera, microphone, and location",
+          "quote": "per-app consent model for Camera, Microphone, and Location to every app"
+        }
+      ],
+      "ideas": [],
+      "headline": "Per-app camera, microphone and location controls coming to Win32 apps",
+      "takeaway": "Over the next couple of months, Windows will extend per-app consent for camera, microphone and location to unpackaged Win32 apps, replacing the single group switch. Admins and developers should prepare for the change.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d8bf00b6db4becb4",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Stream Google Workspace audit log events directly to Google Cloud Logging",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html",
+      "published": "2026-12-17T17:28:43+00:00",
+      "excerpt": "To help security and IT teams centralize observability and streamline threat investigations, Google Workspace administrators can now stream Google Workspace audit log events in near real time directly to a Google Cloud project in Google Cloud Logging. By exporting logs from selected Google Workspace applications—such as Gmail, Google Drive, and Google Chat—to Cloud Logging, organizations gain flexible, scalable control over how they analyze, retain, and route Workspace activity data. Once enabled, streaming Workspace audit logs to Google Cloud Logging lets admins: Unify security investigations: Query and correlate Google Workspace activity logs alongside Google Cloud audit logs in Logs Explorer. Manage volume and costs: Filter or exclude log events before ingestion using Cloud Logging sinks. Meet custom compliance needs: Configure custom retention periods, storage regions, and customer-managed encryption keys (CMEK) in Cloud Logging buckets. Integrate with third-party SIEMs: Route log events in near real time to third-party SIEM platforms or other destinations using Cloud Logging sinks and Pub/Sub. Important considerations: Only log events created after you turn ON the export are s",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Google Cloud Logging",
+          "quote": "stream Google Workspace audit log events in near real time directly to a Google Cloud project in Google Cloud Logging"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google Workspace audit logs can now stream to Cloud Logging",
+      "takeaway": "Admins can stream audit events from apps such as Gmail, Drive and Chat to Google Cloud Logging in near real time. This helps with unified investigations, cost filtering and custom retention.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "05b6752fb0b4e592",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "When changing a Windows network setting could set your laptop on fire",
+      "url": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
+      "published": "2026-12-18T10:15:00+00:00",
+      "excerpt": "Windows was hot stuff in the late '90s. So hot, in fact, that under certain conditions, changing a network card's settings could make the laptop catch fire. Veteran engineer Raymond Chen recounted the tale of a developer whose debugging budget included ten potentially disposable laptops. The incident occurred in the late 1990s and required a specific laptop model and a specific PCMCIA card. Changing the card's settings while it was transmitting or receiving data could fry a chip on the laptop's motherboard. As Chen recalled a developer saying when questioned why ten laptops and PCMCIA cards were required: \"It bursts into flame.\" The developer explained: \"A non-socketed chip on the motherboard burns out, and there's smoke, and then the machine is dead, and I can't test the fix. So I need, um, like ten of them to ensure that I can code up the right fix.\" PCMCIA stood for Personal Computer Memory Card International Association – a bit of a mouthful, hence the simpler \"PC Card\" name. The removable cards added storage, networking, and other capabilities to laptops, before eventually giving way to ExpressCard and USB peripherals. Hence the need to resolve a real-world example of Halt and",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "74d8cfeeda78b832",
+      "group": "news",
+      "source": "o365itpros",
+      "source_name": "Office 365 for IT Pros",
+      "title": "LinkedIn Content Removed from Microsoft 365 User Profile Card",
+      "url": "https://office365itpros.com/2026/12/18/linkedin-info-user-profile/?utm_source=rss&utm_medium=rss&utm_campaign=linkedin-info-user-profile",
+      "published": "2026-12-18T07:00:00+00:00",
+      "excerpt": "An Unexplained Service Issue Forces Microsoft to Remove LinkedIn Content Immediately On December 17, 2026, Microsoft announced the immediate retirement of the LinkedIn section from the Microsoft 365 profile card (MC1597155) in an extraordinary rush to action. Microsoft said that the removal should be complete on December 17, after which the LinkedIn section will no longer appear in profile cards viewed through Outlook, Teams , and other apps. Apart from saying that the retirement is “ due to an issue identified within an underlying service ,” Microsoft has given no further information about the nature of the problem that forced the sudden retirement. I assume that the underlying service is the LinkedIn component used to connect LinkedIn accounts with Entra ID , but who knows? The problem might lurk in another service that the connection depends on, or Microsoft might have discovered a security issue in one of the components. Simplifying the User Profile Microsoft also says that “ other profile card functionality will remain available .” Well, that’s true for now, but in MC1596381 (December 16, 2026), Microsoft announced that it is retiring the Files, Messages, and Highlights sectio",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "retirements",
+        "identity"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365 profile card",
+          "quote": "LinkedIn section from the Microsoft 365 profile card (MC1597155)"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft removes LinkedIn section from Microsoft 365 profile card immediately",
+      "takeaway": "Microsoft retired the LinkedIn section from profile cards in Outlook, Teams and other apps on December 17 (MC1597155), citing an issue in an underlying service. No further details were given, so expect user questions.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "22170e39d9d290c7",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“Should we call our software engineers software engineers anymore?”: A top Microsoft exec says AI has made the job unrecognizable in just a year",
+      "url": "https://www.windowslatest.com/2026/12/18/should-we-call-our-software-engineers-software-engineers-anymore-a-top-microsoft-exec-says-ai-has-made-the-job-unrecognizable-in-just-a-year/",
+      "published": "2026-12-18T03:30:12+00:00",
+      "excerpt": "Microsoft’s Copilot boss, Charles Lamanna , says that if you put a software engineer’s PC from a year ago next to one from today, the two “would look nothing alike,” from the apps on the screen to how the engineer spends the day. The change is so big that his team is even discussing whether the job needs a new name. Lamanna also claims his engineers are three to five times more productive with AI, but Microsoft is spending most of that time on quality instead of five times the features. And if you don’t write code for a living, don’t relax yet, because sales, finance and customer service are next in line. Charles Lamanna talks about how AI agents are changing the way we work. Image: Brew Markets via YouTube Microsoft says AI has changed software engineering in just one year Lamanna, Microsoft’s Executive Vice President of Copilot, Agents and Platform, said this on Morning Brew’s Brew Markets show on August 19, when host Ann Berry asked how Microsoft built Copilot, Cowork and Scout in a matter of months. “In terms of capability development or troubleshooting issues in our existing products, we’re seeing three, four, 5x improvements in productivity. It’s just been incredible, and I d",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI agents",
+          "quote": "how AI agents are changing the way we work"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1038f2d69479abf0",
+      "group": "news",
+      "source": "computerworld",
+      "source_name": "Computerworld",
+      "title": "Classic Outlook gets a new lease on life as Microsoft delays its retirement",
+      "url": "https://www.computerworld.com/article/4262867/classic-outlook-gets-a-new-lease-on-life-as-microsoft-delays-its-retirement.html",
+      "published": "2026-12-18T02:10:45+00:00",
+      "excerpt": "Enterprises using classic Microsoft Outlook are getting a six-year reprieve. Redmond has announced that it is extending the support timeline for classic Outlook for Windows from 2029 to “at least 2035.” It will also scrap plans to automatically migrate users to new Outlook in March 2027, even though it recommends admins make the switch themselves. Further, to “support gradual adoption with less disruption,” Microsoft is adding a button that will launch the new Outlook without closing the classic version. The two can run side by side. The move brings classic Outlook in line with the support timeline for on premises Exchange Server , for which support is also expected to sunset around the end of 2035. It also comes despite the fact that the company claims to continue to see “strong adoption” of the new Outlook, including “significant growth” among enterprise customers. Undoubtedly, it will be a relief to some enterprises concerned about feature parity, and will also give Microsoft additional time to improve tools and bring the platforms closer in line with one another. The reversal suggests that Redmond has reached a point where growing adoption of the new Outlook is no longer the pr",
+      "coverage": "repeat",
+      "duplicate_of": "0ea4c10abbc0ecc9",
+      "tags": [
+        "microsoft-365",
+        "retirements",
+        "exchange"
+      ],
+      "products": [
+        {
+          "name": "Classic Outlook for Windows",
+          "quote": "extending the support timeline for classic Outlook for Windows from 2029 to “at least 2035.”"
+        },
+        {
+          "name": "New Outlook for Windows",
+          "quote": "automatically migrate users to new Outlook in March 2027"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cfc68985c4276ffa",
+      "group": "microsoft",
+      "source": "windows-itpro",
+      "source_name": "Windows IT Pro Blog",
+      "title": "Get ready for per-app camera, microphone, and location controls",
+      "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/get-ready-for-per-app-camera-microphone-and-location-controls/ba-p/4583436",
+      "published": "2026-12-18T00:15:24+00:00",
+      "excerpt": "Whether you're an IT admin or a developer, you expect to decide which apps can access their camera, microphone, and location. Per-app consent isn't new on Windows. Packaged Windows apps already offer per-app controls: an app asks the first time, and the user can change their decision later in Settings, much as they do on their phones. Classic desktop (Win32) apps have been the exception. Today, a single \"Let desktop apps access your camera\" switch governs desktop apps as a group, so you can't choose app by app. Over the next couple of months, the feature will be moving beyond the Windows Insider Program to become broadly available. Windows is extending its per-app consent model for Camera, Microphone, and Location to every app, including unpackaged Win32 apps. Desktop apps will follow the same per-app model that packaged apps already use. If you build desktop apps or manage Windows devices, you can start preparing now so your apps and fleet are ready on day one. You can already test the new controls in the Windows Insider Program. This post explains how. What's changing for desktop apps A prompt on first use. When a desktop app first tries to use the camera, microphone, or location",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Windows per-app consent for camera, microphone, and location",
+          "quote": "per-app consent model for Camera, Microphone, and Location to every app"
+        }
+      ],
+      "ideas": [],
+      "headline": "Per-app camera, microphone and location controls coming to Win32 apps",
+      "takeaway": "Over the next couple of months, Windows will extend per-app consent for camera, microphone and location to unpackaged Win32 apps, replacing the single group switch. Admins and developers should prepare for the change.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "97bf42d4cd748887",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft warns users to reinstall Windows 11 after an update bug accidentally blocks security updates since December",
+      "url": "https://www.windowslatest.com/2026/12/18/microsoft-warns-users-to-reinstall-windows-11-after-an-update-bug-accidentally-blocks-security-updates-since-december/",
+      "published": "2026-12-17T20:27:21+00:00",
+      "excerpt": "Microsoft is asking users to reinstall Windows 11 as a last resort if this month’s mandatory update keeps failing or if they run into the same problem with a future Windows update. Turns out that a past cumulative update may have accidentally broken Windows Update on some PCs, and users are only finding out now that they’re trying to install the December 2026 update. Microsoft has found that the issue is linked to October 2026’s optional update, and the company may not be able to fix it without your help. “Affected devices might successfully download the December update but encounter error 0x800f081f during installation,” Microsoft warned in a support document updated on December 16 and spotted by Windows Latest today. “In some cases, installation might progress to 99% before failing,” the company noted, adding that the affected devices had previously installed KB5127936 (October 2026 preview update) . But the catch is that these optional updates can actually install automatically without you realizing it. If you turned on the “Get the latest updates as soon as they’re available” toggle in Windows Update in the hope of getting bug fixes or new features faster, Windows 11 could’ve i",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "reinstall Windows 11 as a last resort"
+        },
+        {
+          "name": "KB5127936",
+          "quote": "previously installed KB5127936 (October 2026 pr"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 update bug blocks December security update, reinstall advised",
+      "takeaway": "Devices that installed October's optional update KB5127936 may fail the December update with error 0x800f081f, sometimes at 99%. Microsoft suggests reinstalling Windows as a last resort, so check affected devices.",
+      "position": 1,
+      "action": "patch",
+      "due": ""
+    },
+    {
+      "id": "37f4f03dc0f4c6cd",
+      "group": "news",
+      "source": "directions",
+      "source_name": "Directions on Microsoft",
+      "title": "Dynamics 365 CRM Customers, It’s Time to Clean House!",
+      "url": "https://www.directionsonmicrosoft.com/dynamics-365-crm-customers-its-time-to-clean-house/",
+      "published": "2026-12-17T20:07:09+00:00",
+      "excerpt": "When was the last time you checked how much storage your Dynamics 365 CRM applications were consuming? Or, more importantly, when was the last time you checked how much storage you’re entitled to use and if you’re over the limit? In our work with Dynamics 365 customers, we’ve found that most run afoul of their Dataverse storage limits. Years of accumulated audit logs, file attachments, obsolete data, and forgotten sandbox environments consume expensive storage capacity. And until recently, Microsoft gave customers little incentive to do anything about it. That’s about to change. Starting Jan. 13, 2027, Microsoft will enforce Dataverse storage entitlements for Dynamics 365 CRM applications and Project Operations. Customers who’ve grown accustomed to ignoring storage-overage warning e-mails will find the consequences considerably more disruptive. Customers exceeding their entitlements will immediately lose the ability to create, copy, or restore environments. Fortunately, production environments will remain accessible, but losing access to development and test environments could bring application updates and new deployments to a standstill. If the overages aren’t resolved within 30 d",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Dynamics 365 CRM",
+          "quote": "Dataverse storage entitlements for Dynamics 365 CRM applications"
+        },
+        {
+          "name": "Microsoft Dataverse",
+          "quote": "enforce Dataverse storage entitlements"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft to enforce Dataverse storage limits for Dynamics 365 CRM",
+      "takeaway": "Starting January 13, 2027, Microsoft will enforce Dataverse storage entitlements for Dynamics 365 CRM and Project Operations. Customers over their limits should clean up data or buy capacity.",
+      "position": 7,
+      "action": "deadline",
+      "due": "2027-01-13"
+    },
+    {
+      "id": "27466ca44c2d0cc5",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "View, edit, and collaborate on Markdown (.md) files natively on Google Docs and Drive mobile apps",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html",
+      "published": "2026-12-17T19:41:52+00:00",
+      "excerpt": "Earlier this year , we bridged the gap between code and collaboration by introducing the ability to view, edit, and co-author Markdown (.md or .markdown) files natively inside Google Docs and preview them in Google Drive. We are now expanding these native Markdown capabilities to mobile devices, allowing you to preview, edit, and collaborate on Markdown files seamlessly across Android and iOS. Whether you are reviewing technical documentation, revising project specs, or managing AI-generated drafts on the go, you can now interact with Markdown files directly from your mobile device while keeping files in their native format. By bringing the collaborative power of Docs and Drive to mobile, both technical and non-technical teams can easily co-author documentation, review rendered layouts, and keep projects moving from anywhere without worrying about broken formatting or syntax. Getting started Admins: There is no admin control for this feature. End users: There is no end-user setting for this feature. Visit the Help Center to learn more . Rollout pace Rapid Release and Scheduled Release domains: Available now Availability Available to all Google Workspace customers and users with per",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Google Docs",
+          "quote": "natively inside Google Docs"
+        },
+        {
+          "name": "Google Drive",
+          "quote": "preview them in Google Drive"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "7d6f2b55f009a5e5",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Filter data to a single value in one click in Google Sheets",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html",
+      "published": "2026-12-17T18:32:44+00:00",
+      "excerpt": "Google Sheets now lets you narrow a filter to a single value in one click with the new Only button. In the Filter by values menu , simply hover over any item and click the Only button to show just that value, saving you precious clicks. Note that this feature is only available in Sheets using a web browser. Whether you are checking sales region by region or reviewing tasks owner by owner, you can step from one view to the next without manually unchecking past selections each time, allowing you to explore your data faster. Hovering over an item in the “Filter by values” menu and clicking “Only” to isolate a single value in Google Sheets. Getting started Admins: There is no admin control for this feature. End users: There is no end user setting for this feature; it is enabled by default in Google Sheets on the web. Visit the Help Center to learn more about sorting and filtering your data in Google Sheets . Rollout pace Rapid Release domains: Gradual rollout (up to 15 days for feature visibility) started on December 14, 2026 Scheduled Release domains: Gradual rollout (up to 15 days for feature visibility) starting on January 11, 2027 Availability Available to all Google Workspace cust",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Google Sheets",
+          "quote": "Google Sheets now lets you narrow a filter to a single value"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d8bf00b6db4becb4",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Stream Google Workspace audit log events directly to Google Cloud Logging",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html",
+      "published": "2026-12-17T17:28:43+00:00",
+      "excerpt": "To help security and IT teams centralize observability and streamline threat investigations, Google Workspace administrators can now stream Google Workspace audit log events in near real time directly to a Google Cloud project in Google Cloud Logging. By exporting logs from selected Google Workspace applications—such as Gmail, Google Drive, and Google Chat—to Cloud Logging, organizations gain flexible, scalable control over how they analyze, retain, and route Workspace activity data. Once enabled, streaming Workspace audit logs to Google Cloud Logging lets admins: Unify security investigations: Query and correlate Google Workspace activity logs alongside Google Cloud audit logs in Logs Explorer. Manage volume and costs: Filter or exclude log events before ingestion using Cloud Logging sinks. Meet custom compliance needs: Configure custom retention periods, storage regions, and customer-managed encryption keys (CMEK) in Cloud Logging buckets. Integrate with third-party SIEMs: Route log events in near real time to third-party SIEM platforms or other destinations using Cloud Logging sinks and Pub/Sub. Important considerations: Only log events created after you turn ON the export are s",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Google Cloud Logging",
+          "quote": "stream Google Workspace audit log events in near real time directly to a Google Cloud project in Google Cloud Logging"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google Workspace audit logs can now stream to Cloud Logging",
+      "takeaway": "Admins can stream audit events from apps such as Gmail, Drive and Chat to Google Cloud Logging in near real time. This helps with unified investigations, cost filtering and custom retention.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c2262688ef6e49e5",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Turn Google Docs and PDFs into higher-quality, customizable videos with Google Vids",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html",
+      "published": "2026-12-17T16:51:58+00:00",
+      "excerpt": "We're upgrading how you turn a Google Doc or PDF into a video with Google Vids . You now have more control over the type of video you create, its duration, and how it looks. Vids also pulls images from your document straight into the video, so the result looks more like your source content. Key capabilities include: Choose the type of video: Create a summary, a pitch or a step-by-step guide. You can also use your document text as the video script. Pick a length: Choose 30 seconds, 1 minute, or 2–3 minutes. Set the visual style: Choose from updated styles such as 3D illustration, graphic pop and mid-century minimalism, or upload your own reference image. Bring your images along: Vids automatically adds relevant images from your Doc or PDF to the video. Docs-to-Vids can help: Teams sharing updates: Turn a project update, launch plan, or recap into a short video for your team to watch. Trainers and educators: Turn a how-to or lesson into a step-by-step video. Sales and marketing teams: Turn a one-pager into a pitch video in minutes. Getting started Admins: There is no admin control for this feature. End users: This feature will be available both via Google Vids and via Google Docs . T",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Google Vids",
+          "quote": "turn a Google Doc or PDF into a video with Google Vids"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9c262f836a7a3ad8",
+      "group": "news",
+      "source": "patchmypc",
+      "source_name": "Patch My PC",
+      "title": "Patch My PC Publisher Preview Version 3.26.12060.0 Released",
+      "url": "https://patchmypc.com/release-notes/preview-release/patch-my-pc-publisher-preview-version-3-26-12060-0-released/?utm_term=rss",
+      "published": "2026-12-17T16:38:01+00:00",
+      "excerpt": "This release contains a variety of features, improvements, and fixes, as noted below. Features Adds multiple sync schedules as a public preview feature. Install preview builds must be enabled in the About tab. Improvements Expands products with multiple configurations when you use “Expand all tree nodes”. Keeps the ConfigMgr SUP sync label visible at the default window size. Fixes Fixes Apply staying disabled after reselecting an unbound Config API certificate in External Access Setup. Fixes stale Intune data in App Manager and Scan Intune after retargeting a tenant card. Fixes unapplied Advanced tab changes being lost when another action saves settings. Fixes Intune Apps > Scan Intune showing stale results after Run Now. Fixes ConfigMgr application saves failing after changing the SMS Provider connection. Fixes SMS Provider connection testing and saving for resolvable short hostnames. Fixes SMS Provider Test Connect passing for a changed provider name or user, then failing to save. Fixes ConfigMgr application deletes by verifying retirement before removal. Fixes published WSUS, ConfigMgr, and Intune updates showing the Publisher sync date instead of the catalog release date. Preve",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune"
+      ],
+      "products": [
+        {
+          "name": "Patch My PC Publisher",
+          "quote": "Patch My PC Publisher Preview Version 3.26.12060.0"
+        },
+        {
+          "name": "Microsoft Intune",
+          "quote": "Fixes stale Intune data in App Manager"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f8cef10d1bd05a70",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Managing 1,000 Applications with a Team of Three",
+      "url": "https://petri.com/managing-1000-applications-with-a-team-of-three/",
+      "published": "2026-12-17T15:26:55+00:00",
+      "excerpt": "How do you keep 1,000 applications packaged, tested, and up to date with a team of three? For each application, I’d start with what the publisher’s installer supports and which customizations the business actually needs. For testing, I’d look at the application’s track record. If past updates have gone smoothly, an automated upgrade check may be enough to move the next release into a pilot. If an update has broken a feature people rely on, ask someone who uses that feature to test it. There’s a bit of irony in application packaging. If an update breaks something in production, people find out pretty quickly who packaged it. When your team does its job well, most employees have little reason to know it exists. A deployment report can show a successful rollout without mentioning the problem you caught in testing. Here is how I would approach it. Identify work your team can stop doing I’d start with your last month of releases. Which ones needed hands-on work, and why? You might find that three releases of the same application all waited for someone to approve a setting the business agreed to a year ago. If the owner is comfortable reviewing that setting only when it changes, you’ve t",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "windows"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "application packaging",
+          "quote": "keep 1,000 applications packaged, tested, and up to date"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2c5e150724f7f0ec",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 now wants you to move PCs with OneDrive backup, but its free 5GB couldn’t fit two of my iPhone videos, or even my Documents folder",
+      "url": "https://www.windowslatest.com/2026/12/17/windows-11-now-wants-you-to-move-pcs-with-onedrive-backup-but-its-free-5gb-couldnt-fit-two-of-my-iphone-videos-or-even-my-documents-folder/",
+      "published": "2026-12-17T14:30:09+00:00",
+      "excerpt": "Windows 11 asked me to buy storage space for backing up just two iPhone videos . Yes, just two. When I tried them one at a time, the first one got through in five minutes. Even though I had 1.3GB left of my 5GB quota, it wasn’t enough for my second video. Until recently, Windows 11 used to let people transfer their files and settings from their old PC over their local network as they set up their new one. However, since then the company has killed the PC-to-PC Migration feature in Windows 11. It now cheekily recommends Windows Backup instead. But if Microsoft wants me to use its cloud storage to move to a new PC, how much can I actually shift with 5GB for free? OneDrive’s free plan wasn’t even enough for my Documents folder Out of sheer curiosity, I decided to open Windows Backup on the profile I use every day on my trusty Lenovo Legion 5 Pro running Windows 11 build 26300.10253. I have over 1TB of cloud storage on this particular account. All five folders were selected here already. While I didn’t start a backup, I did calculate the sizes Windows showed for each folder. Folder Folder size Desktop 60.15 MB Documents 5.7 GB Pictures 58.56 MB Videos 4.17 GB Music 52.91 KB Approximate",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "sharepoint-onedrive"
+      ],
+      "products": [
+        {
+          "name": "Windows Backup",
+          "quote": "It now cheekily recommends Windows Backup instead"
+        },
+        {
+          "name": "OneDrive",
+          "quote": "OneDrive’s free plan wasn’t even enough"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 steers PC migration to OneDrive-based Windows Backup",
+      "takeaway": "Windows 11 has removed its PC-to-PC migration feature and now recommends Windows Backup. The free 5GB of OneDrive storage may be too small for typical user data.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3216d399d6ebceb9",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
+      "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+      "published": "2026-12-17T14:20:00+00:00",
+      "excerpt": "Microsoft is warning Exchange Online administrators that it will begin disabling Basic Authentication for SMTP AUTH toward the end of January 2027, potentially disrupting email sent by applications and devices that still rely on it. Basic Authentication relies on usernames and passwords rather than modern token-based authentication. It does not itself encrypt those credentials, although Exchange Online's SMTP client submission connections use TLS to protect them in transit. Microsoft has worked for years to get rid of it – its efforts date back to 2019 – and the Windows behemoth has nudged customers ever since with shifting timelines for the deprecation. SMTP AUTH was exempted from the earlier Basic Authentication retirement, but the writing was clearly on the wall. At the beginning of 2026, Microsoft revised the SMTP AUTH timeline . From the end of December 2026, SMTP AUTH Basic Authentication would be disabled by default for existing tenants (although it could still be enabled if needed), and in the second half of 2027, Microsoft would announce the final removal date. The latest announcement puts the start of enforcement toward the end of January 2027, rather than December 2026. ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "retirements",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Exchange Online SMTP AUTH",
+          "quote": "disabling Basic Authentication for SMTP AUTH toward the end of January 2027"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Basic Authentication deprecation",
+          "quote": "Microsoft has worked for years to get rid of it"
+        }
+      ],
+      "headline": "Exchange Online to start blocking SMTP AUTH Basic Auth in January",
+      "takeaway": "Microsoft will begin disabling Basic Authentication for SMTP AUTH toward the end of January 2027, which can break mail sent by applications and devices still using it. Find and migrate those senders to modern authentication.",
+      "position": 2,
+      "action": "deadline",
+      "due": ""
+    },
+    {
+      "id": "b4cfb57834c80fbf",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Exchange Online Gets New Message Trace Retention Options With a 365-Day Lock",
+      "url": "https://petri.com/exchange-online-custom-message-trace-retention/",
+      "published": "2026-12-17T13:07:48+00:00",
+      "excerpt": "Key Takeaways: Microsoft is introducing three Message Trace retention options for Exchange Online: 7, 21, and 90 days. Retention changes cannot be reversed for 365 days, making careful planning essential before modifying the default. The setting applies tenant-wide and is initially managed through PowerShell, with no Exchange admin center support at launch. Microsoft has announced that customized Message Trace retention in Exchange Online will become generally available on December 30, 2026. This feature allows organizations to shorten the retention period for email tracking records to meet specific regulatory, legal, or internal compliance requirements. Message Trace helps administrators investigate email delivery issues by tracking messages as they move through Exchange Online. Previously, the service retained these records for 90 days , regardless of an organization’s specific retention requirements. This new capability gives administrators more control over how long this information remains accessible. However, Microsoft emphasizes that the feature is intended for organizations that need to retain Message Trace data for fewer than 90 days. Exchange Online introduces three reten",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Exchange Online Message Trace",
+          "quote": "customized Message Trace retention in Exchange Online will become generally available on December 30, 2026"
+        }
+      ],
+      "ideas": [],
+      "headline": "Exchange Online message trace retention becomes configurable from December 30",
+      "takeaway": "Retention can be set to 7, 21 or 90 days tenant-wide, initially via PowerShell only. Changes cannot be reversed for 365 days, so plan before changing the default.",
+      "position": 6,
+      "action": "deadline",
+      "due": "2026-12-30"
+    },
+    {
+      "id": "28160d5cd3402d75",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft is betting on WinUI, but Windows 11’s “100% native” apps team is losing the architect who built it, just nine months in",
+      "url": "https://www.windowslatest.com/2026/12/17/microsoft-is-betting-on-winui-but-windows-11s-100-native-apps-team-is-losing-the-architect-who-built-it-just-nine-months-in/",
+      "published": "2026-12-17T12:33:21+00:00",
+      "excerpt": "To the shock of many, Rudy Huyn , the Microsoft Partner Architect who built a team in March to make “100% native” apps for Windows 11, is leaving the company. He has accepted Microsoft’s Voluntary Exit Offer (VEO), and he announced it on December 15, almost nine months after he posted on X looking for developers to join his new Windows apps team. Of course, Microsoft remains silent about what happens to that team, and although nothing suggests the project is cancelled, I have my doubts about whether anything good will come out of this. Windows 11’s inbox apps are still mostly RAM-eating web apps, and the person who was supposed to fix that is walking out the door at a time when even the XBOX team is skipping WinUI. WinUI apps are beautiful, but most Windows 11 apps use WebView2. Image: Windows Latest Rudy Huyn is leaving Microsoft nine months after building its native-app team “After 7+ incredible years at @Microsoft, I’ve decided to accept the Voluntary Exit Offer (VEO) and leave the company to start a new chapter in my life,” Huyn wrote on X . He plans to travel, spend time with the people he loves, and return to his “entrepreneurial roots.” If you’ve used a Windows Phone, you pr",
+      "coverage": "repeat",
+      "duplicate_of": "711247a2d4f8a879",
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "WinUI",
+          "quote": "Microsoft is betting on WinUI"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "76169b4de6a642c7",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Intune Adds Maintenance Windows and Automated App Updates",
+      "url": "https://petri.com/microsoft-intune-maintenance-windows-app-updates/",
+      "published": "2026-12-17T12:33:08+00:00",
+      "excerpt": "Key Takeaways: Microsoft Intune now supports maintenance windows, allowing administrators to schedule Windows updates and restarts around business operations. Automatic application updates are generally available for supported apps managed through Intune Enterprise App Management. New compliance and device management capabilities include restricted software detection, Android shared-device improvements, and Windows Server management in preview. Microsoft has announced its December 2026 updates for Microsoft Intune, introducing new capabilities to simplify endpoint management, automate application updates, and strengthen device security. This release focuses on reducing administrative workloads while giving IT teams greater control over Windows updates, device compliance, and application deployments. Microsoft Intune adds Windows maintenance windows Microsoft has announced the general availability of maintenance windows for Windows updates, allowing IT administrators to schedule updates and device restarts outside business hours. Administrators can configure maintenance windows to download, install, and restart devices, or perform installation and restart actions separately. The sch",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "patching",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Intune",
+          "quote": "December 2026 updates for Microsoft Intune"
+        },
+        {
+          "name": "Intune Enterprise App Management",
+          "quote": "Automatic application updates are generally available"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "maintenance windows",
+          "quote": "schedule Windows updates and restarts around business operations"
+        }
+      ],
+      "headline": "Intune adds Windows maintenance windows and automatic app updates",
+      "takeaway": "The December 2026 Intune release brings maintenance windows for scheduling Windows updates and restarts. Automatic app updates for Enterprise App Management are generally available, and the release also adds restricted software detection and a Windows Server management preview.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5b303bca208801cd",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "published": "2026-12-17T12:21:42+00:00",
+      "excerpt": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "coverage": "syndicated",
+      "duplicate_of": "97bf42d4cd748887",
+      "tags": [
+        "windows",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Windows December 2026 security update",
+          "quote": "failures when installing the December 2026 security update"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e138b695189acaff",
+      "group": "vendors",
+      "source": "omnissa",
+      "source_name": "Omnissa",
+      "title": "AI agents and holiday work: survey reveals trust gaps",
+      "url": "https://www.omnissa.com/newsroom/blog/ai-agents-and-holiday-work-survey-reveals-trust-gaps/",
+      "published": null,
+      "excerpt": "Omnissa surveyed 1,000 consumers on holiday work, AI delegation, and retail AI security. See what the findings mean for IT teams heading into 2027.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI delegation",
+          "quote": "holiday work, AI delegation, and retail AI security"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Hello, and welcome to Daily Workplace Briefing. It's Friday, the eighteenth of December, twenty twenty-six. Today we have a Windows update bug that may force a reinstall, a firm date for Exchange Online to start switching off Basic Authentication for SMTP, new Intune maintenance windows and automatic app updates, finer privacy controls for desktop apps, and a handful of other changes that touch identity, compliance, storage and migration. Let's get into it.\n\nFirst, a warning for anyone patching Windows 11 this month. Microsoft updated a support document on December sixteenth saying that some devices may download the December update successfully, but then fail during installation with error zero x eight zero zero f zero eight one f. In some cases the installation progresses all the way to ninety-nine percent before it fails, which is a frustrating thing to watch. Microsoft links the problem to devices that previously installed K B five one two seven nine three six, the October twenty twenty-six optional preview update. Windows Latest reports that a past cumulative update may have accidentally broken Windows Update on some machines, and people are only discovering it now, while trying to install the December release. The catch is that optional updates can install without anyone deliberately choosing them. If the toggle to get the latest updates as soon as they're available is turned on in Windows Update, a device may have taken that preview update automatically. Microsoft says it may not be able to fix this without the user's help, and its advice is to reinstall Windows as a last resort if the update keeps failing, or if the same problem appears with a future update. So check which devices report this error, work out which ones have that October update and that toggle enabled, and review whether preview updates are reaching your pilot rings and unmanaged machines.\n\nNext, Exchange Online and SMTP AUTH. Microsoft is warning administrators that it will begin disabling Basic Authentication for SMTP AUTH toward the end of January twenty twenty-seven. That could disrupt email sent by applications and devices that still rely on it. Basic Authentication uses usernames and passwords rather than modern token-based authentication. It doesn't encrypt the credentials itself, although Exchange Online's client submission connections do use TLS to protect them in transit. Microsoft has worked to get rid of Basic Authentication since twenty nineteen, nudging customers along with shifting timelines. SMTP AUTH was exempted from the earlier retirement, but the writing was clearly on the wall. At the start of twenty twenty-six, Microsoft revised the plan: from the end of December twenty twenty-six, SMTP AUTH Basic Authentication would be disabled by default for existing tenants, though it could still be enabled if needed, and a final removal date would be announced in the second half of twenty twenty-seven. The latest announcement moves the start of enforcement from December to late January. That gives you a little more breathing room, but not much. Start by finding what is still sending through SMTP AUTH, such as multifunction printers, scanners, line-of-business applications and old scripts. Then move those senders to modern authentication, or to another supported mail path, before the switch is flipped for you.\n\nNow some good news for Intune administrators. The December twenty twenty-six release brings general availability of maintenance windows for Windows updates. Administrators can schedule updates and device restarts outside business hours. They can configure a window to download, install and restart devices together, or handle installation and restart actions separately. Also generally available are automatic application updates for supported apps managed through Enterprise App Management, which should cut the manual effort of repackaging and redeploying common applications. The release also adds restricted software detection for compliance, improvements for Android shared devices, and a preview of Windows Server management. Petri describes the overall theme as reducing administrative workload while giving IT teams more control over updates, compliance and app deployment. Maintenance windows are likely to matter most for fleets with kiosks, shift workers, or devices in regulated environments, so review your existing update rings and deadlines before layering a schedule on top, and make sure the two don't conflict.\n\nWindows is also getting finer privacy controls. Over the next couple of months, per-app consent for camera, microphone and location will move beyond the Windows Insider Program and become broadly available, extending to classic Win32 desktop apps. Packaged Windows apps already work this way: the app asks the first time, and the user can change that decision later in Settings, much like on a phone. Win32 apps have been the exception. Today a single switch, let desktop apps access your camera, governs all desktop apps as a group, so you can't choose app by app. Under the new model, unpackaged apps will follow the same per-app pattern, including a prompt on first use. Microsoft's Windows IT Pro Blog encourages both admins and developers to prepare now so apps and fleets are ready on day one. If you build desktop software, test how it behaves when permission is denied or changed later. If you manage devices, try the controls in the Insider Program and brief your help desk, because users will start seeing prompts they've never seen from older applications.\n\nOn the Microsoft 365 side, Microsoft announced on December seventeenth the immediate retirement of the LinkedIn section from the Microsoft 365 profile card, under message center post M C one five nine seven one five five. The removal was due to complete the same day, and the section will no longer appear in profile cards viewed through Outlook, Teams and other apps. Microsoft said only that this was due to an issue identified within an underlying service, and gave no further detail. The author at Office 365 for IT Pros assumes the service may be the LinkedIn component that connects LinkedIn accounts with Entra ID, but notes that it could be another dependency, or even a security issue, so that remains speculation. Microsoft says other profile card functionality remains available. However, a separate notice from December sixteenth, M C one five nine six three eight one, announces that the Files, Messages and Highlights sections are also being retired. The profile card is getting simpler very quickly, so expect user questions and consider updating internal guidance and training material.\n\nAnother Exchange Online item: customized message trace retention becomes generally available on December thirtieth. Organizations can shorten retention to seven, twenty-one or ninety days, where previously records were always kept for ninety days regardless of requirements. The aim is to help meet regulatory, legal or internal compliance needs. The setting applies tenant-wide and is managed through PowerShell at launch, with no Exchange admin center support yet. Importantly, once you change it, you can't reverse the change for three hundred and sixty-five days. Microsoft stresses the feature is for organizations that need to keep message trace data for fewer than ninety days. Message trace is a core tool for investigating delivery problems, so check with legal, security and messaging teams before shortening anything that support staff or incident responders depend on.\n\nTurning to Dynamics, starting January thirteenth, twenty twenty-seven, Microsoft will enforce Dataverse storage entitlements for Dynamics 365 CRM applications and Project Operations. Directions on Microsoft says most customers it works with run afoul of their limits, because years of audit logs, file attachments, obsolete data and forgotten sandbox environments consume expensive capacity, and until recently there was little incentive to act. Customers who have grown used to ignoring overage warning emails will find the consequences more disruptive. Those over their entitlements will immediately lose the ability to create, copy or restore environments. Production environments will remain accessible, but losing development and test environments could bring application updates and new deployments to a standstill. If overages aren't resolved within thirty days, further restrictions follow. Check your consumption and your entitlement now, then clean up data or buy capacity before the deadline.\n\nIn Google's world, Workspace administrators can now stream audit log events in near real time to a Google Cloud project in Cloud Logging, from selected apps such as Gmail, Drive and Chat. That lets teams query Workspace activity alongside Google Cloud audit logs in Logs Explorer, filter or exclude events before ingestion to manage cost, and configure custom retention periods, storage regions and customer-managed encryption keys. Events can also be routed to third-party SIEM platforms through Cloud Logging sinks and Pub/Sub. One important consideration: only events created after you turn the export on are streamed, so enable it early if you want history to build up.\n\nFinally, Windows 11 has removed its PC-to-PC migration feature, which used to transfer files and settings over the local network, and now recommends Windows Backup instead. Windows Latest tested what that means with the free five gigabytes of OneDrive storage. Its writer found that Windows asked them to buy more space to back up just two iPhone videos, and that even the Documents folder, at about five point seven gigabytes, exceeded the free quota, while Videos added another four point one seven. For consumers and small businesses without managed migration tooling, expect storage prompts, and plan device replacements with that in mind.\n\nThat's the briefing for today. Check your December patch failures, inventory your SMTP senders, and have a good weekend."
+}
