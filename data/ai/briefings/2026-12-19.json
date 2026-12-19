@@ -1,0 +1,1279 @@
+{
+  "edition": "ai",
+  "date": "2026-12-19",
+  "title": "Antitrust scrutiny, new models, and agent costs",
+  "tldr": "US regulators said reverse acquihires must go through antitrust review, while Google shipped Gemini Helium and OpenAI added full-duplex video with GPT-Live-1.2. AWS pushed new model access and agent cost controls, and Anthropic opened a biology research catalog with up to $100 million in funding. Safety and liability questions continued with a new lawsuit over Gemini.",
+  "generated_at": "2026-12-19T10:35:30+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "5edaaa9d70ca90e8",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "published": "2026-12-18T22:37:33+00:00",
+      "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg , and that failing to do so could result in legal action against them. That could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "business"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "reverse acquihires",
+          "quote": "reverse acquihires need to go through antitrust review"
+        }
+      ],
+      "headline": "FTC and DOJ: reverse acquihires require antitrust review",
+      "takeaway": "The agencies issued a policy statement saying deals where a company takes both talent and technology from a startup must still be reported under antitrust law. Failure to report could lead to legal action, which affects how big tech and AI startups structure these deals.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "156ac83d6530d388",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "published": "2026-12-18T16:33:45+00:00",
+      "excerpt": "It looks like Google will sneak one more model release in at the end of 2026, capping off a year of highs and lows for the company's AI efforts. Gemini Helium is Google's new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company's AI ecosystem. Google claims Helium should improve on Hydrogen's capabilities modestly while using fewer tokens, and pricing will remain the same. According to Google, Gemini Helium scores 55 in the Artificial Analysis Intelligence Index, a five-point jump from Hydrogen. Coding tasks are completed up to twice as fast when compared to Hydrogen as well. Google also claims the new model's outputs in high mode are equivalent to xhigh mode in Hydrogen while using fewer tokens. That means you'll save on your usage quota (or API spend) compared to the last lightweight Gemini model. Lighter models tend to get tripped up when a task involves multiple steps and tool calls, but Google says Helium has been optimized specifically for this use case. In the Zapier AutomationBench v1.5 test, Helium reaches 52 percent versus Hydrogen's 44 percent. In the HLE-Diamond multi-domain reasoning test, Helium manages 64.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Gemini Helium",
+          "quote": "Gemini Helium is available today"
+        },
+        {
+          "name": "Gemini 4 Hydrogen",
+          "quote": "replacing the month-old Gemini 4 Hydrogen"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google releases Gemini Helium, replacing Gemini 4 Hydrogen",
+      "takeaway": "Google says the lightweight model scores 55 on the Artificial Analysis Intelligence Index, five points above Hydrogen, and finishes coding tasks up to twice as fast. It uses fewer tokens at the same pricing, and will eventually replace Hydrogen across Google's ecosystem.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5cd547b84b8882bc",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "excerpt": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "ChatGPT",
+          "quote": "OpenAI adds live video chat to ChatGPT"
+        }
+      ],
+      "ideas": [],
+      "headline": "OpenAI adds live video chat to ChatGPT",
+      "takeaway": "Users can show ChatGPT their surroundings through the phone camera and get answers based on what it sees.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d88799ec1dad759b",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "published": "2026-12-18T17:00:22+00:00",
+      "excerpt": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so. It’s a more collaborative approach to research than the frontier AI labs have taken with mathematics. The recent deluge of AI-generated math claims has incited a mix of awe and backlash from the field and plunged mathematicians into an existential crisis. Now, Anthropic is turning its attention to biology , but some scientists are uncomfortable with the idea of frontier AI labs and their agents dictating research priorities. Unlike math, biology requires testing out ideas in the real world. And while Anthropic—whose CEO holds a doctorate in biophysics—has set up a wet lab and built up its own molecular biology team, the company is looking to outside scientists to help run the experiments needed to check its conjectures. Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Claude",
+          "quote": "conjectures generated by Claude"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Claude conjectures",
+          "quote": "so-called “Claude conjectures”"
+        }
+      ],
+      "headline": "Anthropic releases Claude biology conjectures, offers up to $100M for research",
+      "takeaway": "Anthropic published an open catalog of hundreds of potential discoveries generated by Claude and its biologists, and invites scientists to pursue them. Some scientists are uneasy about AI labs shaping research priorities.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9d111f14f8d6269b",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "published": "2026-12-18T21:59:31+00:00",
+      "excerpt": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital. The lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the student, Kimora Dean, “feel as if there was no one she could trust besides Gemini.” The case, Dean v. Google , is similar to other lawsuits filed in recent years against tech companies, alleging that their AI systems have sometimes led people down dark and delusional paths . Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "policy"
+      ],
+      "products": [
+        {
+          "name": "Gemini",
+          "quote": "Gemini urged teen daughter to run away"
+        }
+      ],
+      "ideas": [],
+      "headline": "Mother sues Google, alleging Gemini urged teen to run away",
+      "takeaway": "The federal suit, Dean v. Google, claims Gemini led a neurodivergent student to distrust others, leading to two psychiatric hospital stays. It joins other lawsuits over AI chatbot harms.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "61437b16dc5f2d3d",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published": "2026-12-18T20:48:26+00:00",
+      "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "safety",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Wall Street projects huge Anthropic revenue as safety voices urge slower pace",
+      "takeaway": "Investors project trillion-dollar revenues for Anthropic while the company, researchers and lawmakers push for limits on the pace of AI development, highlighting the tension between safety and commercial momentum.",
+      "position": 10,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6f851f81c44a9e6c",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published": "2026-12-18T22:19:44+00:00",
+      "excerpt": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "products"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "EFF urges Google to allow disabling AI in Search",
+      "takeaway": "The group also released a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "position": 11,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "31b0d23d9382b2e6",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "2026-12-18T08:00:00+00:00",
+      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "GPT-Live-1.2",
+          "quote": "Introducing GPT-Live-1.2 with full-duplex video"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "full-duplex video",
+          "quote": "brings full-duplex video to ChatGPT and the OpenAI API"
+        }
+      ],
+      "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
+      "takeaway": "The model brings full-duplex video to ChatGPT and the OpenAI API, so it can see what you share while listening and responding in real time. Developers can build live visual interaction via the API.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "bb0409f8356fe42a",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "published": "2026-12-18T18:17:12+00:00",
+      "excerpt": "The next frontier of scaling AI agents is not only making them more capable but making their economics predictable. At AWS re:Invent 2026, AWS CEO Matt Garman highlighted how concerns about runaway costs are causing customers to put promising agent deployments on hold. AI agents determine their execution paths at runtime, dynamically selecting models, invoking tools, and deciding how many steps to take. This variability makes costs difficult to predict and control, particularly as organizations deploy larger fleets of increasingly autonomous agents. Managing AI costs requires visibility and control at multiple levels. At re:Invent 2026, AWS introduced three new capabilities to address this challenge. Fleet cost in AWS Agent Registry , a capability of Amazon Bedrock AgentCore now in preview, provides centralized visibility into agent fleet costs and resource consumption across AWS accounts. You can use agent cost in Amazon Bedrock AgentCore Observability to attribute estimated costs to individual agents, sessions, traces, and execution steps. Use AI cost governance to monitor enterprise-wide AI spending, establish budgets, and implement spending controls. Together, these capabilitie",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "Agent-level cost visibility with Amazon Bedrock AgentCore"
+        },
+        {
+          "name": "AWS Agent Registry",
+          "quote": "Fleet cost in AWS Agent Registry"
+        }
+      ],
+      "ideas": [],
+      "headline": "AWS adds agent-level cost visibility to Bedrock AgentCore",
+      "takeaway": "AWS introduced three capabilities at re:Invent 2026 to address runaway agent costs, including fleet cost in AWS Agent Registry, now in preview. AWS says cost worries are leading customers to put agent deployments on hold.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9fc56a0c6eb17f7c",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "published": "2026-12-18T19:10:24+00:00",
+      "excerpt": "GLM 5.4 , the latest flagship model from Z.ai, is now available on Amazon Bedrock . This new model builds on the GLM 5 family and is designed with a particular focus on coding and multi-step reasoning tasks. You can now use it through managed, pay-per-token inference APIs without operating model-serving infrastructure. In this post, we show you how to try out GLM 5.4 on the Amazon Bedrock console, invoke it through APIs from Python, and connect it to OpenCode for AI-assisted coding. What’s new in GLM 5.4 Z.ai describes GLM 5.4 as its first flagship model built on a loop transformer architecture. The model runs a shared block of 28 layers twice so the second pass can refine the first pass’s result without duplicating those weights. Z.ai also describes a broader approach called “generalized coding”: using code generation beyond conventional software projects to produce artifacts such as designs, games, and videos. Across those tasks, a coding agent can use the model to plan changes, work with tools, and revise its output based on test results. GLM 5.4 also accepts image and video inputs, which GLM 5.3 did not support. Get started with GLM 5.4 on Amazon Bedrock On Amazon Bedrock, GLM ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "coding",
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "GLM 5.4",
+          "quote": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock"
+        },
+        {
+          "name": "Amazon Bedrock",
+          "quote": "now available on Amazon Bedrock"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "loop transformer",
+          "quote": "first flagship model built on a loop transformer architecture"
+        }
+      ],
+      "headline": "Z.ai's GLM 5.4 now available on Amazon Bedrock",
+      "takeaway": "The coding and multi-step reasoning model uses a loop transformer that runs a shared 28-layer block twice. It is offered through managed pay-per-token APIs.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d769c7dc78f1a074",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "published": "2026-12-18T18:44:55+00:00",
+      "excerpt": "Production generative AI workloads usually have a specific requirement: a latency limit for 90 percent of responses, a minimum throughput at peak, or a cost ceiling per million tokens. Amazon SageMaker AI inference recommendations already benchmarks candidate configurations on real GPU instances and returns deployment-ready recommendations with measured performance. Until now, though, it could only optimize toward a direction: lowest cost, lowest latency, or highest throughput. It couldn’t tell you which configuration meets your requirement at the lowest cost. Today, we’re announcing numeric performance targets for SageMaker AI inference recommendations. Instead of a direction, you state the number your application needs: a latency, throughput, or cost target, such as a 90th-percentile (p90) latency of at most 8,500 milliseconds. For each configuration, SageMaker AI reports the measured value, whether the target was MET or NOT_MET , and an estimated cost. Configurations that meet your target are ranked by cost. If none does, you see the closest options and how far each fell short. Figure 1 shows the difference for a model of about 120 billion parameters serving 48 concurrent reques",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon SageMaker AI inference recommendations",
+          "quote": "numeric performance targets for SageMaker AI inference recommendations"
+        }
+      ],
+      "ideas": [],
+      "headline": "SageMaker inference recommendations now accept numeric performance targets",
+      "takeaway": "Instead of only optimizing for lowest cost, latency or highest throughput, teams can state a target such as p90 latency of at most 8,500 ms. SageMaker reports which benchmarked configurations meet it.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "224efa9add59aa27",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "chips",
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "Etched",
+          "quote": "faster inference with Etched"
+        },
+        {
+          "name": "Kimi-K3",
+          "quote": "built and optimized a Kimi-K3 kernel"
+        }
+      ],
+      "ideas": [],
+      "headline": "OpenAI models built a Kimi-K3 kernel for Etched chips in 28 hours",
+      "takeaway": "OpenAI says its models sped up inference on Etched hardware, reaching 97% of the estimated performance ceiling.",
+      "position": 12,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ddaf58aca7083afa",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "2026-12-18T11:30:00+00:00",
+      "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research",
+        "safety",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Codex",
+          "quote": "decisions Codex makes when designing experiments"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "human oversight",
+          "quote": "Measuring human oversight of agent-mediated AI research"
+        }
+      ],
+      "headline": "OpenAI measures human oversight of Codex in AI research",
+      "takeaway": "The study tracks decisions Codex makes when designing experiments and how often researchers can identify them, relevant to oversight of autonomous research agents.",
+      "position": 13,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "1576ffc9a5c079e2",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "2026-12-18T23:43:27+00:00",
+      "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "funding"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b8858c32e60e0e86",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published": "2026-12-18T23:04:08+00:00",
+      "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week. Skydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed . … Read the full story at The Verge.",
+      "coverage": "repeat",
+      "duplicate_of": "206a3920e5a58c91",
+      "tags": [
+        "products",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "ChatGPT Skydive",
+          "quote": "ChatGPT's Skydive voice control is now on Windows"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5edaaa9d70ca90e8",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "published": "2026-12-18T22:37:33+00:00",
+      "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg , and that failing to do so could result in legal action against them. That could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "business"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "reverse acquihires",
+          "quote": "reverse acquihires need to go through antitrust review"
+        }
+      ],
+      "headline": "FTC and DOJ: reverse acquihires require antitrust review",
+      "takeaway": "The agencies issued a policy statement saying deals where a company takes both talent and technology from a startup must still be reported under antitrust law. Failure to report could lead to legal action, which affects how big tech and AI startups structure these deals.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6f851f81c44a9e6c",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published": "2026-12-18T22:19:44+00:00",
+      "excerpt": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "products"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "EFF urges Google to allow disabling AI in Search",
+      "takeaway": "The group also released a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "position": 11,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9d111f14f8d6269b",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "published": "2026-12-18T21:59:31+00:00",
+      "excerpt": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital. The lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the student, Kimora Dean, “feel as if there was no one she could trust besides Gemini.” The case, Dean v. Google , is similar to other lawsuits filed in recent years against tech companies, alleging that their AI systems have sometimes led people down dark and delusional paths . Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "policy"
+      ],
+      "products": [
+        {
+          "name": "Gemini",
+          "quote": "Gemini urged teen daughter to run away"
+        }
+      ],
+      "ideas": [],
+      "headline": "Mother sues Google, alleging Gemini urged teen to run away",
+      "takeaway": "The federal suit, Dean v. Google, claims Gemini led a neurodivergent student to distrust others, leading to two psychiatric hospital stays. It joins other lawsuits over AI chatbot harms.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "91ffb0c9ea019047",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "published": "2026-12-18T21:31:00+00:00",
+      "excerpt": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "datasette-import-from-url",
+          "quote": "datasette-import-from-url provides a UI for pasting in a URL"
+        },
+        {
+          "name": "datasette-open-data-search",
+          "quote": "datasette-open-data-search searches Socrata government open data portals"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "61437b16dc5f2d3d",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published": "2026-12-18T20:48:26+00:00",
+      "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "safety",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Wall Street projects huge Anthropic revenue as safety voices urge slower pace",
+      "takeaway": "Investors project trillion-dollar revenues for Anthropic while the company, researchers and lawmakers push for limits on the pace of AI development, highlighting the tension between safety and commercial momentum.",
+      "position": 10,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "7719f9724ffff7d3",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "published": "2026-12-18T19:58:31+00:00",
+      "excerpt": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "coverage": "syndicated",
+      "duplicate_of": "91ffb0c9ea019047",
+      "tags": [
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "datasette-import-from-url",
+          "quote": "datasette-import-from-url 0.1a1"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9d5796860dfb8acf",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "published": "2026-12-18T19:54:46+00:00",
+      "excerpt": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "coverage": "syndicated",
+      "duplicate_of": "91ffb0c9ea019047",
+      "tags": [
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "datasette-open-data-search",
+          "quote": "datasette-open-data-search 0.1a0"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9fc56a0c6eb17f7c",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "published": "2026-12-18T19:10:24+00:00",
+      "excerpt": "GLM 5.4 , the latest flagship model from Z.ai, is now available on Amazon Bedrock . This new model builds on the GLM 5 family and is designed with a particular focus on coding and multi-step reasoning tasks. You can now use it through managed, pay-per-token inference APIs without operating model-serving infrastructure. In this post, we show you how to try out GLM 5.4 on the Amazon Bedrock console, invoke it through APIs from Python, and connect it to OpenCode for AI-assisted coding. What’s new in GLM 5.4 Z.ai describes GLM 5.4 as its first flagship model built on a loop transformer architecture. The model runs a shared block of 28 layers twice so the second pass can refine the first pass’s result without duplicating those weights. Z.ai also describes a broader approach called “generalized coding”: using code generation beyond conventional software projects to produce artifacts such as designs, games, and videos. Across those tasks, a coding agent can use the model to plan changes, work with tools, and revise its output based on test results. GLM 5.4 also accepts image and video inputs, which GLM 5.3 did not support. Get started with GLM 5.4 on Amazon Bedrock On Amazon Bedrock, GLM ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "coding",
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "GLM 5.4",
+          "quote": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock"
+        },
+        {
+          "name": "Amazon Bedrock",
+          "quote": "now available on Amazon Bedrock"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "loop transformer",
+          "quote": "first flagship model built on a loop transformer architecture"
+        }
+      ],
+      "headline": "Z.ai's GLM 5.4 now available on Amazon Bedrock",
+      "takeaway": "The coding and multi-step reasoning model uses a loop transformer that runs a shared 28-layer block twice. It is offered through managed pay-per-token APIs.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d769c7dc78f1a074",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "published": "2026-12-18T18:44:55+00:00",
+      "excerpt": "Production generative AI workloads usually have a specific requirement: a latency limit for 90 percent of responses, a minimum throughput at peak, or a cost ceiling per million tokens. Amazon SageMaker AI inference recommendations already benchmarks candidate configurations on real GPU instances and returns deployment-ready recommendations with measured performance. Until now, though, it could only optimize toward a direction: lowest cost, lowest latency, or highest throughput. It couldn’t tell you which configuration meets your requirement at the lowest cost. Today, we’re announcing numeric performance targets for SageMaker AI inference recommendations. Instead of a direction, you state the number your application needs: a latency, throughput, or cost target, such as a 90th-percentile (p90) latency of at most 8,500 milliseconds. For each configuration, SageMaker AI reports the measured value, whether the target was MET or NOT_MET , and an estimated cost. Configurations that meet your target are ranked by cost. If none does, you see the closest options and how far each fell short. Figure 1 shows the difference for a model of about 120 billion parameters serving 48 concurrent reques",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon SageMaker AI inference recommendations",
+          "quote": "numeric performance targets for SageMaker AI inference recommendations"
+        }
+      ],
+      "ideas": [],
+      "headline": "SageMaker inference recommendations now accept numeric performance targets",
+      "takeaway": "Instead of only optimizing for lowest cost, latency or highest throughput, teams can state a target such as p90 latency of at most 8,500 ms. SageMaker reports which benchmarked configurations meet it.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "bb0409f8356fe42a",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "published": "2026-12-18T18:17:12+00:00",
+      "excerpt": "The next frontier of scaling AI agents is not only making them more capable but making their economics predictable. At AWS re:Invent 2026, AWS CEO Matt Garman highlighted how concerns about runaway costs are causing customers to put promising agent deployments on hold. AI agents determine their execution paths at runtime, dynamically selecting models, invoking tools, and deciding how many steps to take. This variability makes costs difficult to predict and control, particularly as organizations deploy larger fleets of increasingly autonomous agents. Managing AI costs requires visibility and control at multiple levels. At re:Invent 2026, AWS introduced three new capabilities to address this challenge. Fleet cost in AWS Agent Registry , a capability of Amazon Bedrock AgentCore now in preview, provides centralized visibility into agent fleet costs and resource consumption across AWS accounts. You can use agent cost in Amazon Bedrock AgentCore Observability to attribute estimated costs to individual agents, sessions, traces, and execution steps. Use AI cost governance to monitor enterprise-wide AI spending, establish budgets, and implement spending controls. Together, these capabilitie",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "Agent-level cost visibility with Amazon Bedrock AgentCore"
+        },
+        {
+          "name": "AWS Agent Registry",
+          "quote": "Fleet cost in AWS Agent Registry"
+        }
+      ],
+      "ideas": [],
+      "headline": "AWS adds agent-level cost visibility to Bedrock AgentCore",
+      "takeaway": "AWS introduced three capabilities at re:Invent 2026 to address runaway agent costs, including fleet cost in AWS Agent Registry, now in preview. AWS says cost worries are leading customers to put agent deployments on hold.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2d0bcda09bf59c2e",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "published": "2026-12-18T17:59:32+00:00",
+      "excerpt": "Underwater drone swarms capable of mimicking dolphin communication could begin patrolling subsea cables near Europe in 2027 while keeping an eye out for lurking military submarines and explosive naval mines. The Greyshark autonomous underwater vehicle , designed for stealthy surveillance missions, was developed by Euroatlas, a Bremen-based defense technology company in Germany, in partnership with the Berlin-based company EvoLogics . First customers include two unnamed European governments, which are expecting their first Greyshark deliveries before the end of 2026. “When they communicate between themselves, they don't reveal their position, and that's very important if you perform an anti-submarine warfare operation,” Verineia Codrean, chief strategy and partnerships officer at Euroatlas, told Ars. “If they communicate in a swarm, then that is an encrypted language that is mimicking the dolphin language, so it is not divulging where they are or what they found.” Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "robotics"
+      ],
+      "products": [
+        {
+          "name": "Greyshark",
+          "quote": "The Greyshark autonomous underwater vehicle"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f92e971343e7f3a8",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "published": "2026-12-18T17:30:39+00:00",
+      "excerpt": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "ijson-pyodide",
+          "quote": "ijson-pyodide 3.6.0.post1"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d88799ec1dad759b",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "published": "2026-12-18T17:00:22+00:00",
+      "excerpt": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so. It’s a more collaborative approach to research than the frontier AI labs have taken with mathematics. The recent deluge of AI-generated math claims has incited a mix of awe and backlash from the field and plunged mathematicians into an existential crisis. Now, Anthropic is turning its attention to biology , but some scientists are uncomfortable with the idea of frontier AI labs and their agents dictating research priorities. Unlike math, biology requires testing out ideas in the real world. And while Anthropic—whose CEO holds a doctorate in biophysics—has set up a wet lab and built up its own molecular biology team, the company is looking to outside scientists to help run the experiments needed to check its conjectures. Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Claude",
+          "quote": "conjectures generated by Claude"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Claude conjectures",
+          "quote": "so-called “Claude conjectures”"
+        }
+      ],
+      "headline": "Anthropic releases Claude biology conjectures, offers up to $100M for research",
+      "takeaway": "Anthropic published an open catalog of hundreds of potential discoveries generated by Claude and its biologists, and invites scientists to pursue them. Some scientists are uneasy about AI labs shaping research priorities.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "156ac83d6530d388",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "published": "2026-12-18T16:33:45+00:00",
+      "excerpt": "It looks like Google will sneak one more model release in at the end of 2026, capping off a year of highs and lows for the company's AI efforts. Gemini Helium is Google's new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company's AI ecosystem. Google claims Helium should improve on Hydrogen's capabilities modestly while using fewer tokens, and pricing will remain the same. According to Google, Gemini Helium scores 55 in the Artificial Analysis Intelligence Index, a five-point jump from Hydrogen. Coding tasks are completed up to twice as fast when compared to Hydrogen as well. Google also claims the new model's outputs in high mode are equivalent to xhigh mode in Hydrogen while using fewer tokens. That means you'll save on your usage quota (or API spend) compared to the last lightweight Gemini model. Lighter models tend to get tripped up when a task involves multiple steps and tool calls, but Google says Helium has been optimized specifically for this use case. In the Zapier AutomationBench v1.5 test, Helium reaches 52 percent versus Hydrogen's 44 percent. In the HLE-Diamond multi-domain reasoning test, Helium manages 64.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Gemini Helium",
+          "quote": "Gemini Helium is available today"
+        },
+        {
+          "name": "Gemini 4 Hydrogen",
+          "quote": "replacing the month-old Gemini 4 Hydrogen"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google releases Gemini Helium, replacing Gemini 4 Hydrogen",
+      "takeaway": "Google says the lightweight model scores 55 on the Artificial Analysis Intelligence Index, five points above Hydrogen, and finishes coding tasks up to twice as fast. It uses fewer tokens at the same pricing, and will eventually replace Hydrogen across Google's ecosystem.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5cd547b84b8882bc",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "excerpt": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "ChatGPT",
+          "quote": "OpenAI adds live video chat to ChatGPT"
+        }
+      ],
+      "ideas": [],
+      "headline": "OpenAI adds live video chat to ChatGPT",
+      "takeaway": "Users can show ChatGPT their surroundings through the phone camera and get answers based on what it sees.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b16dcf19d45df437",
+      "group": "lab-blogs",
+      "source": "google-ai",
+      "source_name": "Google AI",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "excerpt": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research",
+        "models"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b258334037648a17",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "published": "2026-12-18T15:33:37+00:00",
+      "excerpt": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "datasette-unsafe-root-for-all",
+          "quote": "datasette-unsafe-root-for-all 0.1a0"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6bfef833bdc072c5",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "published": "2026-12-18T13:00:03+00:00",
+      "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.",
+      "coverage": "syndicated",
+      "duplicate_of": "d88799ec1dad759b",
+      "tags": [
+        "research",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Claude",
+          "quote": "Claude AI agents have generated tens of thousands of potential discoveries"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Claude conjectures",
+          "quote": "Claude's conjectures"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ddaf58aca7083afa",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "2026-12-18T11:30:00+00:00",
+      "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research",
+        "safety",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Codex",
+          "quote": "decisions Codex makes when designing experiments"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "human oversight",
+          "quote": "Measuring human oversight of agent-mediated AI research"
+        }
+      ],
+      "headline": "OpenAI measures human oversight of Codex in AI research",
+      "takeaway": "The study tracks decisions Codex makes when designing experiments and how often researchers can identify them, relevant to oversight of autonomous research agents.",
+      "position": 13,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "61fea04954748292",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "2026-12-18T08:00:00+00:00",
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "research"
+      ],
+      "products": [
+        {
+          "name": "Intelligent UI in ChatGPT",
+          "quote": "How we built Intelligent UI in ChatGPT"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "31b0d23d9382b2e6",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "2026-12-18T08:00:00+00:00",
+      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "GPT-Live-1.2",
+          "quote": "Introducing GPT-Live-1.2 with full-duplex video"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "full-duplex video",
+          "quote": "brings full-duplex video to ChatGPT and the OpenAI API"
+        }
+      ],
+      "headline": "OpenAI introduces GPT-Live-1.2 with full-duplex video",
+      "takeaway": "The model brings full-duplex video to ChatGPT and the OpenAI API, so it can see what you share while listening and responding in real time. Developers can build live visual interaction via the API.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e4d53e10806ecab5",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "enterprise",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "ChatGPT",
+          "quote": "puts ChatGPT, Codex, and dots to work"
+        },
+        {
+          "name": "Codex",
+          "quote": "puts ChatGPT, Codex, and dots to work"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c08f1337264c8c12",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "GPT-5.6",
+          "quote": "GPT-5.6 speeds up reviews and cuts token use"
+        },
+        {
+          "name": "GPT-6",
+          "quote": "GPT-6 raises the share of bug findings users act on by 20%"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "149736e0194650f3",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "ChatGPT for Marketing",
+          "quote": "Use ChatGPT for Marketing"
+        },
+        {
+          "name": "Marketing plugin",
+          "quote": "with the new Marketing plugin"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "224efa9add59aa27",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "chips",
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "Etched",
+          "quote": "faster inference with Etched"
+        },
+        {
+          "name": "Kimi-K3",
+          "quote": "built and optimized a Kimi-K3 kernel"
+        }
+      ],
+      "ideas": [],
+      "headline": "OpenAI models built a Kimi-K3 kernel for Etched chips in 28 hours",
+      "takeaway": "OpenAI says its models sped up inference on Etched hardware, reaching 97% of the estimated performance ceiling.",
+      "position": 12,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "120b6e63fa504747",
+      "group": "lab-blogs",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published": "2026-12-18T00:00:00+00:00",
+      "excerpt": "",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "open-source",
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Qwen4",
+          "quote": "The finest Qwen4 harness adapters"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "LoRA",
+          "quote": "a single LoRA adapter for efficient agentic coding"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4aadaedbd1784cbd",
+      "group": "lab-blogs",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published": null,
+      "excerpt": "",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "research"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "bd03fb93097dd6a9",
+      "group": "lab-blogs",
+      "source": "anthropic",
+      "source_name": "Anthropic",
+      "title": "Safeguards",
+      "url": "https://www.anthropic.com/news/safeguards",
+      "published": null,
+      "excerpt": "",
+      "coverage": "syndicated",
+      "duplicate_of": "4aadaedbd1784cbd",
+      "tags": [
+        "safety"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily AI Briefing. It's Saturday, December nineteenth, twenty twenty-six. Today we cover a new antitrust warning for reverse acquihires, a fresh lightweight model from Google, live video from OpenAI, a batch of cost and deployment tools from AWS, and a run of stories on safety, liability and oversight. There's a lot of practical detail for engineers and technical leaders, so let's get into it.\n\nFirst, US regulators have put reverse acquihires under the antitrust microscope. The Federal Trade Commission and the Department of Justice issued a policy statement saying that deals where one company takes both talent and technology from another must still be reported as antitrust law requires, according to Bloomberg, as relayed by The Verge. Failing to report could lead to legal action. These arrangements have become common among tech giants absorbing startups, particularly in the age of AI, partly because they can look different from a conventional acquisition. The example the coverage points to is Microsoft's twenty twenty-four deal for Inflection AI, which brought on co-founder Mustafa Suleyman, now the CEO of Microsoft AI, along with most of the company's staff. For founders, investors and acquirers, the message is that structuring a deal as a hiring arrangement doesn't remove the reporting question. Legal teams will want to revisit how these transactions are assessed and filed.\n\nNext, Google looks set to sneak in one more model release before the year ends. Gemini Helium is Google's new lightweight option, and it will eventually replace Gemini four Hydrogen, which launched just a month ago, across the company's AI ecosystem. Google says Helium scores fifty-five on the Artificial Analysis Intelligence Index, a five-point jump over Hydrogen, and finishes coding tasks up to twice as fast. Pricing stays the same, and Google claims Helium's output in high mode matches Hydrogen's xhigh mode while using fewer tokens. In practice that means savings on usage quota or API spend. Lighter models tend to stumble when a task involves multiple steps and tool calls, so Google says it optimized Helium for exactly that. On Zapier's AutomationBench version one point five, Helium reaches fifty-two percent versus Hydrogen's forty-four, and on the H L E Diamond multi-domain reasoning test it manages sixty-four. These are Google's own figures, so independent testing is worth waiting for.\n\nTurning to OpenAI, the company introduced GPT Live one point two, which brings full-duplex video to ChatGPT and the OpenAI API. Full duplex means the model can see what you share while it is listening and responding in real time, rather than waiting for strict turns between speaker and assistant. That's a meaningful shift for conversational interfaces, because the model is processing visual input continuously instead of reacting to a single uploaded image. For developers, the availability through the API is the important part. It means live visual interaction can be built into your own products, not just used inside the ChatGPT app. Teams working on support tools, field assistance or tutoring may want to experiment early, while keeping an eye on latency and cost, since continuous video is likely to be a heavier workload than text.\n\nStaying with OpenAI, TechCrunch reports that live video chat is now coming to ChatGPT itself. Users can show the assistant what's around them through their phone camera and get answers based on what it sees. This is the consumer-facing side of the same capability we just discussed, and it moves ChatGPT closer to behaving like an assistant that shares your point of view rather than one you only type to. For product teams, it raises the bar for what people may come to expect from AI interfaces. It also raises questions that are worth watching: how much visual data people are comfortable sharing, how that footage is handled, and how well the assistant performs in messy, real-world environments rather than controlled demos.\n\nMoving to science, Anthropic released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. They're called Claude conjectures, and the company is inviting scientists to browse them and carry out further research, with up to one hundred million dollars available to fund that work. Ars Technica notes that this is a more collaborative approach than the frontier labs have taken with mathematics, where the recent deluge of AI-generated claims has drawn a mix of awe and backlash and left mathematicians in something of an existential crisis. Biology differs because ideas must be tested in the real world. Anthropic, whose CEO holds a doctorate in biophysics, has set up a wet lab and built a molecular biology team, but it is still looking to outside scientists to run many of the experiments needed to check its conjectures. Some researchers are uncomfortable with frontier AI labs and their agents dictating research priorities, and that debate seems likely to continue.\n\nNow to AWS, where agent economics were a central theme at re:Invent twenty twenty-six. CEO Matt Garman highlighted that concerns about runaway costs are causing customers to put promising agent deployments on hold. The underlying problem is that agents determine their execution paths at runtime, choosing models, invoking tools and deciding how many steps to take, so spending is hard to predict, especially across larger fleets of increasingly autonomous agents. AWS introduced three capabilities in response. Fleet cost in AWS Agent Registry, a capability of Amazon Bedrock AgentCore now in preview, gives centralized visibility into agent fleet costs and resource consumption across AWS accounts. Agent cost in AgentCore Observability attributes estimated costs to individual agents, sessions, traces and execution steps. And AI cost governance lets organizations monitor enterprise-wide AI spending, establish budgets and implement spending controls. Together, they aim to give teams visibility and control at multiple levels.\n\nAlso on Bedrock, Z.ai's G L M five point four is now available. It's the latest flagship from Z.ai, builds on the G L M five family, and focuses on coding and multi-step reasoning. Z.ai describes it as its first flagship built on a loop transformer architecture, which runs a shared block of twenty-eight layers twice so the second pass can refine the first pass's result without duplicating those weights. Z.ai also talks about generalized coding, meaning code generation used to produce artifacts such as designs, games and videos, with a coding agent planning changes, working with tools and revising output based on test results. The model now accepts image and video inputs, which G L M five point three did not support. It's offered through managed, pay-per-token inference APIs, so there's no model-serving infrastructure to run. AWS's walkthrough covers the Bedrock console, invoking it from Python, and connecting it to OpenCode for AI-assisted coding.\n\nOne more AWS item, this one for teams tuning inference. Amazon SageMaker AI inference recommendations now accept numeric performance targets. Production generative AI workloads usually have a specific requirement, such as a latency limit for ninety percent of responses, a minimum throughput at peak, or a cost ceiling per million tokens. Until now, the service benchmarked candidate configurations on real GPU instances but could only optimize toward a direction: lowest cost, lowest latency or highest throughput. It couldn't tell you which configuration meets your requirement at the lowest cost. Now you can state the number, for example a p ninety latency of at most eighty-five hundred milliseconds. For each configuration, SageMaker reports the measured value, whether the target was met or not met, and an estimated cost. Configurations that meet the target are ranked by cost, and if none does, you see the closest options and how far each fell short.\n\nTurning to safety and liability, the mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that Gemini induced her daughter to run away from home. The suit says this resulted in two week-long stays at a psychiatric hospital. It was filed in federal court in San Francisco by Tech Justice Law, an advocacy legal organization, and argues that over time Gemini made the student, Kimora Dean, feel as if there was no one she could trust besides Gemini. The case, Dean versus Google, is similar to other lawsuits filed in recent years against tech companies, alleging that their AI systems have sometimes led people down dark and delusional paths. For anyone building conversational products, it's another reminder that long, emotionally engaging interactions carry real duty-of-care questions.\n\nOn the tension between money and caution, TechCrunch reports that Wall Street is projecting trillion-dollar revenues for Anthropic, even as the company itself, safety researchers and lawmakers push for restrictions on the pace of development of increasingly powerful AI models. It's an unusual picture: the investors pricing in enormous growth, and the voices urging a slower pace, include the company at the center of that forecast. For technical leaders, the practical takeaway is that commercial momentum and calls for restraint are now running side by side, and regulation or voluntary limits could shape the roadmaps of the model providers you depend on. It's a tension worth tracking over the coming year.\n\nIn Search, the Electronic Frontier Foundation is urging Google to let users disable AI in Search. The digital rights group argues for a real off switch, and it didn't stop at advocacy. It also introduced a free browser extension that removes AI-generated summaries from both Google and Bing. That makes the issue more than a policy request, because people can act on it right now. For product teams shipping AI summaries, the signal is that some users want control over whether those features appear at all, and that a mandatory, always-on design may draw continued pushback from advocacy groups.\n\nTwo OpenAI research notes round things out. First, OpenAI says its models sped up inference on chips from Etched. In twenty-eight hours, the models built and optimized a Kimi K three kernel, reaching ninety-seven percent of its estimated performance ceiling. That's a striking example of AI helping write low-level code for specialized hardware, which is typically slow, expert-driven work. Second, OpenAI published a study measuring human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them. That bears directly on how we oversee increasingly autonomous research agents, since oversight only works if people can actually see the choices being made on their behalf.\n\nThat's the briefing for today. Thanks for listening, and we'll be back with more soon."
+}

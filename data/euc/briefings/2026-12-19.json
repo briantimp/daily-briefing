@@ -1,0 +1,955 @@
+{
+  "edition": "euc",
+  "date": "2026-12-19",
+  "title": "Post-quantum Windows, Entra PIM for agents",
+  "tldr": "Microsoft is pushing post-quantum cryptography in Windows and extending Entra PIM just-in-time access to Azure VMs and AI agents. Windows 11 gets more memory-reduction work in 2027 while a Task Manager CPU bug remains unfixed. Google Workspace continues to add AI agent and MCP controls.",
+  "generated_at": "2026-12-19T10:36:53+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "628ae884b51e44cb",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Expands Entra PIM With Just-in-Time Access for Azure VMs and AI Agents",
+      "url": "https://petri.com/microsoft-entra-pim-azure-vms-ai-agents/",
+      "published": "2026-12-18T12:28:42+00:00",
+      "excerpt": "Key Takeaways: Microsoft Entra PIM is expanding just-in-time access controls to Azure VMs, Azure Arc-enabled Linux servers, applications, and AI agents. AI agents can receive temporary privileged permissions, with optional human approval before activating sensitive roles. New PIM capabilities include session monitoring, custom extensions, and policy improvements, although several features remain in preview. Microsoft has announced new capabilities for Microsoft Entra Privileged Identity Management (PIM), expanding just-in-time access controls to Azure virtual machines, applications, and AI agents. This update introduces several public preview features alongside the general availability of PIM custom extensions. The changes address a growing security challenge for organizations managing cloud infrastructure and AI-powered workloads. Employees, developers, and automated agents often require elevated permissions to complete tasks, but maintaining permanent access can increase the impact of compromised accounts. Microsoft expands Just-in-Time access to Azure VMs A new public preview allows developers and administrators to activate temporary access to Azure virtual machines and Azure Ar",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "identity",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Entra Privileged Identity Management",
+          "quote": "Microsoft Entra PIM is expanding just-in-time access controls"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "just-in-time access",
+          "quote": "expanding just-in-time access controls to Azure VMs"
+        }
+      ],
+      "headline": "Entra PIM extends just-in-time access to Azure VMs and AI agents",
+      "takeaway": "PIM now covers Azure VMs, Azure Arc-enabled Linux servers, applications and AI agents, with optional human approval for sensitive roles. PIM custom extensions are generally available; several other features remain in preview.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "92b34e577efee47b",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft knew about Windows 11’s Task Manager CPU bug for 39 days, but still shipped it to everyone",
+      "url": "https://www.windowslatest.com/2026/12/18/microsoft-knew-about-windows-11s-task-manager-cpu-bug-for-39-days-but-still-shipped-it-to-everyone/",
+      "published": "2026-12-18T12:13:03+00:00",
+      "excerpt": "Windows 11 has a bug where Task Manager incorrectly reports that your CPU is underclocked. For example, on one of my PCs with an Ultra 7 155H, the CPU speed under Performance is stuck at 1.15 GHz all the time. If you’ve installed recent Windows updates, you shouldn’t blindly believe the data in Task Manager and should use third-party tools until bugs are patched. Microsoft has been aware of the issue for almost two months, but the bug still made it into the production release, and the company doesn’t have a fix yet. In March 2026, Microsoft promised it would make Windows a better operating system , and we later heard from Nadella that the company would focus on getting the fundamentals right . To be fair to Microsoft, 2026 has been one of the best years for Windows, as not only has the OS improved dramatically, but we’ve also found fewer bugs in the monthly updates. Everything was starting to look good until Microsoft shipped the December 2026 update, which broke Bluetooth calling on some PCs and left a major security vulnerability unpatched , forcing the company to release two emergency (out-of-band) updates. In our tests, Windows Latest found that all three December updates shipp",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11 has a bug where Task Manager incorrectly reports"
+        },
+        {
+          "name": "Task Manager",
+          "quote": "Task Manager incorrectly reports that your CPU is underclocked"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 Task Manager misreports CPU speed; no fix yet",
+      "takeaway": "Recent Windows updates ship a bug where Task Manager shows a CPU stuck at an underclocked speed. Microsoft has known about it for almost two months and has no fix, so use other tools for CPU speed data until it is patched.",
+      "position": 3,
+      "action": "patch",
+      "due": ""
+    },
+    {
+      "id": "b1d081347da39694",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft confirms a Windows 11 update in 2027 will reduce RAM usage again, and testers get it in January",
+      "url": "https://www.windowslatest.com/2026/12/19/microsoft-confirms-a-windows-11-update-in-2027-will-reduce-ram-usage-again-and-testers-get-it-in-january/",
+      "published": "2026-12-18T21:36:04+00:00",
+      "excerpt": "Microsoft has confirmed that it’s not yet done reducing memory usage on Windows 11, as another series of updates is planned, with the first one kicking off in January 2027 for Windows Insiders. These updates will cut memory usage across the Windows shell , which includes everything you interact with daily, such as the Start menu, Search, the taskbar, Notification Center and Quick Settings. “In January, Windows Insiders will get a first look at the next round of performance and memory improvements across the Windows shell,” Marcus Ash, who’s the executive sponsor of the Windows Insider Program and interacts closely with testers , wrote in a post on X . You could easily have missed the announcement, as Microsoft buried it at the very end of a post about the new Run dialog (Win + R) , of all things. We’ve already seen Windows 11 use 1.7GB less RAM on an 8GB laptop Windows Latest observed that our PCs with 8GB of RAM are already using a lot less memory, with most of our tests showing a reduction of up to 1.7GB in normal use. For example, here’s an old PC with 8GB of RAM that we upgraded to Windows 11 26H2 from 25H2 , and the difference is noticeable: After we installed the update and r",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "not yet done reducing memory usage on Windows 11"
+        },
+        {
+          "name": "Windows Insider Program",
+          "quote": "first one kicking off in January 2027 for Windows Insiders"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 shell memory reductions coming to Insiders in January",
+      "takeaway": "Microsoft confirmed another round of memory and performance improvements across the Windows shell (Start, Search, taskbar), starting with Insiders in January 2027. It could matter for low-RAM device fleets.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "03b5abaccac03f0b",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft is rewriting its decades-old Windows tools in Rust with AI, so why are Teams, Outlook and Copilot still web apps?",
+      "url": "https://www.windowslatest.com/2026/12/18/microsoft-is-rewriting-its-decades-old-windows-tools-in-rust-with-ai-so-why-are-teams-outlook-and-copilot-still-web-apps/",
+      "published": "2026-12-18T16:10:13+00:00",
+      "excerpt": "Mark Russinovich , the Azure CTO who started writing Sysinternals in the 1990s before Microsoft bought it, says AI agents are now rewriting the suite’s critical code in Rust . Sysmon, a security tool that runs its driver deep inside Windows, is the first to switch, and more Sysinternals tools will follow. OpenAI and Anthropic have already used AI to move their busiest services to Rust and cut CPU use by 70% or more. Redmond clearly has the tools to rewrite a kernel driver, but the biggest Microsoft apps most people open every day, like Teams, Outlook and Copilot, are still web apps. Why Microsoft picked Sysmon for its first Rust rewrite “We’re rewriting critical Sysinternals code in Rust, and agentic AI is doing a lot of the heavy lifting,” Russinovich wrote on LinkedIn. “Starting with Sysmon was a deliberate choice. It runs as a security service and includes a kernel mode driver, which is exactly the kind of code where memory safety matters most. If we were going to prove this approach out, we wanted to do it where the stakes are highest.” Mark Russinovich’s LinkedIn post about sysinternals code being rewritten in Rust (via LinkedIn) If you haven’t used it, Sysmon is like a CCTV c",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Sysinternals",
+          "quote": "AI agents are now rewriting the suite's critical code in Rust"
+        },
+        {
+          "name": "Sysmon",
+          "quote": "Sysmon, a security tool that runs its driver deep inside Windows"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft rewrites Sysmon in Rust using agentic AI",
+      "takeaway": "Mark Russinovich says AI agents are rewriting critical Sysinternals code in Rust, starting with Sysmon and its kernel driver, with more tools to follow. Security teams that rely on Sysmon should watch for the new version.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "bf8913d0c4e3eaed",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Your Quarterly Access Reviews Are Working. Just Not As Well As You Think",
+      "url": "https://petri.com/quarterly-access-reviews-not-working-as-you-think/",
+      "published": "2026-12-18T14:00:00+00:00",
+      "excerpt": "TL;DR: Regular access reviews reduce stale access less than most teams expect, because they cover guests while exposure lives in links, company-wide grants and ownerless workspaces. ShareGate’s State of Microsoft 365 2026 survey found 65% review guests at least quarterly, yet 38% of those still had stale access in the past year. The readiness cleanup is done. Microsoft Copilot is live. The review calendar is full. Six months later, the sharing link report looks a lot like it did before. The reviews happened. The access didn’t go anywhere. That doesn’t mean access reviews are useless. Regular reviewers do end up with less stale access. The return is just smaller than the effort suggests, for fixable reasons: what the review covers, who decides, and whether the decision actually changes a permission. Readiness decays faster than review cycles Copilot readiness is a snapshot, and Microsoft 365 permissions keep changing after it is taken. New sharing links, new guests and departing owners reopen exposure within weeks, while most review cycles run quarterly. What the State of Microsoft 365 2026 data shows ShareGate’s State of Microsoft 365 2026 survey polled 943 IT professionals in May ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "security",
+        "identity"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Copilot",
+          "quote": "Microsoft Copilot is live"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "access reviews",
+          "quote": "Your Quarterly Access Reviews Are Working"
+        }
+      ],
+      "headline": "Quarterly guest access reviews still leave stale Microsoft 365 access",
+      "takeaway": "ShareGate's survey found 38% of organizations reviewing guests at least quarterly still had stale access in the past year. Exposure sits in sharing links, company-wide grants and ownerless workspaces, which matters for Copilot readiness.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1a934790da4e8c8b",
+      "group": "microsoft",
+      "source": "windows-blog",
+      "source_name": "Windows Blog",
+      "title": "Moving to post-quantum cryptography with Windows",
+      "url": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
+      "published": "2026-12-18T17:15:49+00:00",
+      "excerpt": "How Windows helps organizations protect sensitive data with post-quantum cryptography algorithms and APIs, available today Cryptography is the foundation of trust for nearly everything we do, and how we keep data protected. Over the past few years, Windows has been preparing for a post-quantum future, strengthening the security foundation that governments, critical infrastructure, financial institutions, and businesses rely on every day. You can see our most recent announcement on post-quantum cryptography (PQC) key exchange and authentication in Windows in our November blog . Today, Mark Russinovich published “ Accelerating the transition to stronger cryptography ”, sharing Microsoft’s plans to accelerate the shift to post-quantum cryptography (PQC) and offering guidance for customers. Two developments reinforce the urgency: Advances in quantum computing: Breakthroughs in quantum error correction and research suggesting fewer resources may be needed to break widely used cryptographic algorithms are accelerating progress toward quantum computers capable of threatening today's encryption. More immediately, Harvest Now, Decrypt Later attacks put long-lived sensitive data at risk toda",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Windows",
+          "quote": "post-quantum cryptography algorithms and APIs, available today"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "post-quantum cryptography",
+          "quote": "Moving to post-quantum cryptography with Windows"
+        }
+      ],
+      "headline": "Windows adds post-quantum cryptography algorithms and APIs, available today",
+      "takeaway": "Microsoft says Windows already offers PQC algorithms and APIs, and Mark Russinovich published guidance on accelerating the move to stronger cryptography. Security teams should start planning their PQC transition.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3dabe94ead9ed35b",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
+      "published": "2026-12-18T23:15:16+00:00",
+      "excerpt": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task. This update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "Copilot in Edge will support separate conversations across browser tabs"
+        },
+        {
+          "name": "Microsoft Copilot",
+          "quote": "Copilot in Edge will support separate conversations"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge Copilot to keep separate conversations per browser tab",
+      "takeaway": "Copilot in Edge will keep a separate conversation for each tab, with general availability planned for January 2027.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "457c1a0a993e7b3a",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "SharePoint: Target news notifications to a specific audience",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583626",
+      "published": "2026-12-18T23:15:16+00:00",
+      "excerpt": "Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience of a news post instead of using SharePoint's automatic notifications. This gives corporate communicators a predictable way to reach the colleagues a post is meant for, and readers no longer need to follow the site to be notified. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "sharepoint-onedrive",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "SharePoint",
+          "quote": "Authors of news posts in organizational news sites, including home sites"
+        }
+      ],
+      "ideas": [],
+      "headline": "SharePoint news posts can notify a targeted audience",
+      "takeaway": "Authors of organizational news posts will be able to notify only the intended audience, and readers will not need to follow the site. General availability is planned for January 2027.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c9339331fe192a6c",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "New Workspace MCP and CLI updates and Workspace Studio approval controls",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+      "published": "2026-12-18T21:07:37+00:00",
+      "excerpt": "We’re expanding the Google Workspace Model Context Protocol (MCP) toolset and Workspace CLI commands across Google Tasks and Chat, and giving users new visibility and control in Workspace Studio over third-party AI agents using MCP and CLI. New Workspace MCP tools and CLI commands for Google Tasks and Google Chat We’re expanding the actions third-party AI agents can take on a user's behalf via Workspace MCP and CLI (with existing user review and admin governance controls in place): Google Tasks (3 new tools): create_task_list — create a new task list update_task_list — rename a task list move_task — move a task to another list or reorder it within a list Existing Tasks tools also add support for starring tasks, setting task order on creation, attaching Gmail emails, and viewing read-only source links. Google Chat (5 new tools): add_reaction — add an emoji reaction to a message create_conversation — create a space, DM, or group chat, optionally with members add_membership — add a member to a space remove_membership — remove a member or leave a space update_membership — change a member's role In the Workspace CLI New Tasks and Chat commands: the actions above are available as command",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Google Workspace MCP",
+          "quote": "Google Workspace Model Context Protocol (MCP) toolset"
+        },
+        {
+          "name": "Google Workspace CLI",
+          "quote": "Workspace CLI commands across Google Tasks and Chat"
+        },
+        {
+          "name": "Google Workspace Studio",
+          "quote": "new visibility and control in Workspace Studio"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Model Context Protocol",
+          "quote": "Google Workspace Model Context Protocol (MCP) toolset"
+        }
+      ],
+      "headline": "Google Workspace expands MCP and CLI tools, adds Studio approval controls",
+      "takeaway": "New MCP tools and CLI commands for Tasks and Chat widen what third-party AI agents can do, and Workspace Studio gains visibility and control over them. Admin governance controls still apply.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "fb222fdb4fda24d8",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Find and organize your AI agents in the new Agents section in Google Chat",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html",
+      "published": "2026-12-18T16:18:56+00:00",
+      "excerpt": "Agents are becoming an essential part of how teams and individuals get work done. To make them easier to find and use, we’ve added a dedicated Agents section to the conversation list in Google Chat on desktop, Android, and iOS. The Agents section gives you one place to find all your conversations with agents. It appears automatically once you have one or more agents available in Google Chat. On desktop, it sits below shortcuts and on mobile, it appears at the top of your sections tab. You can pin your favorite agents and reorder, sort, resize, and filter the section like any other section in the conversation list. The Agents section includes: Gemini agent: Your primary personal agent, previously found in shortcuts, has moved to this section. As you gain access to the new Gemini agent in Workspace , you will also see the name change from ‘Ask Gemini’ to ‘Gemini.’ Team minis: Team minis are dedicated coworker agents that collaborate across your team. As you gain access to the new Gemini agent in Workspace, these team minis will also show up in the new Agents section. Custom and third-party AI agents: AI agents that you or your organization create and third-party agents will also appe",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Google Chat",
+          "quote": "dedicated Agents section to the conversation list in Google Chat"
+        },
+        {
+          "name": "Gemini agent",
+          "quote": "Gemini agent: Your primary personal agent"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google Chat adds a dedicated Agents section",
+      "takeaway": "Chat on desktop, Android and iOS now groups agent conversations in one section, and the Gemini agent moves there. Users can pin and reorder agents.",
+      "position": 10,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "2e31c35189ed6dd9",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“11 people did not build Microsoft Copilot Cowork,” counters Satya Nadella’s ex-adviser, as Microsoft’s own blog says “many employees have contributed”",
+      "url": "https://www.windowslatest.com/2026/12/19/11-people-did-not-build-microsoft-copilot-cowork-counters-satya-nadellas-ex-adviser-as-microsofts-own-blog-says-many-employees-have-contributed/",
+      "published": "2026-12-18T23:30:05+00:00",
+      "excerpt": "Satya Nadella has now twice held up Microsoft’s 11-person Copilot Cowork team as the template for every team at the company. But Mat Velloso , who worked 15 years at Microsoft and later advised Nadella, says those 11 people built “the cherry on the top” of technology made by others, including Anthropic. David Fowler , who announced last week that he’s leaving Microsoft after 18 years, says it’s more complex than that. And if you check out what Microsoft’s blogs said about Cowork this year, the list of people who built it gets a lot longer than 11. Satya Nadella wants every Microsoft team to look like the 11-person Cowork team At Microsoft’s annual shareholders’ meeting on December 8, Vice Chair Brad Smith said the company needs to give employees “more tokens and more compute.” Nadella followed it up with Cowork, the Microsoft 365 Copilot agent that does multi-step work for you. Microsoft’s 2026 Annual Shareholder meeting (via Microsoft) “It’s 11 developers that are building Copilot Cowork,” Nadella boasted. The term he used to describe their token use in a year was “extraordinary,” and he described the team as “super productive, super empowered,” and said Microsoft wants every team",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Copilot Cowork",
+          "quote": "the Microsoft 365 Copilot agent that does multi-step work for you"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "457c1a0a993e7b3a",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "SharePoint: Target news notifications to a specific audience",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583626",
+      "published": "2026-12-18T23:15:16+00:00",
+      "excerpt": "Authors of news posts in organizational news sites, including home sites, can choose to notify only the intended audience of a news post instead of using SharePoint's automatic notifications. This gives corporate communicators a predictable way to reach the colleagues a post is meant for, and readers no longer need to follow the site to be notified. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "sharepoint-onedrive",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "SharePoint",
+          "quote": "Authors of news posts in organizational news sites, including home sites"
+        }
+      ],
+      "ideas": [],
+      "headline": "SharePoint news posts can notify a targeted audience",
+      "takeaway": "Authors of organizational news posts will be able to notify only the intended audience, and readers will not need to follow the site. General availability is planned for January 2027.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3dabe94ead9ed35b",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583361",
+      "published": "2026-12-18T23:15:16+00:00",
+      "excerpt": "Copilot in Edge will support separate conversations across browser tabs, so users can keep multiple conversations open at the same time. When users switch tabs, Edge displays the conversation associated with that tab. Tabs opened from an existing tab or a Copilot conversation retain that conversation, helping users continue the same task. This update changes how Copilot conversations are displayed across tabs without changing existing page context capabilities. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "Copilot in Edge will support separate conversations across browser tabs"
+        },
+        {
+          "name": "Microsoft Copilot",
+          "quote": "Copilot in Edge will support separate conversations"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge Copilot to keep separate conversations per browser tab",
+      "takeaway": "Copilot in Edge will keep a separate conversation for each tab, with general availability planned for January 2027.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8374fb652014de84",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Google Workspace Weekly Recap - December 18, 2026",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html",
+      "published": "2026-12-18T22:31:56+00:00",
+      "excerpt": "Easily view your Google Calendar in another time zone We’re introducing a quick way to temporarily view your Google Calendar on the web in another time zone — without changing your primary time zone settings or reloading the page. | Learn more . Find your next meeting faster, customize your theme with dark mode, and connect with guests from the Google Meet homepage We’re making three updates for Google Meet on the web that make your homepage easier to scan, personalize, and act. | Learn more . More control over Workspace Studio flows with per-step approvals, custom Gmail label triggers, and webhook headers We’re introducing several updates in Google Workspace Studio to give flow creators finer control over how automations are triggered, reviewed, and connected to external services. | Learn more . Expanded nested filtering across Google Workspace log events in the Admin console We are now expanding nested filtering across all applicable log event data sources in the security investigation tool and the audit and investigation tool, using both the linear filter and the condition builder. | Learn more . Make and receive 1:1 calls across Google Meet in Gmail Users can now make and answe",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Google Calendar",
+          "quote": "view your Google Calendar in another time zone"
+        },
+        {
+          "name": "Google Meet",
+          "quote": "three updates for Google Meet on the web"
+        },
+        {
+          "name": "Google Workspace Studio",
+          "quote": "updates in Google Workspace Studio"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3fd8b77b8630e080",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+      "published": "2026-12-18T22:14:01+00:00",
+      "excerpt": "Gemini Notebook is expanding Studio artifacts with an immersive format in beta for Audio Overviews and a new comic creation experience powered by Nano Banana 3. Both updates support different ways for people to process complex information. With this new immersive format, people can customize their own experience with music, sound effects, and multiple speakers, languages, and accents. Notebook will suggest formats based on the provided sources to help get users started, or they can customize their own and tailor it to how they learn best. For example, learners and professionals can generate Immersive Audio Overviews to turn dense notes or research into audio recaps for commutes. This feature is available to users who are 18 years and older. Comics in Gemini Notebook turn notes and ideas into visual stories or concept explanations grounded in selected materials, using our latest image model, Nano Banana 3. People can create and revise comics on web and mobile, choosing a visual style, language, format, and length. On mobile, portrait comics scroll smoothly page by page. Educators and professionals can create source-grounded comics to clarify complex concepts, support varied learning",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Gemini Notebook",
+          "quote": "Gemini Notebook is expanding Studio artifacts"
+        },
+        {
+          "name": "Nano Banana 3",
+          "quote": "powered by Nano Banana 3"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b1d081347da39694",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft confirms a Windows 11 update in 2027 will reduce RAM usage again, and testers get it in January",
+      "url": "https://www.windowslatest.com/2026/12/19/microsoft-confirms-a-windows-11-update-in-2027-will-reduce-ram-usage-again-and-testers-get-it-in-january/",
+      "published": "2026-12-18T21:36:04+00:00",
+      "excerpt": "Microsoft has confirmed that it’s not yet done reducing memory usage on Windows 11, as another series of updates is planned, with the first one kicking off in January 2027 for Windows Insiders. These updates will cut memory usage across the Windows shell , which includes everything you interact with daily, such as the Start menu, Search, the taskbar, Notification Center and Quick Settings. “In January, Windows Insiders will get a first look at the next round of performance and memory improvements across the Windows shell,” Marcus Ash, who’s the executive sponsor of the Windows Insider Program and interacts closely with testers , wrote in a post on X . You could easily have missed the announcement, as Microsoft buried it at the very end of a post about the new Run dialog (Win + R) , of all things. We’ve already seen Windows 11 use 1.7GB less RAM on an 8GB laptop Windows Latest observed that our PCs with 8GB of RAM are already using a lot less memory, with most of our tests showing a reduction of up to 1.7GB in normal use. For example, here’s an old PC with 8GB of RAM that we upgraded to Windows 11 26H2 from 25H2 , and the difference is noticeable: After we installed the update and r",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "not yet done reducing memory usage on Windows 11"
+        },
+        {
+          "name": "Windows Insider Program",
+          "quote": "first one kicking off in January 2027 for Windows Insiders"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 shell memory reductions coming to Insiders in January",
+      "takeaway": "Microsoft confirmed another round of memory and performance improvements across the Windows shell (Start, Search, taskbar), starting with Insiders in January 2027. It could matter for low-RAM device fleets.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c9339331fe192a6c",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "New Workspace MCP and CLI updates and Workspace Studio approval controls",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html",
+      "published": "2026-12-18T21:07:37+00:00",
+      "excerpt": "We’re expanding the Google Workspace Model Context Protocol (MCP) toolset and Workspace CLI commands across Google Tasks and Chat, and giving users new visibility and control in Workspace Studio over third-party AI agents using MCP and CLI. New Workspace MCP tools and CLI commands for Google Tasks and Google Chat We’re expanding the actions third-party AI agents can take on a user's behalf via Workspace MCP and CLI (with existing user review and admin governance controls in place): Google Tasks (3 new tools): create_task_list — create a new task list update_task_list — rename a task list move_task — move a task to another list or reorder it within a list Existing Tasks tools also add support for starring tasks, setting task order on creation, attaching Gmail emails, and viewing read-only source links. Google Chat (5 new tools): add_reaction — add an emoji reaction to a message create_conversation — create a space, DM, or group chat, optionally with members add_membership — add a member to a space remove_membership — remove a member or leave a space update_membership — change a member's role In the Workspace CLI New Tasks and Chat commands: the actions above are available as command",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Google Workspace MCP",
+          "quote": "Google Workspace Model Context Protocol (MCP) toolset"
+        },
+        {
+          "name": "Google Workspace CLI",
+          "quote": "Workspace CLI commands across Google Tasks and Chat"
+        },
+        {
+          "name": "Google Workspace Studio",
+          "quote": "new visibility and control in Workspace Studio"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Model Context Protocol",
+          "quote": "Google Workspace Model Context Protocol (MCP) toolset"
+        }
+      ],
+      "headline": "Google Workspace expands MCP and CLI tools, adds Studio approval controls",
+      "takeaway": "New MCP tools and CLI commands for Tasks and Chat widen what third-party AI agents can do, and Workspace Studio gains visibility and control over them. Admin governance controls still apply.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "dcb5feef1eae03b6",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Choose from 200+ regional voices for voiceovers in Google Vids",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html",
+      "published": "2026-12-18T18:54:16+00:00",
+      "excerpt": "We're adding 186 new regional preset voices to voiceovers in Google Vids . Vids now offers 216 preset voices across 84 languages and 47 regions, such as Dallas English, Montreal French, and Tokyo Japanese. The voices are powered by Gemini text-to-speech, for natural-sounding narration that's easy to follow. With more accents, dialects, and languages to choose from, you can pick a voice that sounds local to your audience, whether you're making a training video for a global team or a promo for a specific market. Key capabilities include: Find the right voice faster: Filter voices by language, region, or pitch. Voices that match your account's language show up first. Preview before you insert: Listen to a voice sample before adding it to your video. Use them across Vids: Regional voices are available in voiceovers, Docs-to-Vids and Slides-to-Vids. Regional voices can help: Global teams: Create training and onboarding videos in the language and accent your team speaks. Marketing teams: Make localized promos and social videos that resonate with each market. Getting started Admins: There is no admin control for this feature. End users: There is no end user setting for this feature. Visit",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Google Vids",
+          "quote": "regional preset voices to voiceovers in Google Vids"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4f0c374b98a4feff",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "30 years ago, Windows fit in your pocket with 2MB of RAM and could last weeks on two AA batteries",
+      "url": "https://www.windowslatest.com/2026/12/18/30-years-ago-windows-fit-in-your-pocket-with-2mb-of-ram-and-could-last-weeks-on-two-aa-batteries/",
+      "published": "2026-12-18T17:35:48+00:00",
+      "excerpt": "Did you know that in 1996, you could actually buy a Windows CE handheld device with just 2 MB of RAM and use Pocket Word and other applications on it? Then you could head to your job and work on your Windows 95 PC, which needed 8 MB of RAM to run Microsoft’s companion software . That’s four times the minimum RAM required by the handheld itself. But was it actually possible to carry one in your pocket like you can carry a phone today? Well, yes, the company did mention using a jacket pocket for it. However, what actually shocked me was that Microsoft claimed the handheld could last for weeks under normal use on just two AA batteries. What a Windows CE handheld looked like and cost in 1996 Microsoft introduced the first-ever Windows CE handheld PCs at COMDEX in Las Vegas on November 18, 1996. Companies like Casio, Compaq, HP, LG, Hitachi, NEC and Philips partnered up with Microsoft and showcased their respective handhelds there. One of the first to reach the hands of US customers was the Casio Cassiopeia A-10 . This beautifully retro device was almost seven inches long when folded and over an inch thick. It also weighed about 13.4 ounces (380 grams) with the batteries inside. Unfoldi",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows CE",
+          "quote": "you could actually buy a Windows CE handheld device with just 2 MB of RAM"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1a934790da4e8c8b",
+      "group": "microsoft",
+      "source": "windows-blog",
+      "source_name": "Windows Blog",
+      "title": "Moving to post-quantum cryptography with Windows",
+      "url": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
+      "published": "2026-12-18T17:15:49+00:00",
+      "excerpt": "How Windows helps organizations protect sensitive data with post-quantum cryptography algorithms and APIs, available today Cryptography is the foundation of trust for nearly everything we do, and how we keep data protected. Over the past few years, Windows has been preparing for a post-quantum future, strengthening the security foundation that governments, critical infrastructure, financial institutions, and businesses rely on every day. You can see our most recent announcement on post-quantum cryptography (PQC) key exchange and authentication in Windows in our November blog . Today, Mark Russinovich published “ Accelerating the transition to stronger cryptography ”, sharing Microsoft’s plans to accelerate the shift to post-quantum cryptography (PQC) and offering guidance for customers. Two developments reinforce the urgency: Advances in quantum computing: Breakthroughs in quantum error correction and research suggesting fewer resources may be needed to break widely used cryptographic algorithms are accelerating progress toward quantum computers capable of threatening today's encryption. More immediately, Harvest Now, Decrypt Later attacks put long-lived sensitive data at risk toda",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Windows",
+          "quote": "post-quantum cryptography algorithms and APIs, available today"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "post-quantum cryptography",
+          "quote": "Moving to post-quantum cryptography with Windows"
+        }
+      ],
+      "headline": "Windows adds post-quantum cryptography algorithms and APIs, available today",
+      "takeaway": "Microsoft says Windows already offers PQC algorithms and APIs, and Mark Russinovich published guidance on accelerating the move to stronger cryptography. Security teams should start planning their PQC transition.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8d8e82220da32dfe",
+      "group": "microsoft",
+      "source": "ms-security",
+      "source_name": "Microsoft Security Blog",
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "excerpt": "Moving toward post-quantum cryptography (PQC) starts with a practical question: where does your software depend on cryptography that needs to change? On December 2, 2026, the National Security Agency (NSA) urged owners, operators, and vendors of National Security Systems to accelerate their transition to post-quantum cryptography. Its accompanying advisory, Immediate Actions to Push Toward Post-Quantum , begins with visibility: identify where cryptography is used and use that inventory to prioritize remediation. 1,2 Similarly, Microsoft accelerated the Microsoft Quantum Safe Program (QSP) timeline transitioning our own products and services to PQC . We have enhanced MDASH capabilities to help security and engineering teams take that first step in their source code. The capability identifies cryptographic usages that fall outside the algorithms approved in the NSA’s CNSA 2.0 suite and its CNSA 1.0 interim baseline and turns them into code-level findings with supporting context and remediation guidance. It helps connect a migration priority to the place where an engineer can act. What we are introducing The new detection reports cryptographic usages that fall outside both CNSA 2.0 an",
+      "coverage": "syndicated",
+      "duplicate_of": "1a934790da4e8c8b",
+      "tags": [
+        "security"
+      ],
+      "products": [
+        {
+          "name": "MDASH",
+          "quote": "MDASH helps teams strengthen cryptography in source code"
+        },
+        {
+          "name": "Microsoft Quantum Safe Program",
+          "quote": "Microsoft Quantum Safe Program (QSP) timeline"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "post-quantum cryptography",
+          "quote": "Moving toward post-quantum cryptography (PQC)"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9e9a38fe3050e1ee",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Introducing Gemini Helium in Google Workspace",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+      "published": "2026-12-18T16:41:46+00:00",
+      "excerpt": "Starting today, we are bringing Gemini Helium , our newest model for best-in-class intelligence with speed and efficiency, to Google Workspace customers in the Gemini app and across select features in Google Docs, Sheets, Slides, and Apps Script. Gemini Helium excels at high-volume workloads and complex everyday tasks — delivering quicker help on multi-step to-dos, more reliable replies, and stronger reasoning. Try using Gemini Helium in the Gemini app for everyday knowledge work, analysis, and content creation: \"Analyze the attached quarterly review deck and supporting notes. Provide a one-paragraph executive summary of key progress and risks, then list every open action item with owner and target date in a table.\" \"Compare these two vendor proposals and highlight material differences in scope, timeline, and compliance commitments.\" \"Review this customer feedback log and group the top recurring themes by impact, with two direct quotes supporting each theme.\" \"Turn my rough meeting notes into a clear, concise follow-up email to stakeholders confirming our agreed decisions and next steps.\" You can access Gemini Helium in the Gemini app on web, mobile, and desktop. Gemini Helium is a",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Gemini Helium",
+          "quote": "bringing Gemini Helium, our newest model"
+        },
+        {
+          "name": "Google Workspace",
+          "quote": "Gemini app and across select features in Google Docs, Sheets, Slides, and Apps Script"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "fb222fdb4fda24d8",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "Find and organize your AI agents in the new Agents section in Google Chat",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html",
+      "published": "2026-12-18T16:18:56+00:00",
+      "excerpt": "Agents are becoming an essential part of how teams and individuals get work done. To make them easier to find and use, we’ve added a dedicated Agents section to the conversation list in Google Chat on desktop, Android, and iOS. The Agents section gives you one place to find all your conversations with agents. It appears automatically once you have one or more agents available in Google Chat. On desktop, it sits below shortcuts and on mobile, it appears at the top of your sections tab. You can pin your favorite agents and reorder, sort, resize, and filter the section like any other section in the conversation list. The Agents section includes: Gemini agent: Your primary personal agent, previously found in shortcuts, has moved to this section. As you gain access to the new Gemini agent in Workspace , you will also see the name change from ‘Ask Gemini’ to ‘Gemini.’ Team minis: Team minis are dedicated coworker agents that collaborate across your team. As you gain access to the new Gemini agent in Workspace, these team minis will also show up in the new Agents section. Custom and third-party AI agents: AI agents that you or your organization create and third-party agents will also appe",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Google Chat",
+          "quote": "dedicated Agents section to the conversation list in Google Chat"
+        },
+        {
+          "name": "Gemini agent",
+          "quote": "Gemini agent: Your primary personal agent"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google Chat adds a dedicated Agents section",
+      "takeaway": "Chat on desktop, Android and iOS now groups agent conversations in one section, and the Gemini agent moves there. Users can pin and reorder agents.",
+      "position": 10,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "03b5abaccac03f0b",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft is rewriting its decades-old Windows tools in Rust with AI, so why are Teams, Outlook and Copilot still web apps?",
+      "url": "https://www.windowslatest.com/2026/12/18/microsoft-is-rewriting-its-decades-old-windows-tools-in-rust-with-ai-so-why-are-teams-outlook-and-copilot-still-web-apps/",
+      "published": "2026-12-18T16:10:13+00:00",
+      "excerpt": "Mark Russinovich , the Azure CTO who started writing Sysinternals in the 1990s before Microsoft bought it, says AI agents are now rewriting the suite’s critical code in Rust . Sysmon, a security tool that runs its driver deep inside Windows, is the first to switch, and more Sysinternals tools will follow. OpenAI and Anthropic have already used AI to move their busiest services to Rust and cut CPU use by 70% or more. Redmond clearly has the tools to rewrite a kernel driver, but the biggest Microsoft apps most people open every day, like Teams, Outlook and Copilot, are still web apps. Why Microsoft picked Sysmon for its first Rust rewrite “We’re rewriting critical Sysinternals code in Rust, and agentic AI is doing a lot of the heavy lifting,” Russinovich wrote on LinkedIn. “Starting with Sysmon was a deliberate choice. It runs as a security service and includes a kernel mode driver, which is exactly the kind of code where memory safety matters most. If we were going to prove this approach out, we wanted to do it where the stakes are highest.” Mark Russinovich’s LinkedIn post about sysinternals code being rewritten in Rust (via LinkedIn) If you haven’t used it, Sysmon is like a CCTV c",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Sysinternals",
+          "quote": "AI agents are now rewriting the suite's critical code in Rust"
+        },
+        {
+          "name": "Sysmon",
+          "quote": "Sysmon, a security tool that runs its driver deep inside Windows"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft rewrites Sysmon in Rust using agentic AI",
+      "takeaway": "Mark Russinovich says AI agents are rewriting critical Sysinternals code in Rust, starting with Sysmon and its kernel driver, with more tools to follow. Security teams that rely on Sysmon should watch for the new version.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3d145afcf40fa2d7",
+      "group": "vendors",
+      "source": "workspace",
+      "source_name": "Google Workspace Updates",
+      "title": "More reliable refreshes for complex BigQuery queries in Connected Sheets",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/more-reliable-refreshes-for-complex-BigQuery-queries-in-Connected-Sheets.html",
+      "published": "2026-12-18T15:41:02+00:00",
+      "excerpt": "Connected Sheets now reuses running and recently completed BigQuery queries across manual and scheduled refreshes, making it easier to work with large datasets and complex queries in Google Sheets. Previously, if a BigQuery query in Connected Sheets took longer than 30 minutes to finish, the refresh timed out in Sheets and clicking Refresh started a new BigQuery job from the beginning. With this update: Check status on long-running manual refreshes: When a query takes longer than 30 minutes, the timeout message in Sheets now includes a Check status button. Selecting this reconnects to the existing BigQuery job and automatically loads the results upon completion without starting a duplicate query. Automatic query reuse for scheduled refreshes: If a scheduled refresh times out while its query is still running in BigQuery, the next scheduled run within 24 hours automatically picks up the completed results. Getting started Admins: There is no admin control for this feature. End users: This feature is ON by default for new scheduled refreshes. You can manage this setting in Sheets by going to Refresh options > Scheduled refresh > Edit > Advanced and checking or unchecking Reuse a query ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "google-workspace"
+      ],
+      "products": [
+        {
+          "name": "Connected Sheets",
+          "quote": "More reliable refreshes for complex BigQuery queries in Connected Sheets"
+        },
+        {
+          "name": "BigQuery",
+          "quote": "reuses running and recently completed BigQuery queries"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "bf8913d0c4e3eaed",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Your Quarterly Access Reviews Are Working. Just Not As Well As You Think",
+      "url": "https://petri.com/quarterly-access-reviews-not-working-as-you-think/",
+      "published": "2026-12-18T14:00:00+00:00",
+      "excerpt": "TL;DR: Regular access reviews reduce stale access less than most teams expect, because they cover guests while exposure lives in links, company-wide grants and ownerless workspaces. ShareGate’s State of Microsoft 365 2026 survey found 65% review guests at least quarterly, yet 38% of those still had stale access in the past year. The readiness cleanup is done. Microsoft Copilot is live. The review calendar is full. Six months later, the sharing link report looks a lot like it did before. The reviews happened. The access didn’t go anywhere. That doesn’t mean access reviews are useless. Regular reviewers do end up with less stale access. The return is just smaller than the effort suggests, for fixable reasons: what the review covers, who decides, and whether the decision actually changes a permission. Readiness decays faster than review cycles Copilot readiness is a snapshot, and Microsoft 365 permissions keep changing after it is taken. New sharing links, new guests and departing owners reopen exposure within weeks, while most review cycles run quarterly. What the State of Microsoft 365 2026 data shows ShareGate’s State of Microsoft 365 2026 survey polled 943 IT professionals in May ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "security",
+        "identity"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Copilot",
+          "quote": "Microsoft Copilot is live"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "access reviews",
+          "quote": "Your Quarterly Access Reviews Are Working"
+        }
+      ],
+      "headline": "Quarterly guest access reviews still leave stale Microsoft 365 access",
+      "takeaway": "ShareGate's survey found 38% of organizations reviewing guests at least quarterly still had stale access in the past year. Exposure sits in sharing links, company-wide grants and ownerless workspaces, which matters for Copilot readiness.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "fa24033069928f35",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Exchange Online Adds Temporary Exemptions Ahead of SMTP AUTH Basic Auth Retirement",
+      "url": "https://petri.com/exchange-online-smtp-auth-basic-auth-exemptions/",
+      "published": "2026-12-18T13:07:03+00:00",
+      "excerpt": "Key Takeaways: Microsoft will begin disabling SMTP AUTH Basic authentication in Exchange Online toward the end of January 2027. Organizations can request temporary exemptions for up to 50 mailboxes, allowing additional migration time until March 31, 2027. Administrators should identify affected SMTP AUTH clients and migrate to OAuth, as exemptions will not permanently preserve Basic authentication. Microsoft has reminded Exchange Online administrators that it will begin disabling SMTP AUTH Basic authentication toward the end of January 2027. This change will roll out gradually across tenants, potentially disrupting applications, devices, and automated workflows that still rely on legacy authentication to send emails. Microsoft announced earlier this year that it plans to retire Basic authentication for SMTP AUTH. The upcoming enforcement is part of Microsoft’s broader effort to reduce reliance on older authentication methods that expose organizations to credential-based attacks. For businesses, the biggest concern is that applications and devices using Basic authentication may suddenly lose the ability to send emails when the change reaches their tenant. Microsoft urges administrat",
+      "coverage": "repeat",
+      "duplicate_of": "3216d399d6ebceb9",
+      "tags": [
+        "exchange",
+        "retirements",
+        "identity"
+      ],
+      "products": [
+        {
+          "name": "Exchange Online",
+          "quote": "disabling SMTP AUTH Basic authentication in Exchange Online"
+        },
+        {
+          "name": "SMTP AUTH",
+          "quote": "SMTP AUTH Basic authentication toward the end of January 2027"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "OAuth migration",
+          "quote": "migrate to OAuth"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "628ae884b51e44cb",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Expands Entra PIM With Just-in-Time Access for Azure VMs and AI Agents",
+      "url": "https://petri.com/microsoft-entra-pim-azure-vms-ai-agents/",
+      "published": "2026-12-18T12:28:42+00:00",
+      "excerpt": "Key Takeaways: Microsoft Entra PIM is expanding just-in-time access controls to Azure VMs, Azure Arc-enabled Linux servers, applications, and AI agents. AI agents can receive temporary privileged permissions, with optional human approval before activating sensitive roles. New PIM capabilities include session monitoring, custom extensions, and policy improvements, although several features remain in preview. Microsoft has announced new capabilities for Microsoft Entra Privileged Identity Management (PIM), expanding just-in-time access controls to Azure virtual machines, applications, and AI agents. This update introduces several public preview features alongside the general availability of PIM custom extensions. The changes address a growing security challenge for organizations managing cloud infrastructure and AI-powered workloads. Employees, developers, and automated agents often require elevated permissions to complete tasks, but maintaining permanent access can increase the impact of compromised accounts. Microsoft expands Just-in-Time access to Azure VMs A new public preview allows developers and administrators to activate temporary access to Azure virtual machines and Azure Ar",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "identity",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Entra Privileged Identity Management",
+          "quote": "Microsoft Entra PIM is expanding just-in-time access controls"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "just-in-time access",
+          "quote": "expanding just-in-time access controls to Azure VMs"
+        }
+      ],
+      "headline": "Entra PIM extends just-in-time access to Azure VMs and AI agents",
+      "takeaway": "PIM now covers Azure VMs, Azure Arc-enabled Linux servers, applications and AI agents, with optional human approval for sensitive roles. PIM custom extensions are generally available; several other features remain in preview.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "92b34e577efee47b",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft knew about Windows 11’s Task Manager CPU bug for 39 days, but still shipped it to everyone",
+      "url": "https://www.windowslatest.com/2026/12/18/microsoft-knew-about-windows-11s-task-manager-cpu-bug-for-39-days-but-still-shipped-it-to-everyone/",
+      "published": "2026-12-18T12:13:03+00:00",
+      "excerpt": "Windows 11 has a bug where Task Manager incorrectly reports that your CPU is underclocked. For example, on one of my PCs with an Ultra 7 155H, the CPU speed under Performance is stuck at 1.15 GHz all the time. If you’ve installed recent Windows updates, you shouldn’t blindly believe the data in Task Manager and should use third-party tools until bugs are patched. Microsoft has been aware of the issue for almost two months, but the bug still made it into the production release, and the company doesn’t have a fix yet. In March 2026, Microsoft promised it would make Windows a better operating system , and we later heard from Nadella that the company would focus on getting the fundamentals right . To be fair to Microsoft, 2026 has been one of the best years for Windows, as not only has the OS improved dramatically, but we’ve also found fewer bugs in the monthly updates. Everything was starting to look good until Microsoft shipped the December 2026 update, which broke Bluetooth calling on some PCs and left a major security vulnerability unpatched , forcing the company to release two emergency (out-of-band) updates. In our tests, Windows Latest found that all three December updates shipp",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11 has a bug where Task Manager incorrectly reports"
+        },
+        {
+          "name": "Task Manager",
+          "quote": "Task Manager incorrectly reports that your CPU is underclocked"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 Task Manager misreports CPU speed; no fix yet",
+      "takeaway": "Recent Windows updates ship a bug where Task Manager shows a CPU stuck at an underclocked speed. Microsoft has known about it for almost two months and has no fix, so use other tools for CPU speed data until it is patched.",
+      "position": 3,
+      "action": "patch",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Hello, and welcome to the Daily Workplace Briefing. It's Saturday, the nineteenth of December, twenty twenty-six. Today we look at post-quantum cryptography arriving in Windows, Entra Privileged Identity Management stretching to virtual machines and AI agents, a stubborn Task Manager bug, more memory work coming for the Windows shell, and a Rust rewrite of Sysmon. Then we cover guest access reviews, a few January roadmap items, and several Google Workspace updates aimed at AI agents.\n\nFirst, security. Microsoft says Windows already offers post-quantum cryptography algorithms and programming interfaces, available today. Mark Russinovich has published guidance titled Accelerating the transition to stronger cryptography, which lays out Microsoft's plans to speed up the shift and offers advice for customers. This follows a November announcement covering post-quantum key exchange and authentication in Windows, and Microsoft describes the work as years of preparation to strengthen the foundation that governments, critical infrastructure, financial institutions and businesses depend on. The company points to two pressures. First, quantum error correction is advancing, and research suggests fewer resources may be needed to break widely used algorithms than previously assumed. Second, and more immediate, harvest now, decrypt later attacks put long-lived sensitive data at risk today, because an attacker can collect encrypted traffic now and decrypt it once the capability exists. For administrators, the takeaway is that this is no longer a distant research topic. If you protect data that must stay confidential for many years, start building a cryptographic inventory, identify where legacy algorithms are used, and draft a transition plan, then read Russinovich's guidance with your security architects.\n\nStaying with security and identity, Microsoft is expanding Entra Privileged Identity Management just-in-time access well beyond its traditional roles. New public previews cover Azure virtual machines, Azure Arc-enabled Linux servers, applications and AI agents. That means developers and administrators can activate temporary access to a virtual machine instead of holding standing permissions. Agents can also receive temporary privileged permissions, with optional human approval before sensitive roles activate. The update brings session monitoring and policy improvements too. PIM custom extensions are generally available, but several of the other features remain in preview, so be careful about building production processes on them. The reasoning is simple. Employees, developers and automated agents often need elevated rights to finish a task, but permanent access magnifies the damage when an account is compromised. Treating agents like any other privileged identity is a sensible direction. Test the previews in a lab, decide which roles should require approval, and check how session monitoring fits your audit requirements.\n\nNow a quirk in Windows 11. Windows Latest reports that Task Manager can show a CPU stuck at an underclocked speed. On one Core Ultra 7 one fifty-five H machine, the Performance tab showed one point one five gigahertz constantly. Microsoft has known about the problem for almost two months and still has no fix. The report notes this comes after Microsoft promised in March to make Windows a better operating system, and it grants that twenty twenty-six has otherwise been one of the better years for Windows, with fewer bugs in monthly updates. But the December update broke Bluetooth calling on some PCs and left a serious vulnerability unpatched, which forced two emergency out-of-band updates. Windows Latest says all three December updates shipped with the Task Manager bug. Until a patch arrives, don't trust Task Manager for CPU speed. Use other tools when troubleshooting performance, and warn your help desk so they don't chase a phantom throttling problem or open needless hardware tickets.\n\nOn performance, Microsoft has confirmed another round of memory reductions across the Windows shell, with Windows Insiders getting the first look in January twenty twenty-seven. The shell covers everything users touch daily, including Start, Search, the taskbar, Notification Center and Quick Settings. Marcus Ash, executive sponsor of the Windows Insider Program, mentioned it at the very end of a post about the new Run dialog, so it was easy to miss. Windows Latest says it has already seen Windows 11 use up to one point seven gigabytes less RAM in normal use on eight gigabyte laptops, including an older PC upgraded from Windows 11 twenty-five H two to twenty-six H two. Those are one publication's tests, not a guarantee for your fleet. Still, if you manage low-memory devices, this is worth watching, and worth validating in a pilot ring with your own applications before you count on any savings.\n\nNext, Mark Russinovich says AI agents are rewriting critical Sysinternals code in Rust, with Sysmon going first. He called that a deliberate choice, since Sysmon runs as a security service and includes a kernel-mode driver, exactly the kind of code where memory safety matters most. His reasoning was that if the approach was going to be proven, it should be proven where the stakes are highest. More Sysinternals tools are expected to follow. Windows Latest adds that OpenAI and Anthropic have used AI to move their busiest services to Rust and cut CPU use by seventy percent or more, and notes that big Microsoft apps like Teams, Outlook and Copilot are still web apps. If your detection engineering depends on Sysmon, watch for the new version, and test it carefully against your existing configurations, event schemas and logging pipelines before any wide rollout.\n\nMoving to Microsoft 365 governance, ShareGate's State of Microsoft 365 twenty twenty-six survey of nine hundred forty-three IT professionals found that sixty-five percent review guests at least quarterly. Yet thirty-eight percent of those organizations still had stale access in the past year. Regular reviewers do end up with less stale access, but the return is smaller than the effort suggests. The issue is scope, because reviews cover guests while exposure lives in sharing links, company-wide grants and ownerless workspaces. Copilot readiness is also only a snapshot. New links, new guests and departing owners reopen exposure within weeks, while most review cycles run quarterly. The practical lesson is to widen reviews beyond guests, assign clear owners to workspaces, and make sure each review decision actually changes a permission, especially now that Copilot can surface whatever people can reach.\n\nA few roadmap items now, both due in January twenty twenty-seven. Copilot in Edge will keep a separate conversation for each browser tab, so users can have several conversations open at once. Switching tabs shows the conversation tied to that tab, and tabs opened from an existing tab or a Copilot conversation retain that conversation, which helps people continue the same task. Microsoft says page context capabilities are unchanged. Also in January, authors of news posts on organizational news sites, including home sites, can notify only the intended audience instead of relying on SharePoint's automatic notifications. Readers will no longer need to follow the site to be notified. Corporate communications teams will like the predictability, and administrators may want to update guidance for authors.\n\nFinally, Google Workspace. It is expanding its Model Context Protocol tools and command line commands for Tasks and Chat. Tasks gets three new tools, for creating a task list, renaming a task list, and moving or reordering a task, and existing Tasks tools add support for starring, ordering, attaching Gmail emails and viewing read-only source links. Chat gets five new tools, covering reactions, creating spaces and conversations, and adding, removing and updating members. That widens what third-party AI agents can do on a user's behalf, with existing user review and admin governance controls still in place. Workspace Studio also gives users more visibility and control over those agents. Separately, Google Chat on desktop, Android and iOS now has a dedicated Agents section that appears automatically once an agent is available. It holds the Gemini agent, team minis, and custom or third-party agents, and users can pin, reorder, sort and filter them. Admins should review which agents are allowed and what they can do.\n\nThat's the briefing for today. Thanks for listening, and have a good weekend."
+}
