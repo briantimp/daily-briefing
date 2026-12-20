@@ -1,0 +1,359 @@
+{
+  "edition": "euc",
+  "date": "2026-12-20",
+  "title": "Driver loophole, Intune expedites, M365 pricing",
+  "tldr": "Microsoft admitted that some drivers that skipped Windows Update compatibility testing reached Windows 11 PCs, and says it will close the loophole in 2027. Intune expedite policy mechanics and a Windows 11 battery-based hibernate change are the other practical items. Microsoft 365 Personal pricing and feature changes round out the day.",
+  "generated_at": "2026-12-20T10:43:29+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "9892e6ab33cf176e",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft confirms drivers that skipped its tests reached Windows 11 PCs due to a loophole, and it’s closing it in 2027",
+      "url": "https://www.windowslatest.com/2026/12/20/microsoft-confirms-drivers-that-skipped-its-tests-reached-windows-11-pcs-due-to-a-loophole-and-its-closing-it-in-2027/",
+      "published": "2026-12-19T21:46:53+00:00",
+      "excerpt": "You’d be surprised to know that most of the problems you have with your Windows PC are actually not Microsoft’s fault. I am not talking about Windows 11’s buggy monthly updates, where Microsoft itself wrecks a few thousand PCs, but about broader issues, such as a Wi-Fi adapter disappearing or Windows Update installing older drivers. Most of these problems are entirely due to how lazy Windows OEMs have been with drivers, and Microsoft is struggling to get things on track. Microsoft has admitted for the first time that some Windows drivers reached consumer PCs without passing the compatibility tests it enforces for Windows Update. And surprisingly, those drivers still had Microsoft’s own digital signature! For example, when a PC maker wants to give you a new Wi-Fi driver, it can either use its own software or simply push it through Windows Update. But when it seeds a driver update via Windows Update, it also has to prove to Microsoft that the driver passed a series of compatibility tests. This is necessary because a consumer expects a certain level of quality assurance from Windows Update, at least in theory. Of course, many of us are usually a lot more cautious because we understand",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "drivers that skipped its tests reached Windows 11 PCs"
+        },
+        {
+          "name": "Windows Update",
+          "quote": "push it through Windows Update"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "driver compatibility testing",
+          "quote": "some Windows drivers reached consumer PCs without passing the compatibility tests"
+        }
+      ],
+      "headline": "Microsoft admits untested signed drivers reached Windows 11 PCs; fix due 2027",
+      "takeaway": "Microsoft confirmed some drivers reached consumer PCs without passing the compatibility tests it enforces for Windows Update, while still carrying its signature. It plans to close the loophole in 2027, which matters for driver trust and stability troubleshooting.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2069d2fdc356cd6b",
+      "group": "news",
+      "source": "patchmypc",
+      "source_name": "Patch My PC",
+      "title": "How Intune Expedite Policies Bypass Windows Update Deferrals",
+      "url": "https://patchmypc.com/blog/how-intune-expedite-policies-bypass-windows-update-deferrals/?utm_term=rss",
+      "published": "2026-12-19T15:02:02+00:00",
+      "excerpt": "Your Windows update Policy tells Windows to wait six days before offering quality updates. This month, though, there’s a security update you’d like to install right away. Can you expedite that release without changing the ring? You configure both policies in the Intune admin center. But do they follow the same path to Windows? Let’s follow them from the portal to the update check on one device. From the Update Ring to the Registry We’ll start with the last setting in this update ring. The quality update deferral is set to six days . The count starts on the release date. For a security update released on Patch Tuesday, that means the following Monday. How does Windows know to wait? When the device checks in with Intune, it receives the ring settings through mobile device management (MDM) . A built-in Windows component called the Policy configuration service provider (CSP) writes those settings to the registry. In Registry Editor, look for DeferQualityUpdatesPeriodInDays under the following key. HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Update Now imagine you expedite Tuesday’s update. By Wednesday, Windows has installed it. If you check that same registry va",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "patching",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Intune",
+          "quote": "You configure both policies in the Intune admin center"
+        },
+        {
+          "name": "Windows Update expedite policies",
+          "quote": "How Intune Expedite Policies Bypass Windows Update Deferrals"
+        },
+        {
+          "name": "Policy configuration service provider (CSP)",
+          "quote": "A built-in Windows component called the Policy configuration service provider (CSP)"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "update deferrals",
+          "quote": "The quality update deferral is set to six days"
+        }
+      ],
+      "headline": "How Intune expedite policies bypass Windows Update deferrals",
+      "takeaway": "The article traces how an Intune expedite policy and an update ring's deferral (for example six days for quality updates) reach a device via MDM and the Policy CSP. It helps admins understand how to push an urgent security update without changing the ring.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b3ba6707a60a024e",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 laptops now wake up faster and are less likely to die in sleep, as Microsoft says its old hibernate rule “wasn’t serving people well”",
+      "url": "https://www.windowslatest.com/2026/12/19/windows-11-laptops-now-wake-up-faster-and-are-less-likely-to-die-in-sleep-as-microsoft-says-its-old-hibernate-rule-wasnt-serving-people-well/",
+      "published": "2026-12-19T14:01:01+00:00",
+      "excerpt": "Windows 11 now looks at how much battery is left in your laptop before the OS decides whether to hibernate it. If the power left is above 80%, it keeps your laptop in Modern Standby so it wakes up instantly when you open the lid, and below 10%, it hibernates sooner so you don’t come back to a dead battery. Microsoft says the change gives you up to 30% more instant-on resumes. The software giant made the change after its data showed that almost half of the sleep sessions that started above 90% battery still ended in hibernation. I rarely take the charger off my laptop, but when I do, sometimes it wakes from hibernation even when my battery is nearly 100%. But now, when the power is above 80%, it wakes up as soon as I open the lid. Windows 11 battery usage in the last 24 hours. Image: Windows Latest Windows 11 laptops should wake up instantly more often with Microsoft’s new sleep policy Adaptive hibernate in Windows 11 decides when a sleeping laptop should give up on Modern Standby and go for hibernation. Until now, Microsoft used what it calls “a single, fixed rule” for Adaptive hibernate. By default, a laptop that drained 5% of its battery within 12 hours of standby was sent into h",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11 laptops now wake up faster and are less likely to die in sleep"
+        },
+        {
+          "name": "Modern Standby",
+          "quote": "it keeps your laptop in Modern Standby"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "battery-aware hibernate policy",
+          "quote": "looks at how much battery is left in your laptop before the OS decides whether to hibernate it"
+        }
+      ],
+      "headline": "Windows 11 changes hibernate logic based on battery level",
+      "takeaway": "Windows 11 now keeps laptops in Modern Standby when battery is above 80% and hibernates sooner below 10%. Microsoft says this gives up to 30% more instant-on resumes, since almost half of sleep sessions starting above 90% still ended in hibernation.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f52fe83b72c1b447",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "$9.99 a month got six people Microsoft 365 in 2024, but now it covers just you, without the Defender VPN, Skype minutes or Publisher",
+      "url": "https://www.windowslatest.com/2026/12/19/microsoft-365-personal-now-costs-what-the-whole-family-plan-did-in-2024-but-it-has-since-lost-the-defender-vpn-skype-minutes-and-publisher/",
+      "published": "2026-12-19T17:33:39+00:00",
+      "excerpt": "A few days ago, Windows 11 offered me the first month of the Microsoft 365 Personal plan for $6.99. It made sure I saw an “Exclusive offer” label with that price. Mind you, $6.99 was the regular US price back in 2024. However, back then you used to get other things like Defender VPN, Skype calling minutes, and Microsoft Publisher along with it. You now pay $9.99 per month in 2026 and no longer get any of that. I chanced upon this offer when I tried to back up just two iPhone videos on my Lenovo Legion. That little experiment partially failed as Windows Backup showed me the upgrade prices before I could even upload both videos together. Then I started wondering what paying an extra $3 per month would buy me, especially now that Microsoft has decided to put To Do on the chopping block as well. So, what do you get for that extra $3? Microsoft announced Office 365 Personal at $6.99/$69.99 per month and year , respectively, in March 2014. And guess how much Microsoft is charging for the first year in the US as I write this? $69.99. So, both the monthly and yearly offers take you right back to 2014. However, what got my attention here in this screenshot of the old US prices is the plan y",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365 Personal",
+          "quote": "got six people Microsoft 365 in 2024, but now it covers just you"
+        },
+        {
+          "name": "Windows Backup",
+          "quote": "Windows Backup showed me the upgrade prices"
+        },
+        {
+          "name": "Microsoft To Do",
+          "quote": "Microsoft has decided to put To Do on the chopping block"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft 365 Personal now $9.99 a month with fewer features",
+      "takeaway": "The Personal plan costs $9.99 per month in 2026, and no longer includes Defender VPN, Skype minutes or Publisher. This is a consumer plan, but it shows how Microsoft's pricing and bundling are shifting.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "7b9863d3ca06b043",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“I don’t see the AI slop thing that everyone’s talking about,” says Microsoft’s AI CEO, who built his own podcast app with Claude, not Copilot",
+      "url": "https://www.windowslatest.com/2026/12/20/i-dont-see-the-ai-slop-thing-that-everyones-talking-about-says-microsofts-ai-ceo-who-built-his-own-podcast-app-with-claude-not-copilot/",
+      "published": "2026-12-20T02:30:37+00:00",
+      "excerpt": "Microsoft AI CEO Mustafa Suleyman says he doesn’t see the “AI slop” problem people keep complaining about, because he believes AI will make all of us far more creative as it keeps improving. In an interview with Amol Rajan, he revealed that he recently built a personalised podcast app with Anthropic’s Claude. Wasn’t Copilot creative enough? Anyway, it’s strange to hear a year after Merriam-Webster picked “slop” as its word of the year. Suleyman’s optimism is about what AI could do for one curious person a decade from now. Most of us, however, are judging AI by what it’s already putting on our feeds today. Not to mention it putting us out of jobs as well. Mustafa Suleyman thinks AI will make people more creative, not flood the internet with slop Towards the end of the 70-minute episode of The Amol Rajan Connection, published on December 17 , Rajan asked Suleyman why he expects an era of more creativity when others fear AI will flatten it into “an avalanche of AI slop.” Suleyman admitted that “you can see things both ways,” and that it’s “hard to judge,” but his gut tells him otherwise. “My instinct is that it is going to make us much, much more creative. I don’t see the AI slop thin",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Copilot",
+          "quote": "built his own podcast app with Claude, not Copilot"
+        },
+        {
+          "name": "Claude",
+          "quote": "personalised podcast app with Anthropic's Claude"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "AI slop",
+          "quote": "I don't see the AI slop thing that everyone's talking about"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9892e6ab33cf176e",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft confirms drivers that skipped its tests reached Windows 11 PCs due to a loophole, and it’s closing it in 2027",
+      "url": "https://www.windowslatest.com/2026/12/20/microsoft-confirms-drivers-that-skipped-its-tests-reached-windows-11-pcs-due-to-a-loophole-and-its-closing-it-in-2027/",
+      "published": "2026-12-19T21:46:53+00:00",
+      "excerpt": "You’d be surprised to know that most of the problems you have with your Windows PC are actually not Microsoft’s fault. I am not talking about Windows 11’s buggy monthly updates, where Microsoft itself wrecks a few thousand PCs, but about broader issues, such as a Wi-Fi adapter disappearing or Windows Update installing older drivers. Most of these problems are entirely due to how lazy Windows OEMs have been with drivers, and Microsoft is struggling to get things on track. Microsoft has admitted for the first time that some Windows drivers reached consumer PCs without passing the compatibility tests it enforces for Windows Update. And surprisingly, those drivers still had Microsoft’s own digital signature! For example, when a PC maker wants to give you a new Wi-Fi driver, it can either use its own software or simply push it through Windows Update. But when it seeds a driver update via Windows Update, it also has to prove to Microsoft that the driver passed a series of compatibility tests. This is necessary because a consumer expects a certain level of quality assurance from Windows Update, at least in theory. Of course, many of us are usually a lot more cautious because we understand",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "drivers that skipped its tests reached Windows 11 PCs"
+        },
+        {
+          "name": "Windows Update",
+          "quote": "push it through Windows Update"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "driver compatibility testing",
+          "quote": "some Windows drivers reached consumer PCs without passing the compatibility tests"
+        }
+      ],
+      "headline": "Microsoft admits untested signed drivers reached Windows 11 PCs; fix due 2027",
+      "takeaway": "Microsoft confirmed some drivers reached consumer PCs without passing the compatibility tests it enforces for Windows Update, while still carrying its signature. It plans to close the loophole in 2027, which matters for driver trust and stability troubleshooting.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f52fe83b72c1b447",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "$9.99 a month got six people Microsoft 365 in 2024, but now it covers just you, without the Defender VPN, Skype minutes or Publisher",
+      "url": "https://www.windowslatest.com/2026/12/19/microsoft-365-personal-now-costs-what-the-whole-family-plan-did-in-2024-but-it-has-since-lost-the-defender-vpn-skype-minutes-and-publisher/",
+      "published": "2026-12-19T17:33:39+00:00",
+      "excerpt": "A few days ago, Windows 11 offered me the first month of the Microsoft 365 Personal plan for $6.99. It made sure I saw an “Exclusive offer” label with that price. Mind you, $6.99 was the regular US price back in 2024. However, back then you used to get other things like Defender VPN, Skype calling minutes, and Microsoft Publisher along with it. You now pay $9.99 per month in 2026 and no longer get any of that. I chanced upon this offer when I tried to back up just two iPhone videos on my Lenovo Legion. That little experiment partially failed as Windows Backup showed me the upgrade prices before I could even upload both videos together. Then I started wondering what paying an extra $3 per month would buy me, especially now that Microsoft has decided to put To Do on the chopping block as well. So, what do you get for that extra $3? Microsoft announced Office 365 Personal at $6.99/$69.99 per month and year , respectively, in March 2014. And guess how much Microsoft is charging for the first year in the US as I write this? $69.99. So, both the monthly and yearly offers take you right back to 2014. However, what got my attention here in this screenshot of the old US prices is the plan y",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365 Personal",
+          "quote": "got six people Microsoft 365 in 2024, but now it covers just you"
+        },
+        {
+          "name": "Windows Backup",
+          "quote": "Windows Backup showed me the upgrade prices"
+        },
+        {
+          "name": "Microsoft To Do",
+          "quote": "Microsoft has decided to put To Do on the chopping block"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft 365 Personal now $9.99 a month with fewer features",
+      "takeaway": "The Personal plan costs $9.99 per month in 2026, and no longer includes Defender VPN, Skype minutes or Publisher. This is a consumer plan, but it shows how Microsoft's pricing and bundling are shifting.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2069d2fdc356cd6b",
+      "group": "news",
+      "source": "patchmypc",
+      "source_name": "Patch My PC",
+      "title": "How Intune Expedite Policies Bypass Windows Update Deferrals",
+      "url": "https://patchmypc.com/blog/how-intune-expedite-policies-bypass-windows-update-deferrals/?utm_term=rss",
+      "published": "2026-12-19T15:02:02+00:00",
+      "excerpt": "Your Windows update Policy tells Windows to wait six days before offering quality updates. This month, though, there’s a security update you’d like to install right away. Can you expedite that release without changing the ring? You configure both policies in the Intune admin center. But do they follow the same path to Windows? Let’s follow them from the portal to the update check on one device. From the Update Ring to the Registry We’ll start with the last setting in this update ring. The quality update deferral is set to six days . The count starts on the release date. For a security update released on Patch Tuesday, that means the following Monday. How does Windows know to wait? When the device checks in with Intune, it receives the ring settings through mobile device management (MDM) . A built-in Windows component called the Policy configuration service provider (CSP) writes those settings to the registry. In Registry Editor, look for DeferQualityUpdatesPeriodInDays under the following key. HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\PolicyManager\\current\\device\\Update Now imagine you expedite Tuesday’s update. By Wednesday, Windows has installed it. If you check that same registry va",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "patching",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Intune",
+          "quote": "You configure both policies in the Intune admin center"
+        },
+        {
+          "name": "Windows Update expedite policies",
+          "quote": "How Intune Expedite Policies Bypass Windows Update Deferrals"
+        },
+        {
+          "name": "Policy configuration service provider (CSP)",
+          "quote": "A built-in Windows component called the Policy configuration service provider (CSP)"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "update deferrals",
+          "quote": "The quality update deferral is set to six days"
+        }
+      ],
+      "headline": "How Intune expedite policies bypass Windows Update deferrals",
+      "takeaway": "The article traces how an Intune expedite policy and an update ring's deferral (for example six days for quality updates) reach a device via MDM and the Policy CSP. It helps admins understand how to push an urgent security update without changing the ring.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b3ba6707a60a024e",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 laptops now wake up faster and are less likely to die in sleep, as Microsoft says its old hibernate rule “wasn’t serving people well”",
+      "url": "https://www.windowslatest.com/2026/12/19/windows-11-laptops-now-wake-up-faster-and-are-less-likely-to-die-in-sleep-as-microsoft-says-its-old-hibernate-rule-wasnt-serving-people-well/",
+      "published": "2026-12-19T14:01:01+00:00",
+      "excerpt": "Windows 11 now looks at how much battery is left in your laptop before the OS decides whether to hibernate it. If the power left is above 80%, it keeps your laptop in Modern Standby so it wakes up instantly when you open the lid, and below 10%, it hibernates sooner so you don’t come back to a dead battery. Microsoft says the change gives you up to 30% more instant-on resumes. The software giant made the change after its data showed that almost half of the sleep sessions that started above 90% battery still ended in hibernation. I rarely take the charger off my laptop, but when I do, sometimes it wakes from hibernation even when my battery is nearly 100%. But now, when the power is above 80%, it wakes up as soon as I open the lid. Windows 11 battery usage in the last 24 hours. Image: Windows Latest Windows 11 laptops should wake up instantly more often with Microsoft’s new sleep policy Adaptive hibernate in Windows 11 decides when a sleeping laptop should give up on Modern Standby and go for hibernation. Until now, Microsoft used what it calls “a single, fixed rule” for Adaptive hibernate. By default, a laptop that drained 5% of its battery within 12 hours of standby was sent into h",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11 laptops now wake up faster and are less likely to die in sleep"
+        },
+        {
+          "name": "Modern Standby",
+          "quote": "it keeps your laptop in Modern Standby"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "battery-aware hibernate policy",
+          "quote": "looks at how much battery is left in your laptop before the OS decides whether to hibernate it"
+        }
+      ],
+      "headline": "Windows 11 changes hibernate logic based on battery level",
+      "takeaway": "Windows 11 now keeps laptops in Modern Standby when battery is above 80% and hibernates sooner below 10%. Microsoft says this gives up to 30% more instant-on resumes, since almost half of sleep sessions starting above 90% still ended in hibernation.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily Workplace Briefing for December twentieth, twenty twenty-six. Today we look at Microsoft admitting that some drivers skipped the Windows Update compatibility testing yet still carried its signature, how Intune expedite policies get around update ring deferrals, a change to how Windows 11 decides when a sleeping laptop should hibernate, and a pricing and bundling shift in Microsoft 365 Personal.\n\nFirst, drivers. Microsoft has admitted for the first time that some drivers reached consumer Windows 11 PCs without passing the compatibility tests it enforces for Windows Update, and, notably, those drivers still carried Microsoft's own digital signature. The coverage from Windows Latest opens with a point many administrators will recognize: most of the problems people have with their Windows PCs are not caused by Microsoft's monthly updates, but by broader issues, such as a Wi-Fi adapter disappearing or Windows Update installing an older driver. The argument is that these problems come largely from how OEMs have handled drivers, and that Microsoft is struggling to get things on track. Some background helps here. When a PC maker wants to ship a new Wi-Fi driver, it can use its own update software, or it can seed the driver through Windows Update. The Windows Update route comes with a requirement: the maker has to prove to Microsoft that the driver passed a series of compatibility tests. That requirement exists because consumers expect a certain level of quality assurance from Windows Update, at least in theory. What Microsoft has now acknowledged is that this gate was not airtight, and that some signed drivers got through without the testing. The company says it plans to close the loophole in 2027. For administrators, the practical lesson is that a Microsoft signature alone does not prove a driver went through the Windows Update compatibility process. When you troubleshoot instability after a driver change, such as a vanished network adapter or a device that quietly rolled back to an older driver, treat the signature as one data point rather than a guarantee. Check where the driver came from, whether it arrived through Windows Update or through an OEM tool, and keep a record of driver versions across your fleet so you can spot patterns by model. Also remember that the article is framed around consumer PCs, so how this touches your managed estate depends on how you source and approve drivers. Watch for more detail from Microsoft during 2027 on how the new enforcement will work and what it means for OEM submissions.\n\nNext, a useful explainer from Patch My PC on how Intune expedite policies relate to update rings. Picture a ring that tells Windows to wait six days before offering quality updates. The count starts on the release date, so for a security update released on Patch Tuesday, the offer arrives the following Monday. This month, though, there is a security update you want installed right away. Can you expedite that release without changing the ring? The article follows both policies from the Intune admin center down to a single device, and asks whether they follow the same path to Windows. You configure them in the same place, but they behave differently once they land. The ring settings arrive when the device checks in with Intune through mobile device management. A built-in Windows component, the Policy configuration service provider, writes those settings to the registry. If you open Registry Editor, you can find a value called DeferQualityUpdatesPeriodInDays under the PolicyManager current device Update key in the local machine software hive, and there you will see the six days that the ring delivered. The article then imagines you expedite Tuesday's update, so that by Wednesday Windows has installed it, and it invites you to look again at that same registry value to see what happened to the deferral. The point for admins is that an expedite policy lets you push an urgent fix on your own schedule while the ring and its deferral stay as they are. That preserves your normal rollout cadence and spares you from editing a ring that covers many devices, which can be risky when you only need to move one month's update. When you test this, check the device-side registry values and the update history, so you understand why the machine acted as it did rather than assuming the portal tells the whole story. That kind of device-level understanding is what makes troubleshooting a stuck or early update much faster.\n\nThird, Windows 11 is changing how it decides when a sleeping laptop should hibernate. Adaptive hibernate decides when a laptop should give up on Modern Standby and go into hibernation. Until now, Microsoft used what it calls a single, fixed rule. By default, a laptop that drained five percent of its battery within twelve hours of standby was sent into hibernation. The new logic looks at how much charge is left. If the battery is above eighty percent, the laptop stays in Modern Standby, so it wakes instantly when you open the lid. Below ten percent, it hibernates sooner, so you do not come back to a dead battery. Microsoft says the change yields up to thirty percent more instant-on resumes, and it made the change because its data showed that almost half of the sleep sessions that began above ninety percent battery still ended in hibernation. The writer notes that they rarely take the charger off their laptop, but when they do, the machine sometimes woke from hibernation even with a nearly full battery, and says that with the new behavior it wakes as soon as the lid opens when power is above eighty percent. For endpoint teams, this is mostly good news, since slow resumes and unexpected cold-feeling wakes tend to generate help desk tickets and user frustration. It is still worth watching battery drain reports on your mobile fleet, because staying in Modern Standby longer when the battery is high could change overnight power use, and users may notice differences between hardware models. If you manage power settings centrally, review them against this new default so your policies and the new behavior do not pull in different directions.\n\nFinally, consumer licensing. Windows Latest reports that Windows 11 offered the writer a first month of Microsoft 365 Personal for six dollars and ninety-nine cents, labeled as an exclusive offer. That was the regular US price back in twenty twenty-four, when the plan also included Defender VPN, Skype calling minutes and Publisher. In twenty twenty-six the plan costs nine dollars and ninety-nine cents a month and no longer includes any of those. The writer ran into the offer while trying to back up two iPhone videos with Windows Backup, which showed upgrade prices before the upload could finish, so the experiment partially failed. That prompted the question of what the extra three dollars a month actually buys, especially now that Microsoft has decided to put To Do on the chopping block as well. The article adds some history: Microsoft announced Office 365 Personal in March twenty fourteen at six dollars and ninety-nine cents per month or sixty-nine dollars and ninety-nine cents per year, and the first-year US price today is again sixty-nine dollars and ninety-nine cents, so both offers take you right back to twenty fourteen. This is a consumer plan, not your tenant licensing, but it shows the direction of Microsoft's pricing and bundling: a higher price, fewer included extras, and in-product prompts that surface upgrades at moments like a backup. If staff use personal subscriptions for work, or you advise small businesses that do, it is worth checking what they actually rely on before features disappear, and being ready to explain why the offers they see inside Windows may not match what they used to get.\n\nThat is the briefing for today. Thanks for listening, and I will be back with more from the modern workplace tomorrow."
+}

@@ -1,0 +1,336 @@
+{
+  "edition": "ai",
+  "date": "2026-12-20",
+  "title": "AI backlash, rollout problems, and coding divide",
+  "tldr": "A light news day: an FAA whistleblower says a hasty AI rollout is frustrating air traffic controllers, and year-end reviews describe a year of more capable agents and growing public backlash. Commentary also highlights a split between people who use AI for coding and those who only see it in text.",
+  "generated_at": "2026-12-20T10:42:31+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "bc91a62df2ec6c20",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "2026-12-19T20:43:28+00:00",
+      "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "SMART system",
+          "quote": "an AI tool called the SMART system"
+        }
+      ],
+      "ideas": [],
+      "headline": "FAA whistleblower: hasty AI tool rollout frustrates air traffic controllers",
+      "takeaway": "An FAA air traffic controller says the hurried integration of an AI tool called the SMART system has left colleagues confused and frustrated. It raises concerns about deploying AI in safety-critical operations without adequate preparation.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "dd9271cab64aaec8",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-19T15:00:00+00:00",
+      "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next. A quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into the future of tech and entertainment. I’ll also be joined by Rick Osterloh, Google’s senior vice president of platforms and devices. There’s a lot of ground to cover, especially at CES, and I’m excited to sit down with him. Then stick around, because The Vergecast is taking the stage right after. It’s free, but ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "agents",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "The Verge reviews 2026: more capable AI agents, stronger public backlash",
+      "takeaway": "The review says AI moved from chatbots to agents and models became markedly more capable, while public anger grew over data centers, spending and tech CEOs. It also notes Anthropic going public and a new Democratic Congress pledging tech accountability.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3aa7dafd982f31d6",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "published": "2026-12-19T21:53:24+00:00",
+      "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "research"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI coding assistants",
+          "quote": "participants who used AI coding assistants in their work"
+        }
+      ],
+      "headline": "Cegłowski: AI summit split between coders and text-focused skeptics",
+      "takeaway": "Participants who used AI coding assistants were convinced AI is transformative, while many in the humanities and social sciences dismissed it as overhyped. The divide made cross-group debate difficult.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b8ae5fe73c57ec49",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "published": "2026-12-19T23:56:01+00:00",
+      "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "open-source",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Datasette",
+          "quote": "how datasette.io runs on top of Datasette"
+        },
+        {
+          "name": "MacWhisper",
+          "quote": "video transcript pages are constructed using MacWhisper and Claude Code"
+        },
+        {
+          "name": "Claude Code",
+          "quote": "constructed using MacWhisper and Claude Code"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Baked Data",
+          "quote": "The Baked Data architectural pattern"
+        }
+      ],
+      "headline": "How datasette.io and its Advent calendar are built on Datasette",
+      "takeaway": "Simon Willison explains how datasette.io runs on Datasette, including the Advent calendar and video transcript pages built with MacWhisper and Claude Code. It is a practical example of the Baked Data pattern.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "b8ae5fe73c57ec49",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "published": "2026-12-19T23:56:01+00:00",
+      "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "open-source",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Datasette",
+          "quote": "how datasette.io runs on top of Datasette"
+        },
+        {
+          "name": "MacWhisper",
+          "quote": "video transcript pages are constructed using MacWhisper and Claude Code"
+        },
+        {
+          "name": "Claude Code",
+          "quote": "constructed using MacWhisper and Claude Code"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Baked Data",
+          "quote": "The Baked Data architectural pattern"
+        }
+      ],
+      "headline": "How datasette.io and its Advent calendar are built on Datasette",
+      "takeaway": "Simon Willison explains how datasette.io runs on Datasette, including the Advent calendar and video transcript pages built with MacWhisper and Claude Code. It is a practical example of the Baked Data pattern.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3aa7dafd982f31d6",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "published": "2026-12-19T21:53:24+00:00",
+      "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "research"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI coding assistants",
+          "quote": "participants who used AI coding assistants in their work"
+        }
+      ],
+      "headline": "Cegłowski: AI summit split between coders and text-focused skeptics",
+      "takeaway": "Participants who used AI coding assistants were convinced AI is transformative, while many in the humanities and social sciences dismissed it as overhyped. The divide made cross-group debate difficult.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "bc91a62df2ec6c20",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "2026-12-19T20:43:28+00:00",
+      "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "SMART system",
+          "quote": "an AI tool called the SMART system"
+        }
+      ],
+      "ideas": [],
+      "headline": "FAA whistleblower: hasty AI tool rollout frustrates air traffic controllers",
+      "takeaway": "An FAA air traffic controller says the hurried integration of an AI tool called the SMART system has left colleagues confused and frustrated. It raises concerns about deploying AI in safety-critical operations without adequate preparation.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "97e1bf952b9e27ab",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "2026-12-19T20:05:57+00:00",
+      "excerpt": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "coverage": "repeat",
+      "duplicate_of": "4aadaedbd1784cbd",
+      "tags": [
+        "safety",
+        "policy",
+        "research"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "dd9271cab64aaec8",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-19T15:00:00+00:00",
+      "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next. A quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into the future of tech and entertainment. I’ll also be joined by Rick Osterloh, Google’s senior vice president of platforms and devices. There’s a lot of ground to cover, especially at CES, and I’m excited to sit down with him. Then stick around, because The Vergecast is taking the stage right after. It’s free, but ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "agents",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "The Verge reviews 2026: more capable AI agents, stronger public backlash",
+      "takeaway": "The review says AI moved from chatbots to agents and models became markedly more capable, while public anger grew over data centers, spending and tech CEOs. It also notes Anthropic going public and a new Democratic Congress pledging tech accountability.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f44bb0ecb3ff3fd7",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "published": "2026-12-19T14:00:00+00:00",
+      "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "research"
+      ],
+      "products": [
+        {
+          "name": "Grand Theft Auto VI",
+          "quote": "Grand Theft Auto VI, which had the biggest launch of any video game ever"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "0f70c014398eb028",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "published": "2026-12-19T13:00:00+00:00",
+      "excerpt": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage .) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers , watching Gary Gulman's excellent new stand-up special , becoming surprisingly emotional at an XKCD comic , turning my Xteink reader into an MP3 player with Crossfade , listening to ProPublica's excellent Paper Trail podcast, wondering how in the world to pronounce Arqorem , and once again getting dangerously close to buying an iPhone Duo . … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to the Daily AI Briefing. It's December twentieth, twenty twenty-six, and it's a lighter news day, which gives us room to look at a few stories properly instead of racing through headlines. We'll cover a whistleblower at the Federal Aviation Administration, a year-end review of AI in twenty twenty-six, a sharp observation about who believes in AI and why, and a practical look at how a well-known open source project runs its own website.\n\nFirst, a story that puts AI in a safety-critical setting. According to TechCrunch, an air traffic controller with the Federal Aviation Administration has come forward to say that the hasty integration of an AI tool called the SMART system has left his colleagues confused and frustrated. The excerpt is short, so we should be careful about what we claim. We know the source is a controller who works inside the system, which gives the account firsthand weight. We know the complaint is about the speed and manner of the rollout, not necessarily about the idea of using AI at all. We don't have details on what the SMART system actually does, how many controllers are affected, or what the agency has said in response, and it would be a mistake to fill those gaps with guesses. That distinction still matters for engineers. Safety-critical operations tend to work because of training, clear procedures, and tools that behave predictably under pressure. When a new tool arrives faster than people can learn it, the failure isn't always in the model. It can be in the gap between what the tool does and what the operator expects. Confusion is itself a risk in a control room, where people make fast decisions and rely on shared mental models of how every system behaves. There is also a human factor worth naming. When frontline staff feel a tool was pushed on them, they may stop trusting it, work around it, or use it inconsistently, and each of those outcomes undermines whatever benefit the tool was meant to deliver. If you build or buy AI for high-stakes environments, the lesson is to treat onboarding, documentation, feedback channels, and fallback procedures as part of the product, not as extras to add later. Listen to the people who use the system every day, and give them a safe way to raise concerns before they feel they have to go public. Watch for whether the FAA responds publicly, whether there is any oversight from Congress or other regulators, and whether more controllers describe similar experiences. A single whistleblower is a signal, but a pattern would turn it into a much larger story about how government agencies adopt AI.\n\nNext, The Verge has published its end-of-year AI review, with senior AI reporter Hayden Field joining the Decoder podcast to answer listener questions about AI and how the outlet covers it. Their framing of the year is worth noting. They say twenty twenty-six was when AI went from chatbots to agents, when the models got shockingly more capable, and when the public got even angrier about all of it. The anger they list is aimed at data centers, the money involved, and the tech chief executives lined up at the White House. That is a notable mix, because it covers physical infrastructure, financial scale, and political access all at once. They also point to some big shifts in the industry. Anthropic went from what they call a sleepy enterprise company to a public one. Nvidia's Jensen Huang went from the face of the industry to the star of a congressional hearing. And a new Democratic Congress is pledging to hold the tech industry accountable. For technical leaders, the combination is the story. Capability is rising, and so is scrutiny of the infrastructure and the finances behind it. The shift from chatbots to agents matters in practice, because agents take actions rather than just produce text, which raises the stakes for reliability, permissions, and oversight, as the air traffic story reminds us. Meanwhile, public frustration is no longer abstract. It attaches to specific things, like a data center proposed in a particular community or a spending figure that sounds enormous to people who don't see the benefit. Expect questions about energy use, local approvals, and spending to follow your roadmap, not just your benchmarks. A new Congress pledging accountability also suggests that hearings and inquiries could become a more regular part of the landscape for companies at every level of the stack. The hosts also make predictions about what comes next, though the excerpt doesn't give them, so we can't tell you what they expect. Separately, they mention a live Decoder taping at CES in Las Vegas on January seventh, with Billboard's Kristin Robinson on the future of tech and entertainment, and Google's Rick Osterloh, followed by The Vergecast taking the stage.\n\nThird, a thought-provoking quote that Simon Willison highlights from Maciej Cegłowski's notes from an AI summit. Cegłowski describes a sharp divide between participants who used AI coding assistants in their work and those who had only interacted with AI through text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI is a transformative technology. Participants in the humanities and social sciences were more inclined to dismiss it as an overhyped engine for turning mass copyright violations into bad student writing. His sharpest point is about the debate itself: it was hard to argue across this code and text divide without sounding condescending or like a cult member. This helps explain why public conversations about AI so often talk past each other. People are judging different experiences, and both sides are reporting honestly on what they have seen. Coding agents give fast, checkable results, because code runs or it doesn't, and a developer can see the benefit within minutes. Prose is harder to verify, and its failures are easier to read as sloppiness, especially when the output lands in a classroom or a newsroom. The copyright complaint is a separate matter that doesn't go away just because the coding tools are useful. Each camp has evidence the other rarely encounters. If you lead a team, it's a useful reminder to explain what you've seen the tools do in concrete terms, with real examples instead of grand claims, and to take the copyright and quality concerns seriously instead of waving them away. Sounding like a cult member is a real risk when enthusiasm outruns explanation, and sounding condescending is just as costly when you want colleagues to listen.\n\nFinally, Simon Willison has a video for day nineteen of the Datasette Advent calendar, a behind-the-scenes look at how datasette.io runs on top of Datasette itself. It covers how the new Advent calendar works and how the video transcript pages are built using MacWhisper and Claude Code. He links it to what he calls the Baked Data architectural pattern, and to the public datasette.io repository on GitHub, so you can read the actual code rather than just hear about it. The appeal here is practical. It's a worked example of a project using its own tool for a real, public site, with AI-assisted transcription and coding as part of the workflow. It also connects neatly to the previous story, since it shows the coding-assistant experience Cegłowski describes in an ordinary, everyday project rather than a grand demonstration. If you're thinking about how to ship small, data-driven sites without heavy infrastructure, it's worth a look, and the repository is a good place to see the pattern in real use.\n\nThat's the briefing for today. Thanks for listening, and we'll be back tomorrow."
+}
