@@ -1,0 +1,259 @@
+{
+  "edition": "euc",
+  "date": "2026-12-21",
+  "title": "Quiet day: AI security debate, Windows 11 tweaks",
+  "tldr": "A light news day with no new retirements, patches or exploited vulnerabilities to act on. Microsoft CEO Satya Nadella argues AI labs should prioritise defence as models find flaws faster than vendors can fix them, while Windows 11 coverage focuses on File Explorer changes and Microsoft's 8GB PC performance claims.",
+  "generated_at": "2026-12-21T12:50:39+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "f8c1c8126395c8f2",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“Are we breaking more things than we’re building?”: Satya Nadella urges AI labs to focus on defense, not “finding exploits”",
+      "url": "https://www.windowslatest.com/2026/12/21/are-we-breaking-more-things-than-were-building-satya-nadella-urges-ai-labs-to-focus-on-defense-not-finding-exploits/",
+      "published": "2026-12-21T04:30:07+00:00",
+      "excerpt": "Microsoft CEO Satya Nadella says AI models are finding security holes in software faster than companies can fix them. In a new essay, posted on Sunday, he asks frontier labs to focus more on defense, give security teams early access to their best models, and stop making protection pricier with every model release. You might’ve already noticed Windows updates getting bigger this year, and it’s not just because of new features in the OS. Nadella is also asking whether the AI labs Microsoft works with (and has invested billions in) are cleaning up the mess their models create. AI is making cyberattacks easier, and businesses have less time to respond Nadella’s essay, posted on X, starts with JPMorgan CEO Jamie Dimon’s quote comparing paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.” “The floor for cyberattacks has fallen. Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state.” Satya Nadella’s December 20th essay on AI security (via X) The math is obviously unfair to defenders. An attacker needs just one hole, while a company has to fix every one, and a criti",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "windows"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI-driven vulnerability discovery",
+          "quote": "AI models are finding security holes in software faster than companies can fix them"
+        }
+      ],
+      "headline": "Nadella urges AI labs to prioritise cyber defence over finding exploits",
+      "takeaway": "Microsoft's CEO says AI models are finding software security holes faster than companies can fix them. He asks frontier labs to give security teams early access to top models and to stop making protection pricier with each release; expect more patch volume pressure on admins.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3007616b78e70b90",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“What is this 2014 era?”: Microsoft is pitching 8GB Windows 11 laptops as up to 40% faster at multitasking, and many users aren’t buying it",
+      "url": "https://www.windowslatest.com/2026/12/20/what-is-this-2014-era-microsoft-is-pitching-8gb-windows-11-laptops-as-up-to-40-faster-at-multitasking-and-many-users-arent-buying-it/",
+      "published": "2026-12-20T14:00:44+00:00",
+      "excerpt": "“More tabs. More apps. Same 8GB.” You would expect such a line to make people excited about 8GB RAM PCs and maybe consider buying one, especially since this is what Microsoft’s official Windows account on X posted. However, the replies that came under it are overwhelmingly negative, with one user asking, “what is this 2014 era?” The company claims 8GB PCs got up to 40% faster at multitasking, and asks you to shop at Best Buy . Don’t get me wrong, Windows 11 using less RAM is very good news, and I’ve tested it too. But Microsoft is using the opportunity to make 8GB laptops sound like a good deal right when RAM prices are illogically high. As usual, Redmond is bad at advertising! Microsoft’s 8GB PC ad only made people more confused (via X) Microsoft’s 40% faster multitasking claim comes with a lot of fine print A 40% jump in multitasking speed sounds too good to be true, but there is some truth to it, and the data is from Microsoft’s internal lab testing posted by Windows boss Pavan Davuluri . The company took one 8GB HP OmniBook 3 with a Snapdragon X Plus, opened 20 Edge tabs, a 4K video, large Word, PowerPoint and Excel files, Outlook and File Explorer one after another, and timed ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Microsoft is pitching 8GB Windows 11 laptops as up to 40% faster at multitasking"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft claims 8GB Windows 11 PCs are up to 40% faster at multitasking",
+      "takeaway": "Microsoft's official Windows account promoted lower RAM usage in Windows 11, claiming up to 40% faster multitasking on 8GB devices. Users are sceptical, and the claim carries fine print, so validate before standardising on 8GB hardware.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "057de1bab17ff2f7",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11’s File Explorer quietly changed in 15 ways this year, and the best one is a middle-click trick I found by accident",
+      "url": "https://www.windowslatest.com/2026/12/21/windows-11s-file-explorer-quietly-changed-in-15-ways-this-year-and-the-best-one-is-a-middle-click-trick-i-found-by-accident/",
+      "published": "2026-12-20T22:53:54+00:00",
+      "excerpt": "2026 felt like the first time Microsoft cared for Windows 11, and I’d put this year ahead of even 2021, when the operating system debuted. There has been a wide range of improvements, including a faster Windows Search and overall better performance on PCs with 8GB of RAM , but there were quite a few nifty changes that quietly shipped for File Explorer. In my tests, I’ve found 15 really useful changes that made it to Windows 11’s File Explorer this year, and you don’t have to join the Windows Insider Program to try most of these changes. 1. You can middle-click your way back to any folder in a new tab This is my personal favourite, and I only found out about it when I accidentally middle-clicked a folder in File Explorer. For example, let’s say you downloaded a driver package, and it’s saved to the following folder. C:\\Users\\[username]\\Downloads\\Drivers\\WiFi\\x64 Now, if you want to go back to just the Drivers folder to also find out if the Bluetooth folder is present, but you still want to keep the current x64 folder open, you can just use your scroll wheel on Drivers in the address bar. In other words, as long as you’ve got a mouse, you can middle-click (press the wheel) and open a",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "File Explorer",
+          "quote": "15 really useful changes that made it to Windows 11's File Explorer this year"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11's File Explorer quietly changed in 15 ways this year"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 File Explorer gained 15 useful changes in 2026",
+      "takeaway": "A roundup notes File Explorer improvements this year, including middle-click to open folders in a new tab, most available without joining the Insider Program. Minor usability gains, but worth knowing for user support and communications.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "f4dad0667ad1c70e",
+      "group": "news",
+      "source": "o365itpros",
+      "source_name": "Office 365 for IT Pros",
+      "title": "Happy Christmas from the Microsoft 365 for IT Pros Team",
+      "url": "https://office365itpros.com/2026/12/21/microsoft-365-book-xmas-2026/?utm_source=rss&utm_medium=rss&utm_campaign=microsoft-365-book-xmas-2026",
+      "published": "2026-12-21T07:00:00+00:00",
+      "excerpt": "Working Hard on Update #139 While Everyone Else is Overeating The holiday season is in full swing and the Microsoft 365 for IT Pros team is happily settling into a pre-Christmas mood. The team is still working on the January 2027 update for the four books in the Microsoft 365 for IT Pros (2027 edition) package, all of which should be available on January 1, 2027, or even a little before. We’ve already released version 31.3 of the Automating Microsoft 365 with PowerShell eBook. The update is dated 18 December 2026. Current subscribers can download the updated EPUB and PDF files from Gumroad.com. We’ve also updated the Kindle and paperback versions available from Amazon. Subscribers can send the EPUB file to their Kindle device and don’t need to purchase the book from Amazon. Growing PowerShell Coverage The PowerShell eBook has grown to over 550 pages. I never anticipated that this publication would become so large, but there’s lots of new information about Graph APIs and the Microsoft Graph PowerShell SDK that’s valuable and deserves to be included. Some would say that there’s no need to understand how to use PowerShell to automate common Microsoft 365 operations (or even things tha",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365 for IT Pros",
+          "quote": "the four books in the Microsoft 365 for IT Pros (2027 edition) package"
+        },
+        {
+          "name": "Automating Microsoft 365 with PowerShell",
+          "quote": "version 31.3 of the Automating Microsoft 365 with PowerShell eBook"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f8c1c8126395c8f2",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“Are we breaking more things than we’re building?”: Satya Nadella urges AI labs to focus on defense, not “finding exploits”",
+      "url": "https://www.windowslatest.com/2026/12/21/are-we-breaking-more-things-than-were-building-satya-nadella-urges-ai-labs-to-focus-on-defense-not-finding-exploits/",
+      "published": "2026-12-21T04:30:07+00:00",
+      "excerpt": "Microsoft CEO Satya Nadella says AI models are finding security holes in software faster than companies can fix them. In a new essay, posted on Sunday, he asks frontier labs to focus more on defense, give security teams early access to their best models, and stop making protection pricier with every model release. You might’ve already noticed Windows updates getting bigger this year, and it’s not just because of new features in the OS. Nadella is also asking whether the AI labs Microsoft works with (and has invested billions in) are cleaning up the mess their models create. AI is making cyberattacks easier, and businesses have less time to respond Nadella’s essay, posted on X, starts with JPMorgan CEO Jamie Dimon’s quote comparing paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.” “The floor for cyberattacks has fallen. Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state.” Satya Nadella’s December 20th essay on AI security (via X) The math is obviously unfair to defenders. An attacker needs just one hole, while a company has to fix every one, and a criti",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "windows"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI-driven vulnerability discovery",
+          "quote": "AI models are finding security holes in software faster than companies can fix them"
+        }
+      ],
+      "headline": "Nadella urges AI labs to prioritise cyber defence over finding exploits",
+      "takeaway": "Microsoft's CEO says AI models are finding software security holes faster than companies can fix them. He asks frontier labs to give security teams early access to top models and to stop making protection pricier with each release; expect more patch volume pressure on admins.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "057de1bab17ff2f7",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11’s File Explorer quietly changed in 15 ways this year, and the best one is a middle-click trick I found by accident",
+      "url": "https://www.windowslatest.com/2026/12/21/windows-11s-file-explorer-quietly-changed-in-15-ways-this-year-and-the-best-one-is-a-middle-click-trick-i-found-by-accident/",
+      "published": "2026-12-20T22:53:54+00:00",
+      "excerpt": "2026 felt like the first time Microsoft cared for Windows 11, and I’d put this year ahead of even 2021, when the operating system debuted. There has been a wide range of improvements, including a faster Windows Search and overall better performance on PCs with 8GB of RAM , but there were quite a few nifty changes that quietly shipped for File Explorer. In my tests, I’ve found 15 really useful changes that made it to Windows 11’s File Explorer this year, and you don’t have to join the Windows Insider Program to try most of these changes. 1. You can middle-click your way back to any folder in a new tab This is my personal favourite, and I only found out about it when I accidentally middle-clicked a folder in File Explorer. For example, let’s say you downloaded a driver package, and it’s saved to the following folder. C:\\Users\\[username]\\Downloads\\Drivers\\WiFi\\x64 Now, if you want to go back to just the Drivers folder to also find out if the Bluetooth folder is present, but you still want to keep the current x64 folder open, you can just use your scroll wheel on Drivers in the address bar. In other words, as long as you’ve got a mouse, you can middle-click (press the wheel) and open a",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "File Explorer",
+          "quote": "15 really useful changes that made it to Windows 11's File Explorer this year"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11's File Explorer quietly changed in 15 ways this year"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 File Explorer gained 15 useful changes in 2026",
+      "takeaway": "A roundup notes File Explorer improvements this year, including middle-click to open folders in a new tab, most available without joining the Insider Program. Minor usability gains, but worth knowing for user support and communications.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "963132d9f3832ab9",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“A ton of the planet runs C#,” counters a Microsoft VP, but Rust gets the big rewrites, and Teams and Outlook are still web apps on Windows",
+      "url": "https://www.windowslatest.com/2026/12/21/a-ton-of-the-planet-runs-c-counters-a-microsoft-vp-but-rust-gets-the-big-rewrites-and-teams-and-outlook-are-still-web-apps-on-windows/",
+      "published": "2026-12-20T21:21:15+00:00",
+      "excerpt": "“C# and .NET are quietly the cleanest, fastest, most well-designed ecosystem on the planet,” a senior .NET engineer wrote on X, blaming the silence on Microsoft being “uncool for a very long time.” Another developer replied that the bigger problem is Microsoft, as its most talked-about rewrites lately went to Rust and Go. Scott Hanselman , a VP at Microsoft and GitHub, said C# still runs “a ton of the planet,” and David Fowler , the engineer behind ASP.NET Core, said Microsoft’s backend services run on .NET. Both are right, but when every big engineering story out of Redmond says Rust, can you blame developers for asking? Microsoft developers question why the company keeps choosing Rust and Go over C# Here’s a reply I found under the original post that clearly shows why devs are frustrated: “Like why should we use it but you are not using it. Copilot rewrite was done in Rust and not .NET. VS Code rewrite is being done in Rust and not .NET. Typescript compiler rewrite was done in Go and not .NET.” Developers questioned why Microsoft keeps picking Rust and Go for major rewrites over C# (via X) Well, not quite. The TypeScript compiler did move to Go, and TypeScript 7 shipped in July .",
+      "coverage": "repeat",
+      "duplicate_of": "03b5abaccac03f0b",
+      "tags": [
+        "windows",
+        "teams"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Teams",
+          "quote": "Teams and Outlook are still web apps on Windows"
+        },
+        {
+          "name": "Outlook",
+          "quote": "Teams and Outlook are still web apps on Windows"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Rust rewrites",
+          "quote": "Rust gets the big rewrites"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3007616b78e70b90",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“What is this 2014 era?”: Microsoft is pitching 8GB Windows 11 laptops as up to 40% faster at multitasking, and many users aren’t buying it",
+      "url": "https://www.windowslatest.com/2026/12/20/what-is-this-2014-era-microsoft-is-pitching-8gb-windows-11-laptops-as-up-to-40-faster-at-multitasking-and-many-users-arent-buying-it/",
+      "published": "2026-12-20T14:00:44+00:00",
+      "excerpt": "“More tabs. More apps. Same 8GB.” You would expect such a line to make people excited about 8GB RAM PCs and maybe consider buying one, especially since this is what Microsoft’s official Windows account on X posted. However, the replies that came under it are overwhelmingly negative, with one user asking, “what is this 2014 era?” The company claims 8GB PCs got up to 40% faster at multitasking, and asks you to shop at Best Buy . Don’t get me wrong, Windows 11 using less RAM is very good news, and I’ve tested it too. But Microsoft is using the opportunity to make 8GB laptops sound like a good deal right when RAM prices are illogically high. As usual, Redmond is bad at advertising! Microsoft’s 8GB PC ad only made people more confused (via X) Microsoft’s 40% faster multitasking claim comes with a lot of fine print A 40% jump in multitasking speed sounds too good to be true, but there is some truth to it, and the data is from Microsoft’s internal lab testing posted by Windows boss Pavan Davuluri . The company took one 8GB HP OmniBook 3 with a Snapdragon X Plus, opened 20 Edge tabs, a 4K video, large Word, PowerPoint and Excel files, Outlook and File Explorer one after another, and timed ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Microsoft is pitching 8GB Windows 11 laptops as up to 40% faster at multitasking"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft claims 8GB Windows 11 PCs are up to 40% faster at multitasking",
+      "takeaway": "Microsoft's official Windows account promoted lower RAM usage in Windows 11, claiming up to 40% faster multitasking on 8GB devices. Users are sceptical, and the claim carries fine print, so validate before standardising on 8GB hardware.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to the Daily Workplace Briefing for Monday, the twenty-first of December, twenty twenty-six. It's a light news day. There are no new retirements, no fresh patches and no exploited vulnerabilities demanding action from your team. Today we look at Satya Nadella's essay on AI and cyber defence, Microsoft's claims about eight gigabyte Windows 11 PCs, and a roundup of File Explorer changes that shipped this year.\n\nFirst, Satya Nadella. The Microsoft chief executive published an essay on Sunday, the twentieth of December, posted on X, arguing that AI models are now finding security holes in software faster than companies can fix them. He asks the frontier AI labs to put more emphasis on defence. Specifically, he wants them to give security teams early access to their best models, and to stop making protection more expensive with every model release. He opens with a quote from JPMorgan chief executive Jamie Dimon, who compared paying frontier AI labs for cyber defence to buying a fire extinguisher from the arsonists. It is a pointed way to frame the issue, because it suggests the companies building the most capable models are also selling the remedy for the problems those models make easier to create. Nadella then makes his own case. He says the floor for cyberattacks has fallen, and that someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state. That is a striking claim, and it is worth reading as his argument rather than as a measured fact. Still, the underlying arithmetic is familiar to anyone who has run vulnerability management. An attacker needs only one hole, while a company has to fix every one, and the time businesses have to respond keeps shrinking as discovery gets faster. There is an uncomfortable angle for Microsoft here, and coverage of the essay does not shy away from it. Windows updates have been getting bigger this year, and the reporting notes that this is not only because of new features in the operating system. It also observes that Nadella is, in effect, asking whether the AI labs Microsoft works with, and has invested billions in, are cleaning up the mess their models create. So a vendor with deep ties to those labs is publicly asking them to behave differently, which is unusual and worth watching. For administrators, the practical takeaway is pressure on patch volume. If models keep surfacing flaws faster than vendors can fix them, expect more fixes, larger cumulative updates and tighter windows for testing and rollout. That is not a prediction of a specific release, just a direction of travel that the essay and the update sizes both point toward. It is a good moment to check that your update rings, pilot groups and emergency deployment paths can cope with a heavier cadence. Ask yourself how quickly you could push a critical fix to every device, including remote and rarely connected machines, and whether your reporting would tell you honestly how far the rollout had got. Consider your network and bandwidth planning too, since larger updates mean more content to distribute through delivery optimisation, caching or whatever you use today. It also helps to have a clear conversation with leadership about why patch work may feel heavier next year. Nothing in the essay changes your tooling today, and the asks are aimed at AI labs rather than at you. What to watch next is whether the labs respond with earlier access for defenders, and whether update sizes and patch volumes keep growing through the coming months.\n\nNext, memory. Microsoft's official Windows account on X promoted Windows 11 with the line, more tabs, more apps, same eight gigabytes. The company claims eight gigabyte PCs became up to forty percent faster at multitasking, and the post pointed shoppers to Best Buy. The replies were overwhelmingly negative, with one user asking whether this was a twenty fourteen-era conversation. The reviewer covering it agrees that Windows 11 using less RAM is genuinely good news, and says they have tested it too. But the timing is awkward. Memory prices are unusually high right now, and the ad can read as an attempt to make eight gigabyte laptops sound like a good deal at exactly the moment buyers are being squeezed. The reviewer's verdict is that Redmond is, as usual, bad at advertising, and that the post left people more confused rather than more excited. The forty percent figure also comes with considerable fine print. The data is from Microsoft's internal lab testing, shared by Windows chief Pavan Davuluri. The test used a single eight gigabyte HP OmniBook three with a Snapdragon X Plus processor. It opened twenty Edge tabs, a four K video, large Word, PowerPoint and Excel files, Outlook and File Explorer, one after another, and timed the results. That is one device, one scripted scenario, and an Arm machine at that. The claim is not meaningless, because there is some truth to it, and lower memory use in the operating system is a real improvement. But a lab test with a defined sequence of apps tells you about that sequence, not about a managed fleet on a typical Tuesday. For endpoint engineers, the message is to treat this as encouraging but not decisive. A managed Windows device carries more than the operating system and Office. It usually runs security agents, management clients, VPN or zero trust software, collaboration tools and line-of-business applications, and every one of them takes memory. Users also behave differently from a script, keeping dozens of tabs open for days and switching constantly between meetings and documents. If you are tempted to standardise on eight gigabytes because of RAM costs, validate against your real workload. Pilot on representative hardware with a real software image, measure the experience with your own telemetry and user feedback, and only then make a purchasing decision you will live with for several years. Think about the support cost too, since a cheaper device that generates more tickets or needs an early refresh is not really cheaper. And keep in mind that the claim is about Windows eleven efficiency improvements, so the benefit depends on your devices actually running the current release with the relevant changes. What to watch is whether Microsoft publishes broader testing, and whether independent reviewers reproduce the result on other hardware.\n\nFinally, a more cheerful item. A year-end roundup argues that twenty twenty-six was the first time in a while that Microsoft seemed to care for Windows 11, rating it even ahead of the operating system's debut year of twenty twenty-one. The author points to a faster Windows Search and better performance on PCs with eight gigabytes of RAM, which ties back to the previous story, but focuses on fifteen useful File Explorer changes that quietly shipped this year. Most of them can be tried without joining the Windows Insider Program, which matters because it means they are in the regular releases your users may already have. The author's personal favourite is middle-click navigation in the address bar, which they only discovered by accident. Say you have downloaded a driver package into a folder path ending in Drivers, then WiFi, then x sixty-four. If you want to go back up to the Drivers folder to check whether a Bluetooth folder sits beside it, but you still want to keep the current folder open, you can middle-click Drivers in the address bar with your scroll wheel and it opens in a new tab. It needs a mouse with a wheel, but it is a small, handy time saver, especially for anyone who regularly digs through nested folders, as engineers and support staff often do. These are minor usability gains, not deployment events, and there is nothing here to configure or block. Yet they matter more than they might seem for service desks. Users notice Explorer changes quickly because it is one of the most used tools in Windows, and questions and tickets follow when something looks or behaves differently. Knowing what has changed helps you answer those tickets faster, update training material and quick reference guides, and decide what is worth mentioning in internal communications. A short note highlighting a couple of genuinely useful tips can also be a goodwill gesture at the end of a year when most of the news affecting users has been about change and cost. If you get a quiet moment over the next few days, it is worth skimming the full list yourself, so you are not hearing about these features for the first time from a user.\n\nThat's the briefing for today. Thanks for listening, and I'll be back tomorrow."
+}
