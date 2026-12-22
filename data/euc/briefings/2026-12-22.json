@@ -1,0 +1,734 @@
+{
+  "edition": "euc",
+  "date": "2026-12-22",
+  "title": "Copilot sync, Intune troubleshooting, Horizon Wayland",
+  "tldr": "A quiet pre-holiday day: Microsoft delayed Edge-to-Copilot sync of passwords and browsing history to mid-January 2027, and Omnissa Horizon 8 2609 made Wayland for Linux VDI generally available. Admins also get an Intune troubleshooting tool and Copilot Cowork coming to GCC High.",
+  "generated_at": "2026-12-22T12:34:05+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "d0744d1f1ec9bc68",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft will ask you to voluntarily sync your passwords and browsing history to Copilot for Windows 11 from January, if you use Edge",
+      "url": "https://www.windowslatest.com/2026/12/22/microsoft-will-ask-you-to-voluntarily-sync-your-passwords-and-browsing-history-to-copilot-for-windows-11-from-january-if-you-use-edge/",
+      "published": "2026-12-21T18:47:03+00:00",
+      "excerpt": "Microsoft is hoping that those of you who use Edge on Windows 11 will voluntarily sync your passwords and browsing history with Copilot, as the company argues it “saves time and improves continuity.” In a Microsoft 365 admin center post seen by Windows Latest, Microsoft confirmed that it’ll begin rolling out the feature worldwide on Windows and Mac in mid-January 2027 and expects to wrap it up by the end of February. It was supposed to roll out this month, but Microsoft quietly pushed it back on December 18. “After opt-in, selected data (passwords, personal info, settings, and browsing history) stays synced across both apps for the signed-in account,” Microsoft noted, adding that payment information is excluded. Now, this isn’t as outrageous as it sounds. If you’ve used one of the recent versions of Copilot for Windows 11, you’d have noticed that it comes with its own built-in browser . A link opens right next to your conversation in Copilot | Image courtesy of Microsoft For example, let’s say you ask Copilot to find you a good deal on a laptop and it gives you a link to Amazon. You’re already signed in to Amazon in Edge, but since the link opens right next to your conversation in ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "windows",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "if you use Edge"
+        },
+        {
+          "name": "Copilot for Windows 11",
+          "quote": "sync your passwords and browsing history with Copilot"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge-to-Copilot sync of passwords and history delayed to mid-January 2027",
+      "takeaway": "Microsoft's admin center post says the opt-in sync of passwords, personal info, settings and browsing history between Edge and Copilot on Windows and Mac now starts in mid-January 2027 and should finish by end of February. It was due this month; payment information is excluded. Admins should review the policy and user messaging.",
+      "position": 1,
+      "action": "deadline",
+      "due": "2027-01-15"
+    },
+    {
+      "id": "0c917fd5233ce91a",
+      "group": "news",
+      "source": "msendpointmgr",
+      "source_name": "MSEndpointMgr",
+      "title": "Collect Diagnostics… Now What? Meet Intune Troubleshooter",
+      "url": "https://msendpointmgr.com/2026/12/22/collect-diagnostics-now-what-meet-intune-troubleshooter/",
+      "published": "2026-12-22T11:44:21+00:00",
+      "excerpt": "All of us at some point need to troubleshoot devices being managed through Intune, either as part of diagnosing Autopilot provisioning issues, or to determine why that application simply keeps failing to install. Further to this we also need to understand if the settings we are pushing from Intune are being applied in full, and if not, why. It is true that Intune provides more information on these issues than we have had at any point with solutions that manage devices and applications, but most of it is high level, and if you have ever used Configuration Manager in the past, you will know the virtue of having verbose logging. Something Went Wrong It happens. Sometimes the cloud is to blame, sometimes its your poor choice in life to use the CSP based Microsoft 365 App install, other times its that person who always checks their PowerShell scripts before “yeeting to production”. The one reality of life is you will at some point encounter a screen like the below; Of course every good IT technician on the planet will obtain the logs, but what would the end user do, well they would just continue (if the option presented itself) and potentially contact you then when they are missing an a",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "autopilot"
+      ],
+      "products": [
+        {
+          "name": "Intune Troubleshooter",
+          "quote": "Meet Intune Troubleshooter"
+        },
+        {
+          "name": "Microsoft Intune",
+          "quote": "troubleshoot devices being managed through Intune"
+        }
+      ],
+      "ideas": [],
+      "headline": "Intune Troubleshooter helps make sense of collected device diagnostics",
+      "takeaway": "MSEndpointMgr introduces a tool for digging into Intune diagnostics beyond the high-level data in the console. It is useful for Autopilot, app install and settings-application failures.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b34135b6b5a0c3a0",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Brings Sentinel Codeless Connectors to Azure Government in Preview",
+      "url": "https://petri.com/microsoft-sentinel-codeless-connectors-azure-government/",
+      "published": "2026-12-21T14:53:28+00:00",
+      "excerpt": "Key Takeaways: Microsoft has introduced Codeless Connector Framework support in public preview for Microsoft Sentinel in Azure Government. Government security teams can deploy supported integrations through Content Hub, reducing the need for manual GitHub imports. New connectors include Feedly, Lookout, Netskope, CrowdStrike Falcon, Salesforce, and AWS, expanding access to third-party security telemetry. Microsoft has announced the public preview of Codeless Connector Framework (CCF) support for Microsoft Sentinel in Azure Government. This feature allows public-sector organizations to deploy supported security integrations directly through Microsoft Sentinel Content Hub. This update addresses a challenge for government security teams that rely on third-party security tools but face additional deployment complexity in Azure Government environments. Previously, organizations had to download connector solution files from GitHub and manually import them into Sentinel. This process required additional effort to deploy integrations and maintain updates. With this new capability , eligible CCF solutions can be published directly to Content Hub, providing a more consistent experience acros",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Sentinel",
+          "quote": "Codeless Connector Framework support in public preview for Microsoft Sentinel in Azure Government"
+        }
+      ],
+      "ideas": [],
+      "headline": "Sentinel Codeless Connector Framework enters public preview in Azure Government",
+      "takeaway": "Government security teams can deploy supported connectors from Content Hub instead of manual GitHub imports. New connectors include CrowdStrike Falcon, Netskope, Lookout, Salesforce and AWS.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2fb5f8ad5ad8334b",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search",
+      "url": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
+      "published": "2026-12-21T17:33:00+00:00",
+      "excerpt": "Microsoft has added more features to Windows Search, including actions for performing calculations and connecting to a VPN. Windows Search has been on a bit of a roll of late . Frequently the punchline to Windows jokes, the component has benefited from performance improvements and a general decluttering of its results. However, Microsoft being Microsoft, what should be a tool with a clear and simple purpose (finding files) is gradually expanding its scope. We'd call it \"Notepadization\"– where a venerable component designed for one thing ends up being a jack of all trades and master of none. Notepad has suffered from feature creep over the years – gaining formatting options and extra functions that arguably detracted from the core purpose of a text editor. Windows Search appears to be heading for the same fate. Windows Insiders in the Experimental Channel got some new actions last week (as part of a gradual rollout). Users can now perform calculations from Windows Search, perform unit conversions, connect to a VPN, adjust the taskbar position, or open Terminal or Command Prompt as an administrator. We're not quite sure who some of these functions are aimed at. After all, Windows alr",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows Search",
+          "quote": "Microsoft adds calculator actions to Windows Search"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows Search gains calculator and VPN actions in Experimental Channel",
+      "takeaway": "Insiders in the Experimental Channel received new Search actions, including calculations and connecting to a VPN. It is a preview feature and signals a broader scope for Search.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e6408b429164c8e6",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Gartner Finds Only 41% of Organizations Have Formal AI Governance Frameworks",
+      "url": "https://petri.com/ai-governance-41-percent-enterprises/",
+      "published": "2026-12-21T12:50:20+00:00",
+      "excerpt": "Key Takeaways: Only 41% of surveyed organizations have formal AI governance frameworks, despite 92% already using AI in business processes. Skills shortages remain a major obstacle, with 44% reporting insufficient AI governance expertise. Many enterprises struggle to measure AI’s financial value, with only 15% collectively tracking returns, total costs, and future expenses. Artificial intelligence adoption is accelerating across enterprises, but many organizations lack the governance structures needed to manage the technology effectively. According to a new survey by Gartner, only 41% of organizations have established a formal AI governance framework, despite 92% already using AI in at least one business process. The findings come from a survey of 697 AI leaders conducted in July and August 2026. They highlight a widening gap between enterprise AI deployment and the policies, expertise, and accountability needed to oversee it. Skills shortages slow AI governance adoption Gartner identified a shortage of qualified professionals as the biggest obstacle to implementing effective AI governance . This survey found that 44% of organizations cited insufficient AI governance expertise as t",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI governance",
+          "quote": "only 41% of organizations have established a formal AI governance framework"
+        }
+      ],
+      "headline": "Gartner: only 41% of organizations have formal AI governance",
+      "takeaway": "A survey of 697 AI leaders found 92% use AI in business processes, yet 44% lack governance expertise. It supports the case for governance work around Copilot rollouts.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8d233dee175cf857",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+      "published": "2026-12-22T00:03:26+00:00",
+      "excerpt": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Copilot Cowork",
+          "quote": "Cowork for GCC High"
+        }
+      ],
+      "ideas": [],
+      "headline": "Copilot Cowork for GCC High is scheduled for GA in January 2027",
+      "takeaway": "The Microsoft 365 Roadmap lists Copilot Cowork, which delegates work grounded in a user's emails, meetings, files and data, for GCC High with GA in January CY2027. Government-cloud tenants can start planning.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e4ef04a35371601a",
+      "group": "microsoft",
+      "source": "windows-blog",
+      "source_name": "Windows Blog",
+      "title": "Closing out 2026 with gratitude to the Windows Insider community",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/",
+      "published": "2026-12-21T20:00:11+00:00",
+      "excerpt": "Hello Windows Insiders, In March, I wrote to you about our commitment to Windows quality . The evening before it went live, I had the opportunity to spend time with some of you at our first Insider meetup in Seattle. You were candid, you were generous with your ideas, and you kept that up all year. So, before anything else: thank you. For every preview build you installed, every piece of feedback you filed, and every time you told us something still wasn't right. You held us to a high standard, and our team is better for it. As I have been reflecting on the last year, I wanted to share a few thoughts on what I learned from you. First, you need a PC you can count on. So, we started with performance and reliability. Windows is now up to 20% more responsive , and the work we've done on memory optimization makes multitasking on 8GB PCs up to 40% faster . We’ve strengthened reliability across the kernel and drivers , File Explorer , and the apps you use every day. Second, you expect more craft. Your Windows experience is deeply personal and should work the way you do. You asked to move the taskbar , and now it can sit at the top or sides of your screen. You asked for search that's faste",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "multitasking on 8GB PCs up to 40% faster"
+        },
+        {
+          "name": "Windows Insider Program",
+          "quote": "gratitude to the Windows Insider community"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft recaps 2026 Windows performance and memory gains for 8GB PCs",
+      "takeaway": "Microsoft says Windows is up to 20% more responsive and multitasking on 8GB PCs is up to 40% faster after memory optimization work. These are vendor claims worth validating on low-spec fleets.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "df344d43cf7473d7",
+      "group": "vendors",
+      "source": "omnissa",
+      "source_name": "Omnissa",
+      "title": "Wayland for Linux VDI is now GA in Omnissa Horizon 8",
+      "url": "https://www.omnissa.com/newsroom/blog/announcing-wayland-linux-vdi-ga/",
+      "published": null,
+      "excerpt": "Omnissa Horizon 8 2609 introduces GA Wayland support for Linux virtual desktops on RHEL 10.2 and Ubuntu 26.04. Explore benefits, supported features, and roadmap details.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "virtual-desktops"
+      ],
+      "products": [
+        {
+          "name": "Omnissa Horizon 8",
+          "quote": "Omnissa Horizon 8 2609 introduces GA Wayland support for Linux virtual desktops"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Wayland for Linux VDI",
+          "quote": "Wayland for Linux VDI is now GA"
+        }
+      ],
+      "headline": "Omnissa Horizon 8 2609 makes Wayland for Linux VDI generally available",
+      "takeaway": "Wayland support for Linux virtual desktops is GA on RHEL 10.2 and Ubuntu 26.04. Teams running Linux VDI can plan moves off X11-based desktops.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "b93244b168da3387",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“Given where we are with RAM prices,” Microsoft says Windows 11 gaming upgrades will target your current PC, and Steam games could load faster next year",
+      "url": "https://www.windowslatest.com/2026/12/22/given-where-we-are-with-ram-prices-microsoft-says-windows-11-gaming-upgrades-will-target-your-current-pc-and-steam-games-could-load-faster-next-year/",
+      "published": "2026-12-22T12:15:03+00:00",
+      "excerpt": "We’ve all left a game downloading overnight, only to find out that while the game did download, it now has to compile its shaders before it can even show you the menu. Turns out, if you get your games from Steam or the Epic Games Store, you could spend a lot less time staring at that screen in 2027, even on the Windows 11 PC you already have. But how much time are we talking about? Quite a lot, if we go by Microsoft’s own example. In Gears of War: E-Day , Microsoft says its Advanced Shader Delivery feature cut the time spent compiling shaders on the first launch from several minutes to a few seconds. That comes out to about a 95% reduction in shader compilation time . As we reported earlier this month , Microsoft plans to expand Advanced Shader Delivery beyond the Microsoft Store and the Xbox PC app. While the company’s announcement just mentions “soon,” Microsoft expects both Steam and the Epic Games Store to get the feature sometime in 2027. Epic is already targeting early 2027 , but Steam has no rollout date yet. Microsoft’s “no worries” RAM upgrade is a lot more expensive now Ian LeGrow, Microsoft’s corporate vice president for Windows and Devices brought up RAM prices when ask",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Advanced Shader Delivery",
+          "quote": "Microsoft plans to expand Advanced Shader Delivery beyond the Microsoft Store and the Xbox PC app"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11 gaming upgrades will target your current PC"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "7727380ee37f3469",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Accelerates Post-Quantum Cryptography Transition to 2027",
+      "url": "https://petri.com/microsoft-post-quantum-cryptography-2027/",
+      "published": "2026-12-22T12:13:52+00:00",
+      "excerpt": "Key Takeaways: Microsoft has moved its hybrid post-quantum cryptography target from 2029 to the end of 2027 for critical products and services. New security capabilities will help organizations identify cryptographic risks, including outdated algorithms, certificates, and application dependencies. Enterprises should begin assessing encryption infrastructure now, prioritizing internet-facing systems, sensitive data, and business-critical applications. Microsoft has accelerated its timeline for transitioning critical products and services to hybrid post-quantum cryptography, moving its target from 2029 to the end of 2027. This decision reflects growing concerns that advances in artificial intelligence could expose weaknesses in existing encryption algorithms before quantum computers become a practical threat. Microsoft said recent AI research has demonstrated the potential for advanced models to discover new attacks against the mathematical foundations of traditional cryptography. The company believes these developments strengthen the case for adopting post-quantum cryptography (PQC) alongside existing encryption methods. Microsoft brings forward its cryptography roadmap Microsoft’s ",
+      "coverage": "repeat",
+      "duplicate_of": "1a934790da4e8c8b",
+      "tags": [
+        "security",
+        "roadmap"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "post-quantum cryptography",
+          "quote": "moved its hybrid post-quantum cryptography target from 2029 to the end of 2027"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "0c917fd5233ce91a",
+      "group": "news",
+      "source": "msendpointmgr",
+      "source_name": "MSEndpointMgr",
+      "title": "Collect Diagnostics… Now What? Meet Intune Troubleshooter",
+      "url": "https://msendpointmgr.com/2026/12/22/collect-diagnostics-now-what-meet-intune-troubleshooter/",
+      "published": "2026-12-22T11:44:21+00:00",
+      "excerpt": "All of us at some point need to troubleshoot devices being managed through Intune, either as part of diagnosing Autopilot provisioning issues, or to determine why that application simply keeps failing to install. Further to this we also need to understand if the settings we are pushing from Intune are being applied in full, and if not, why. It is true that Intune provides more information on these issues than we have had at any point with solutions that manage devices and applications, but most of it is high level, and if you have ever used Configuration Manager in the past, you will know the virtue of having verbose logging. Something Went Wrong It happens. Sometimes the cloud is to blame, sometimes its your poor choice in life to use the CSP based Microsoft 365 App install, other times its that person who always checks their PowerShell scripts before “yeeting to production”. The one reality of life is you will at some point encounter a screen like the below; Of course every good IT technician on the planet will obtain the logs, but what would the end user do, well they would just continue (if the option presented itself) and potentially contact you then when they are missing an a",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "autopilot"
+      ],
+      "products": [
+        {
+          "name": "Intune Troubleshooter",
+          "quote": "Meet Intune Troubleshooter"
+        },
+        {
+          "name": "Microsoft Intune",
+          "quote": "troubleshoot devices being managed through Intune"
+        }
+      ],
+      "ideas": [],
+      "headline": "Intune Troubleshooter helps make sense of collected device diagnostics",
+      "takeaway": "MSEndpointMgr introduces a tool for digging into Intune diagnostics beyond the high-level data in the console. It is useful for Autopilot, app install and settings-application failures.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8d233dee175cf857",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583099",
+      "published": "2026-12-22T00:03:26+00:00",
+      "excerpt": "Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Copilot Cowork",
+          "quote": "Cowork for GCC High"
+        }
+      ],
+      "ideas": [],
+      "headline": "Copilot Cowork for GCC High is scheduled for GA in January 2027",
+      "takeaway": "The Microsoft 365 Roadmap lists Copilot Cowork, which delegates work grounded in a user's emails, meetings, files and data, for GCC High with GA in January CY2027. Government-cloud tenants can start planning.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "0976aba094ba32ce",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft just remixed Windows XP’s Bliss for Windows 11 in 5K, including a night version with stars in the sky",
+      "url": "https://www.windowslatest.com/2026/12/22/microsoft-just-remixed-windows-xps-bliss-for-windows-11-in-5k-including-a-night-version-with-stars-in-the-sky/",
+      "published": "2026-12-21T23:07:40+00:00",
+      "excerpt": "Windows 11 has two new wallpapers with green hills, blue skies, and white clouds, and as you might have guessed, they look strikingly similar to the famous Windows XP Bliss! But they’re not meant to celebrate 25 years of Windows XP. Instead, Microsoft is celebrating the feedback it got from testers that helped shape the future of Windows 11 (sort of). Windows 11 always had mixed opinions to begin with, and I am not here to declare it’s the best version of the Windows lineup. It’s not, but at the same time, I do believe it’s gotten a lot better in 2026. Microsoft has actually listened to feedback and added back features that should have shipped one day. That includes a movable taskbar, a customizable right-click menu, and, of course, the most hyped better RAM management. Windows 10 has always been faster and snappier than Windows 11, and Microsoft is now just catching up with the predecessor. In 2027, Microsoft again plans to focus on “quality,” and as a thank-you gesture, it’s offering two new wallpapers that resemble the iconic Windows XP Bliss. “As a thank you, the team created a wallpaper just for Windows Insiders,” Windows chief Pavan Davuluri wrote in a post on X this morning.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Microsoft just remixed Windows XP's Bliss for Windows 11 in 5K"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "48c58002e7436a27",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "I tested NVIDIA’s RTX Spark, and Windows on Arm has never felt this good, from Gears of War at up to 60fps to Adobe apps and local AI",
+      "url": "https://www.windowslatest.com/2026/12/22/i-tested-nvidias-rtx-spark-and-windows-on-arm-has-never-felt-this-good-from-gears-of-war-at-up-to-60fps-to-adobe-apps-and-local-ai/",
+      "published": "2026-12-21T20:56:24+00:00",
+      "excerpt": "A few short years ago, we saw the resurgence of Windows on Arm devices with launches from Qualcomm, which pushed the platform back into the spotlight. But with the recent launch of NVIDIA’s Arm-powered RTX Spark , we’re now at the point where this space is maturing into a key piece of Windows’ future. What is the NVIDIA RTX Spark? The new platform from NVIDIA is akin to what Apple’s M series is for macOS. It’s a system on a chip (SoC) that combines the CPU, GPU and unified memory, but it’s designed for Windows. For the RTX Spark, the CPU is based on the Arm Cortex-X925 and Cortex-A725 and comes with either 18 or 20 cores, while the GPU is a custom Blackwell design with either 5,120 or 6,144 CUDA cores . Unified memory ranges from 24GB to 128GB ( more on that later ). Now, NVIDIA is marketing this platform for a few different use cases, and I figured this is a great way to do a comparison with the only real competition in the Windows space right now, which is the Snapdragon X2 Elite Extreme . These use cases are AI, all-day battery life, creative work and gaming. I’ll also go over app compatibility ( again ) and Windows on Arm in general. For the purposes of this review, I will be u",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "NVIDIA RTX Spark",
+          "quote": "the recent launch of NVIDIA's Arm-powered RTX Spark"
+        },
+        {
+          "name": "Windows on Arm",
+          "quote": "Windows on Arm has never felt this good"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e4ef04a35371601a",
+      "group": "microsoft",
+      "source": "windows-blog",
+      "source_name": "Windows Blog",
+      "title": "Closing out 2026 with gratitude to the Windows Insider community",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/",
+      "published": "2026-12-21T20:00:11+00:00",
+      "excerpt": "Hello Windows Insiders, In March, I wrote to you about our commitment to Windows quality . The evening before it went live, I had the opportunity to spend time with some of you at our first Insider meetup in Seattle. You were candid, you were generous with your ideas, and you kept that up all year. So, before anything else: thank you. For every preview build you installed, every piece of feedback you filed, and every time you told us something still wasn't right. You held us to a high standard, and our team is better for it. As I have been reflecting on the last year, I wanted to share a few thoughts on what I learned from you. First, you need a PC you can count on. So, we started with performance and reliability. Windows is now up to 20% more responsive , and the work we've done on memory optimization makes multitasking on 8GB PCs up to 40% faster . We’ve strengthened reliability across the kernel and drivers , File Explorer , and the apps you use every day. Second, you expect more craft. Your Windows experience is deeply personal and should work the way you do. You asked to move the taskbar , and now it can sit at the top or sides of your screen. You asked for search that's faste",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "multitasking on 8GB PCs up to 40% faster"
+        },
+        {
+          "name": "Windows Insider Program",
+          "quote": "gratitude to the Windows Insider community"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft recaps 2026 Windows performance and memory gains for 8GB PCs",
+      "takeaway": "Microsoft says Windows is up to 20% more responsive and multitasking on 8GB PCs is up to 40% faster after memory optimization work. These are vendor claims worth validating on low-spec fleets.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d0744d1f1ec9bc68",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft will ask you to voluntarily sync your passwords and browsing history to Copilot for Windows 11 from January, if you use Edge",
+      "url": "https://www.windowslatest.com/2026/12/22/microsoft-will-ask-you-to-voluntarily-sync-your-passwords-and-browsing-history-to-copilot-for-windows-11-from-january-if-you-use-edge/",
+      "published": "2026-12-21T18:47:03+00:00",
+      "excerpt": "Microsoft is hoping that those of you who use Edge on Windows 11 will voluntarily sync your passwords and browsing history with Copilot, as the company argues it “saves time and improves continuity.” In a Microsoft 365 admin center post seen by Windows Latest, Microsoft confirmed that it’ll begin rolling out the feature worldwide on Windows and Mac in mid-January 2027 and expects to wrap it up by the end of February. It was supposed to roll out this month, but Microsoft quietly pushed it back on December 18. “After opt-in, selected data (passwords, personal info, settings, and browsing history) stays synced across both apps for the signed-in account,” Microsoft noted, adding that payment information is excluded. Now, this isn’t as outrageous as it sounds. If you’ve used one of the recent versions of Copilot for Windows 11, you’d have noticed that it comes with its own built-in browser . A link opens right next to your conversation in Copilot | Image courtesy of Microsoft For example, let’s say you ask Copilot to find you a good deal on a laptop and it gives you a link to Amazon. You’re already signed in to Amazon in Edge, but since the link opens right next to your conversation in ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "windows",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "if you use Edge"
+        },
+        {
+          "name": "Copilot for Windows 11",
+          "quote": "sync your passwords and browsing history with Copilot"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge-to-Copilot sync of passwords and history delayed to mid-January 2027",
+      "takeaway": "Microsoft's admin center post says the opt-in sync of passwords, personal info, settings and browsing history between Edge and Copilot on Windows and Mac now starts in mid-January 2027 and should finish by end of February. It was due this month; payment information is excluded. Admins should review the policy and user messaging.",
+      "position": 1,
+      "action": "deadline",
+      "due": "2027-01-15"
+    },
+    {
+      "id": "e8db25e688855acb",
+      "group": "microsoft",
+      "source": "windows-blog",
+      "source_name": "Windows Blog",
+      "title": "Announcing Experimental (26H1) build for 21 December 2026",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/",
+      "published": "2026-12-21T18:03:18+00:00",
+      "excerpt": "Hello Windows Insiders, Today, we’re releasing a new Windows 11 Insider Preview build to the Experimental (26H1) channel, rounding off last week’s releases to the Beta, Beta (26H1), Experimental, and Experimental (Future Platforms) channels. This will be our last Preview build for the year. Over the next few weeks, the Insider team will be taking a break for the holiday period and planning for an even more exciting year in 2027. We can't wait to share more soon! Release notes can be found here: Experimental (26H1): Build 28120.3816 Notable new features: [Live captions + Braille] Release channel: Experimental (26H1) Live captions can now be read on refreshable Braille displays through Narrator, helping people who are deafblind follow meetings, classrooms, and live conversations more independently. You can move through captions at your own pace, review earlier lines, and switch Braille output between Narrator and Live captions with a quick command. [Bluetooth] Release channel: Experimental (26H1) Bluetooth LE Audio devices can now play at full-range stereo fidelity while also using the device’s microphone, so you continue to hear great audio quality in game chat, in a voice call, usi",
+      "coverage": "repeat",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 Insider Preview Build 28120.3816",
+          "quote": "Experimental (26H1): Build 28120.3816"
+        },
+        {
+          "name": "Live captions",
+          "quote": "Live captions can now be read on refreshable Braille displays through Narrator"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2fb5f8ad5ad8334b",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search",
+      "url": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
+      "published": "2026-12-21T17:33:00+00:00",
+      "excerpt": "Microsoft has added more features to Windows Search, including actions for performing calculations and connecting to a VPN. Windows Search has been on a bit of a roll of late . Frequently the punchline to Windows jokes, the component has benefited from performance improvements and a general decluttering of its results. However, Microsoft being Microsoft, what should be a tool with a clear and simple purpose (finding files) is gradually expanding its scope. We'd call it \"Notepadization\"– where a venerable component designed for one thing ends up being a jack of all trades and master of none. Notepad has suffered from feature creep over the years – gaining formatting options and extra functions that arguably detracted from the core purpose of a text editor. Windows Search appears to be heading for the same fate. Windows Insiders in the Experimental Channel got some new actions last week (as part of a gradual rollout). Users can now perform calculations from Windows Search, perform unit conversions, connect to a VPN, adjust the taskbar position, or open Terminal or Command Prompt as an administrator. We're not quite sure who some of these functions are aimed at. After all, Windows alr",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows Search",
+          "quote": "Microsoft adds calculator actions to Windows Search"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows Search gains calculator and VPN actions in Experimental Channel",
+      "takeaway": "Insiders in the Experimental Channel received new Search actions, including calculations and connecting to a VPN. It is a preview feature and signals a broader scope for Search.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d4bd3b5429f4e100",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Exclusive: Lenovo’s Yoga Foldable Concept is a Windows 11 PC that opens like an iPhone Duo into an 11.6-inch “crease-free” screen",
+      "url": "https://www.windowslatest.com/2026/12/21/exclusive-lenovos-yoga-foldable-concept-is-a-windows-11-pc-that-opens-like-an-iphone-duo-into-an-11-6-inch-crease-free-screen/",
+      "published": "2026-12-21T17:16:06+00:00",
+      "excerpt": "Lenovo has a foldable Windows PC in the works that weighs less than 449g and opens into an 11.6-inch “crease-free” screen. Marketing images and copy obtained exclusively by Windows Latest mention it as Yoga Foldable Concept and include a multifunctional pen, a 50MP camera, and 5G. Keep in mind that it’s a concept and the numbers, the description, or even the name could change at the announcement, which we expect to be at the Lenovo Tech World event in January 2027. For context, the 5G version of Apple’s 11-inch M5 iPad Pro weighs 446g , and that one doesn’t fold or run Windows. I haven’t seen a more polished foldable Windows PC before, at least in pictures. Lenovo says the Yoga Foldable Concept has a crease-free 11.6-inch screen and fits in one hand Lenovo calls it “a true Windows PC that fits in one hand.” It opens like a book, and the squarish shape reminds me of the Galaxy Z Fold series. I love it. Lenovo Yoga Foldable Concept, unfolded and with its rear screen and camera on the left. Credit: Windows Latest “Crease-free” is a brave thing to say. Even the iPhone Duo, which got a ton of praise for hiding its crease, still shows it in bright light, and its screen is just 7.6 inches",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Lenovo Yoga Foldable Concept",
+          "quote": "Lenovo's Yoga Foldable Concept is a Windows 11 PC"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "22398c3e63b0feb3",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
+      "url": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933",
+      "published": "2026-12-21T15:39:00+00:00",
+      "excerpt": "Microsoft has a solution for customers struggling to install the December 2026 security update – reinstall Windows, and the problem might go away. The reinstallation option appears at the end of a list of possible solutions , where devices encounter errors such as 0x800f081f during the update installation. According to Microsoft, \"Devices that encounter this issue now initiate an automatic repair through Windows Update, allowing updates to be installed successfully.\" If that doesn't work? Do not worry, there's the built-in Windows Update recovery option to repair Windows without removing apps, personal files, or settings. And if that isn't there? Well, then there's the nuclear option – reinstall the current version of Windows. For many longtime users of Windows, the \"nuke it from orbit\" option has long been the fallback position when Windows gets its knickers in a twist after prolonged usage, or if (as in this instance) something has gone amiss related to an update. As for fixing the problem itself, Microsoft wrote it \"plans to resolve the problem that is triggering the installation error in a future Windows update.\" The installation problem is connected to the October 2026 preview",
+      "coverage": "repeat",
+      "duplicate_of": "97bf42d4cd748887",
+      "tags": [
+        "patching",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows Update",
+          "quote": "automatic repair through Windows Update"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a21f73d71afa3620",
+      "group": "vendors",
+      "source": "citrix",
+      "source_name": "Citrix",
+      "title": "Workload isolation goes beyond the network",
+      "url": "https://www.citrix.com/blogs/2026-12/workload-isolation-goes-beyond-the-network",
+      "published": "2026-12-21T15:07:22+00:00",
+      "excerpt": "Which workloads can safely share on-premises infrastructure? Learn to map trust boundaries, set placement rules, and validate isolation with evidence.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "virtual-desktops",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Citrix",
+          "quote": "Workload isolation goes beyond the network"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "workload isolation",
+          "quote": "validate isolation with evidence"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b34135b6b5a0c3a0",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Brings Sentinel Codeless Connectors to Azure Government in Preview",
+      "url": "https://petri.com/microsoft-sentinel-codeless-connectors-azure-government/",
+      "published": "2026-12-21T14:53:28+00:00",
+      "excerpt": "Key Takeaways: Microsoft has introduced Codeless Connector Framework support in public preview for Microsoft Sentinel in Azure Government. Government security teams can deploy supported integrations through Content Hub, reducing the need for manual GitHub imports. New connectors include Feedly, Lookout, Netskope, CrowdStrike Falcon, Salesforce, and AWS, expanding access to third-party security telemetry. Microsoft has announced the public preview of Codeless Connector Framework (CCF) support for Microsoft Sentinel in Azure Government. This feature allows public-sector organizations to deploy supported security integrations directly through Microsoft Sentinel Content Hub. This update addresses a challenge for government security teams that rely on third-party security tools but face additional deployment complexity in Azure Government environments. Previously, organizations had to download connector solution files from GitHub and manually import them into Sentinel. This process required additional effort to deploy integrations and maintain updates. With this new capability , eligible CCF solutions can be published directly to Content Hub, providing a more consistent experience acros",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Sentinel",
+          "quote": "Codeless Connector Framework support in public preview for Microsoft Sentinel in Azure Government"
+        }
+      ],
+      "ideas": [],
+      "headline": "Sentinel Codeless Connector Framework enters public preview in Azure Government",
+      "takeaway": "Government security teams can deploy supported connectors from Content Hub instead of manual GitHub imports. New connectors include CrowdStrike Falcon, Netskope, Lookout, Salesforce and AWS.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e6408b429164c8e6",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Gartner Finds Only 41% of Organizations Have Formal AI Governance Frameworks",
+      "url": "https://petri.com/ai-governance-41-percent-enterprises/",
+      "published": "2026-12-21T12:50:20+00:00",
+      "excerpt": "Key Takeaways: Only 41% of surveyed organizations have formal AI governance frameworks, despite 92% already using AI in business processes. Skills shortages remain a major obstacle, with 44% reporting insufficient AI governance expertise. Many enterprises struggle to measure AI’s financial value, with only 15% collectively tracking returns, total costs, and future expenses. Artificial intelligence adoption is accelerating across enterprises, but many organizations lack the governance structures needed to manage the technology effectively. According to a new survey by Gartner, only 41% of organizations have established a formal AI governance framework, despite 92% already using AI in at least one business process. The findings come from a survey of 697 AI leaders conducted in July and August 2026. They highlight a widening gap between enterprise AI deployment and the policies, expertise, and accountability needed to oversee it. Skills shortages slow AI governance adoption Gartner identified a shortage of qualified professionals as the biggest obstacle to implementing effective AI governance . This survey found that 44% of organizations cited insufficient AI governance expertise as t",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI governance",
+          "quote": "only 41% of organizations have established a formal AI governance framework"
+        }
+      ],
+      "headline": "Gartner: only 41% of organizations have formal AI governance",
+      "takeaway": "A survey of 697 AI leaders found 92% use AI in business processes, yet 44% lack governance expertise. It supports the case for governance work around Copilot rollouts.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "df344d43cf7473d7",
+      "group": "vendors",
+      "source": "omnissa",
+      "source_name": "Omnissa",
+      "title": "Wayland for Linux VDI is now GA in Omnissa Horizon 8",
+      "url": "https://www.omnissa.com/newsroom/blog/announcing-wayland-linux-vdi-ga/",
+      "published": null,
+      "excerpt": "Omnissa Horizon 8 2609 introduces GA Wayland support for Linux virtual desktops on RHEL 10.2 and Ubuntu 26.04. Explore benefits, supported features, and roadmap details.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "virtual-desktops"
+      ],
+      "products": [
+        {
+          "name": "Omnissa Horizon 8",
+          "quote": "Omnissa Horizon 8 2609 introduces GA Wayland support for Linux virtual desktops"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Wayland for Linux VDI",
+          "quote": "Wayland for Linux VDI is now GA"
+        }
+      ],
+      "headline": "Omnissa Horizon 8 2609 makes Wayland for Linux VDI generally available",
+      "takeaway": "Wayland support for Linux virtual desktops is GA on RHEL 10.2 and Ubuntu 26.04. Teams running Linux VDI can plan moves off X11-based desktops.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily Workplace Briefing. It's Tuesday, the twenty-second of December, twenty twenty-six. It's a quiet pre-holiday day, but there are still several items worth your attention, from a delayed Edge and Copilot sync feature to Linux virtual desktops, an Intune troubleshooting tool, a pair of government cloud updates, and a few notes on Windows itself and AI governance. Let's get into it.\n\nFirst up, Microsoft has pushed back the sync of passwords and browsing history between Edge and Copilot. According to a Microsoft 365 admin center post seen by Windows Latest, the opt-in feature will now begin rolling out worldwide on Windows and Mac in mid-January twenty twenty-seven, with completion expected by the end of February. It was originally due this month, and Microsoft quietly moved the date on December eighteenth. Once a user opts in, selected data stays synced across both apps for the signed-in account. That covers passwords, personal info, settings and browsing history. Payment information is excluded. Microsoft's argument is that this saves time and improves continuity, and the reasoning is fairly practical. Recent versions of Copilot for Windows eleven include a built-in browser, so a link opens right beside the conversation. If Copilot hands you a link to a shopping site and you're already signed in to it in Edge, you'd expect to be signed in there too, rather than starting from scratch. The sync is opt-in, which matters, but admins should not assume users will understand what they are agreeing to. The extra weeks are a chance to review the relevant policies, decide where this fits your data handling and password management rules, and prepare user messaging before the feature arrives. Watch the admin center for any further date changes.\n\nNext, Omnissa Horizon eight, release twenty-six zero nine, has made Wayland support for Linux virtual desktops generally available. The support covers Red Hat Enterprise Linux ten point two and Ubuntu twenty-six oh four. Omnissa's announcement also walks through the benefits, the supported features and roadmap details, so it's worth reading in full before you plan anything. The practical point is for teams running Linux VDI. Many of those desktops have relied on X eleven for years, and a generally available Wayland option gives you a supported path to begin planning a move rather than waiting indefinitely. Since the support is tied to specific distribution releases, the first step is checking which versions your Linux desktop pools run today, and whether you are able to move to those releases at all. After that, test your applications and user workflows under Wayland, and compare the supported feature list against what your users depend on, such as multiple monitors or particular peripherals, before committing to a migration schedule. The roadmap details are also worth noting, since they should tell you what is still to come.\n\nOn to troubleshooting. MSEndpointMgr has introduced an Intune Troubleshooter, a tool for making sense of the diagnostics collected from managed devices. The author makes a familiar point. Intune gives you more information than older management solutions ever did, but much of it is high level, and anyone who has used Configuration Manager knows the value of verbose logging. The tool targets the situations we all meet sooner or later: Autopilot provisioning failures, an application that keeps failing to install, and settings you are pushing from Intune that may not be applying in full, and if not, why. The post is lighthearted about the causes. Sometimes the cloud is to blame, sometimes it is the choice of a configuration service provider based Microsoft 365 apps install, and sometimes it is the colleague who pushes scripts to production without testing. It also notes that when something goes wrong, the end user often just clicks past the error screen if the option is there, and may only contact you later, once something is missing. Every good technician will go and collect the logs, but reading them raw is slow. Having a way to dig into the collected diagnostics quickly is useful, especially for help desks that spend a lot of time on these cases. If that sounds like your team, this one is worth a look.\n\nNow to government cloud. The Microsoft 365 Roadmap lists Copilot Cowork for GCC High, with general availability scheduled for January calendar year twenty twenty-seven. Cowork is meant to make delegating work easier. You describe the outcome you want, and it automatically grounds the work in your emails, meetings, messages, files and data. For GCC High tenants, this gives you a date to plan around. Start thinking about data access, permissions and governance now, because a tool that draws on that much user content will expose any oversharing problems already sitting in your environment. If files are shared more widely than they should be, an assistant that works across them will surface that quickly. Roadmap dates can move, so treat January as a planning target, and check which licensing and prerequisites apply to your tenant as more detail appears.\n\nStaying with government customers, Microsoft has announced the public preview of Codeless Connector Framework support for Microsoft Sentinel in Azure Government. Petri reports that public-sector security teams can now deploy supported integrations directly through the Sentinel Content Hub. This addresses a real pain point for teams that rely on third-party security tools but face extra deployment complexity in Azure Government. Previously, they had to download connector solution files from GitHub, import them manually into Sentinel, and then maintain updates by hand, which took additional effort. Now eligible solutions can be published directly to Content Hub, giving a more consistent experience across environments. New connectors include Feedly, Lookout, Netskope, CrowdStrike Falcon, Salesforce and AWS, which widens access to third-party security telemetry. It's a preview, so test before relying on it for production detections, and check that the specific connectors you need are among those supported.\n\nMoving to Windows itself, Microsoft has published a year-end note to Windows Insiders recapping its quality work. The author thanks Insiders for the builds they installed and the feedback they filed, and then lists the gains. Microsoft says Windows is now up to twenty percent more responsive, and that its memory optimization work makes multitasking on eight gigabyte PCs up to forty percent faster. It also cites reliability work across the kernel and drivers, File Explorer, and everyday apps, along with user-requested changes such as the ability to move the taskbar to the top or sides of the screen, and faster search. These are vendor claims, and the phrase up to does a lot of work. If you manage low-spec hardware, validate the gains on your own devices and workloads before you count on them, particularly if you are weighing hardware refreshes against software improvements.\n\nStaying with Windows, The Register reports that Windows Search has gained new actions in the Experimental Channel for Insiders, rolling out gradually last week. Users can perform calculations and unit conversions, connect to a VPN, adjust the taskbar position, or open Terminal or Command Prompt as an administrator. The publication notes that Search has recently benefited from performance improvements and a decluttering of its results, but it calls the new direction Notepadization, where a venerable component designed for one thing ends up a jack of all trades. The comparison is to Notepad, which gained formatting options and extra functions over the years. It's a preview feature and may change, but it shows Search becoming more of an action launcher than a file finder. Keep an eye on how those actions interact with your policies, especially anything touching VPN connections or elevated shells, and expect questions from users if the features reach release builds.\n\nFinally, a governance note. A new Gartner survey of six hundred ninety-seven AI leaders, conducted in July and August, found that only forty-one percent of organizations have a formal AI governance framework, even though ninety-two percent already use AI in at least one business process. Gartner identified a shortage of qualified people as the biggest obstacle, with forty-four percent citing insufficient governance expertise. Measuring value is also a struggle, with only fifteen percent collectively tracking returns, total costs and future expenses. The findings point to a widening gap between deployment and the policies, expertise and accountability needed to oversee it. For anyone rolling out Copilot, including the Cowork tools we just discussed, it's a reminder that policy, ownership and measurement need to keep pace with deployment.\n\nThat's the briefing for today. Thanks for listening, and enjoy the holiday break. I'll be back with more soon."
+}
