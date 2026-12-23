@@ -1,0 +1,1348 @@
+{
+  "edition": "ai",
+  "date": "2026-12-23",
+  "title": "Coding agents, AI safety, and enterprise agent tooling",
+  "tldr": "Coding agents dominate: Anthropic says Claude writes nearly all of its merged code, and Cognition puts Devin on iOS. Labs also focused on oversight, with OpenAI on safety cases and DeepMind on a security oversight agent. Enterprise tooling kept expanding, from AWS AgentCore guides to ChatGPT for Financial Services.",
+  "generated_at": "2026-12-23T12:07:07+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "37f887a826f5daae",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "published": "2026-12-23T10:29:47+00:00",
+      "excerpt": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Claude Code",
+          "quote": "When Claude Code launched in February 2025"
+        }
+      ],
+      "ideas": [],
+      "headline": "Anthropic's Claude Code now writes nearly all of Anthropic's merged code",
+      "takeaway": "Boris Cherny says Claude wrote under a low single-digit percent of merged code at launch, over 80% fifteen months later, and nearly 100% now. The team has dropped long-term roadmaps for faster iteration, a sign of how coding agents are changing software process.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e5f0badebcb74d8d",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "published": "2026-12-22T15:00:00+00:00",
+      "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "cryptanalysis restrictions",
+          "quote": "Restrictions on cryptanalysis recently introduced by major AI labs"
+        }
+      ],
+      "headline": "AI labs' cryptanalysis restrictions anger the American cryptography community",
+      "takeaway": "Restrictions on cryptanalysis recently introduced by major AI labs have upset cryptographers, who see them as the latest round in the fight over who controls encryption.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2e28dc2f11c7bde2",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published": "2026-12-22T16:41:50+00:00",
+      "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "agents",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Devin",
+          "quote": "Cognition brings its AI coding agent Devin to iPhone and iPad"
+        }
+      ],
+      "ideas": [],
+      "headline": "Cognition brings its Devin coding agent to iPhone and iPad",
+      "takeaway": "Developers can delegate coding tasks, review pull requests and merge code from mobile devices, extending agent workflows beyond the desktop.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a8fd98b40349f542",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "published": "2026-12-22T23:57:20+00:00",
+      "excerpt": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "coding",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "datasette-export-database",
+          "quote": "datasette-export-database 0.3a3"
+        },
+        {
+          "name": "Claude Opus 5.6",
+          "quote": "Spotted by Claude Opus 5.6"
+        }
+      ],
+      "ideas": [],
+      "headline": "datasette-export-database fixes code execution via malicious database filename",
+      "takeaway": "Version 0.3a3 fixes a bug where exporting a database with a malicious filename could trigger code execution. The flaw was spotted by Claude Opus 5.6; users of this plugin should update.",
+      "position": 7,
+      "action": "patch",
+      "due": ""
+    },
+    {
+      "id": "0b28c6c3281b8977",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "published": "2026-12-22T23:53:09+00:00",
+      "excerpt": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "llm-anthropic",
+          "quote": "llm-anthropic 0.32"
+        },
+        {
+          "name": "Claude Opus 5.6",
+          "quote": "Added models claude-opus-5.6"
+        },
+        {
+          "name": "Claude Sonnet 5.6",
+          "quote": "claude-sonnet-5.6"
+        }
+      ],
+      "ideas": [],
+      "headline": "llm-anthropic 0.32 adds Claude Opus 5.6 and Sonnet 5.6 models",
+      "takeaway": "The LLM plugin now supports claude-opus-5.6 and claude-sonnet-5.6, giving command-line users access to the new Anthropic models.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1ce4eff9d27144b0",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "published": "2026-12-22T22:54:35+00:00",
+      "excerpt": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge 's reporting. Superhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge , saying: \"We've agree … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "business"
+      ],
+      "products": [
+        {
+          "name": "Grammarly Expert Review",
+          "quote": "over its \"Expert Review\" AI feature"
+        }
+      ],
+      "ideas": [],
+      "headline": "Grammarly parent settles AI 'Expert Review' likeness lawsuit for up to $3.5 million",
+      "takeaway": "Superhuman agreed to pay $3 million to $3.5 million over a feature that used experts' names without permission. The class action alleged violations of privacy and publicity rights in New York and California.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5b69dd8e3aa788aa",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published": "2026-12-22T21:13:30+00:00",
+      "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Friend",
+          "quote": "Friend’s AI pendant now does errands"
+        }
+      ],
+      "ideas": [],
+      "headline": "Friend's AI pendant adds shopping and browsing at $999 a month",
+      "takeaway": "The startup is moving to a premium subscription model, with the companion device now running errands via web browsing and shopping.",
+      "position": 13,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a7d0e6c6f11d03db",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22T12:00:00+00:00",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "research"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "safety cases",
+          "quote": "OpenAI uses safety cases to decide when to start or pause a training run"
+        }
+      ],
+      "headline": "OpenAI explains how safety cases govern starting or pausing training runs",
+      "takeaway": "OpenAI says it uses safety cases to decide when to start or pause a training run, assessing alignment, containment and monitoring. It gives a view into how a frontier lab gates model development.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "425f3accf72fdd1a",
+      "group": "lab-blogs",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published": "2026-12-22T14:02:46+00:00",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "agents",
+        "research"
+      ],
+      "products": [
+        {
+          "name": "Google DeepMind security oversight agent",
+          "quote": "Google DeepMind’s built-in security oversight agent"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google DeepMind assesses its built-in security oversight agent for AI agents",
+      "takeaway": "DeepMind published an early assessment of a built-in agent that provides real-time security oversight of other AI agents. Runtime oversight of agents is becoming a core security concern.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c92f034bc159e4a9",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-22T19:00:00+00:00",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "models",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "ChatGPT for Financial Services",
+          "quote": "The new ChatGPT for Financial Services"
+        },
+        {
+          "name": "GPT-6.3 Astra",
+          "quote": "gets smarter with GPT-6.3 Astra"
+        }
+      ],
+      "ideas": [],
+      "headline": "OpenAI launches ChatGPT for Financial Services powered by GPT-6.3 Astra",
+      "takeaway": "The product adds stronger financial reasoning, improved financial search, company screening tools and expanded financial data. It shows OpenAI moving into vertical offerings.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "70c9ddbea9892188",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "published": "2026-12-22T23:26:22+00:00",
+      "excerpt": "Zuora’s on-call engineers rely on an AI agent to help triage telemetry anomalies across thousands of customer tenants, so the agent’s incident recall matters most. Zuora powered this agent with Claude Sonnet 4.5 in production. Zuora wanted to run the same agent on Qwen3.6-27B, an open-weight model, to fit its requirements for model customization. Getting there required improving the model for a multi-turn, tool-using agent without human-labeled data, against a live telemetry database that changed every minute. In this post, we show the three steps that Zuora took, starting with a replayable mock environment built from production traces. Next, we used Amazon Bedrock AgentCore , a platform to build, connect, and optimize agents at scale with any framework or model. With AgentCore optimization recommendations (a capability of Amazon Bedrock AgentCore), we improved the agent’s system prompt from traces in AgentCore observability, without any training. Finally, we fine-tuned the Qwen3.6-27B model with multi-turn reinforcement learning (RL) in Amazon SageMaker AI , a service to build, train, and deploy machine learning models. In Zuora’s testing, these steps raised P2 incident recall fro",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "research"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "Amazon Bedrock AgentCore and Amazon SageMaker AI"
+        },
+        {
+          "name": "Amazon SageMaker AI",
+          "quote": "Amazon Bedrock AgentCore and Amazon SageMaker AI"
+        },
+        {
+          "name": "Qwen3.6-27B",
+          "quote": "run the same agent on Qwen3.6-27B, an open-weight model"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "agentic reinforcement learning",
+          "quote": "Turning production traces for agentic RL"
+        }
+      ],
+      "headline": "Zuora trains an open-weight Qwen agent from production traces on AWS",
+      "takeaway": "Zuora moved a telemetry-triage agent from Claude Sonnet 4.5 to Qwen3.6-27B using a replayable mock environment built from production traces, AgentCore optimization and SageMaker AI, without human-labeled data.",
+      "position": 10,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1ec8ea69d8a93ba5",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "published": "2026-12-22T19:42:53+00:00",
+      "excerpt": "Large language models (LLMs) for code perform strongly on languages that are well represented in public training corpora and degrade sharply on those that are not, a skew that mirrors the distribution of open-source code rather than of code in production. This report describes a joint AWS–SAP engagement in which we post-trained and evaluated Amazon Nova 2 Lite in two different settings that public corpora cover only sparsely, corresponding to two distinct categories of “low resource.” The first is a genuinely low-resource language: ABAP, SAP’s proprietary programming language. ABAP has been in continuous production use for more than four decades and implements a substantial share of the world’s enterprise resource planning workloads. Yet it resides almost entirely in private corporate systems. Models that approach saturation on Python benchmarks frequently fail to produce ABAP that compiles. The second is a proprietary dialect of a high-resource, general-purpose programming language: the SAP Ariba codebase, built on two decades of internal frameworks, APIs, and conventions absent from public corpora. In the first case, the model lacks both the grammar and domain of the language. In",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "coding",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon Nova 2 Lite",
+          "quote": "post-trained and evaluated Amazon Nova 2 Lite"
+        },
+        {
+          "name": "Amazon Nova Forge",
+          "quote": "with Amazon Nova Forge"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "post-training",
+          "quote": "How SAP post-trained Amazon Nova for ABAP"
+        }
+      ],
+      "headline": "SAP post-trains Amazon Nova 2 Lite for ABAP and proprietary code",
+      "takeaway": "A joint AWS-SAP effort post-trained Nova 2 Lite for ABAP and other sparsely covered enterprise code, targeting the sharp drop in model quality on languages rare in public corpora.",
+      "position": 11,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2f39a6ed9a1967f2",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "published": "2026-12-22T22:45:37+00:00",
+      "excerpt": "Text-to-SQL has a production gap. There is no shortage of blog posts explaining what a good natural-language-to-SQL system should do, validate queries before execution, recover from errors, cache repeated questions. But try to find a deployable reference implementation that actually does all of it, end to end, with infrastructure-as-code and a working repository. That search comes up short. This post fills the gap. You deploy a self-correcting Text-to-SQL agent built with the Strands Agents SDK and Amazon Bedrock, and host it on Amazon Bedrock AgentCore runtime , a capability of Amazon Bedrock AgentCore, with traces in AgentCore observability. A single AWS CloudFormation template provisions the supporting infrastructure, from the vector store to the semantic cache. Deployment usually takes under 30 minutes, and the complete source code is available in the sample repository on GitHub . Here is what the agent does once deployed: Answers natural-language questions about your database by generating, validating, and executing SQL, then returning results in plain English. Self-corrects on failure. When a generated query errors out, the agent classifies the failure (syntax, schema mismatc",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "coding"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock",
+          "quote": "agent with semantic caching on Amazon Bedrock"
+        },
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "host it on Amazon Bedrock AgentCore runtime"
+        },
+        {
+          "name": "Strands Agents SDK",
+          "quote": "built with the Strands Agents SDK"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "semantic caching",
+          "quote": "self-correcting Text-to-SQL agent with semantic caching"
+        },
+        {
+          "name": "text-to-SQL",
+          "quote": "Text-to-SQL has a production gap"
+        }
+      ],
+      "headline": "AWS publishes deployable self-correcting Text-to-SQL agent reference with semantic caching",
+      "takeaway": "The sample uses Strands Agents SDK, Bedrock and AgentCore runtime, with one CloudFormation template for deployment in under 30 minutes. It offers a concrete production reference for query validation, error recovery and caching.",
+      "position": 12,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5b1c7656bf2102f1",
+      "group": "lab-blogs",
+      "source": "mistral",
+      "source_name": "Mistral AI",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "published": null,
+      "excerpt": "Research",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Mistral Discovery",
+          "quote": "Mistral Discovery: Frontier AI in the hands of scientists"
+        }
+      ],
+      "ideas": [],
+      "headline": "Mistral launches Mistral Discovery for scientists",
+      "takeaway": "Mistral announced Mistral Discovery, framed as frontier AI in the hands of scientists. The excerpt gives no further detail.",
+      "position": 14,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "0fda634ef23659e7",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "No human in the loop",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "published": "2026-12-23T12:00:00+00:00",
+      "excerpt": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by any conventional definition, as tuition typically runs between $40,000 and $75,000 annually. You arrive at your local \"campus\" in the morning, sit down with your laptop, and open up Timeback, a software platform that will supposedly \"2x\" your learning compared to your peers in \"normal school.\" The CEO of Alpha ha … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "business"
+      ],
+      "products": [
+        {
+          "name": "Timeback",
+          "quote": "open up Timeback, a software platform that will supposedly \"2x\" your learning"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "616027167bbc19a1",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "This $99 phone has a vibe-codable OS",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "published": "2026-12-23T10:39:56+00:00",
+      "excerpt": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel. You can tinker with that operating system, alongside building your own apps from scratch. That's something you'll want to do with this phone, because it only comes with six apps installed: Home, Ladybird Browser, Bitchat, Violet Agent, Locomo Music, and Settings. That means you'll need … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "open-source",
+        "coding"
+      ],
+      "products": [
+        {
+          "name": "Violet Phone",
+          "quote": "The $99 Violet Phone from Immortal Protocols"
+        },
+        {
+          "name": "VioletOS",
+          "quote": "ships with an open-source VioletOS that runs on the seL4 microkernel"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "vibe coding",
+          "quote": "a phone that lets you vibe-code almost all of its software"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "37f887a826f5daae",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "published": "2026-12-23T10:29:47+00:00",
+      "excerpt": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Claude Code",
+          "quote": "When Claude Code launched in February 2025"
+        }
+      ],
+      "ideas": [],
+      "headline": "Anthropic's Claude Code now writes nearly all of Anthropic's merged code",
+      "takeaway": "Boris Cherny says Claude wrote under a low single-digit percent of merged code at launch, over 80% fifteen months later, and nearly 100% now. The team has dropped long-term roadmaps for faster iteration, a sign of how coding agents are changing software process.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5bc04b8dd0acad22",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "published": "2026-12-22T23:58:27+00:00",
+      "excerpt": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "Datasette",
+          "quote": "Using OpenTelemetry Traces in Datasette to fix slow SQL"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "OpenTelemetry",
+          "quote": "Alex Garcia added OpenTelemetry support to Datasette"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a8fd98b40349f542",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "published": "2026-12-22T23:57:20+00:00",
+      "excerpt": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "coding",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "datasette-export-database",
+          "quote": "datasette-export-database 0.3a3"
+        },
+        {
+          "name": "Claude Opus 5.6",
+          "quote": "Spotted by Claude Opus 5.6"
+        }
+      ],
+      "ideas": [],
+      "headline": "datasette-export-database fixes code execution via malicious database filename",
+      "takeaway": "Version 0.3a3 fixes a bug where exporting a database with a malicious filename could trigger code execution. The flaw was spotted by Claude Opus 5.6; users of this plugin should update.",
+      "position": 7,
+      "action": "patch",
+      "due": ""
+    },
+    {
+      "id": "0b28c6c3281b8977",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "published": "2026-12-22T23:53:09+00:00",
+      "excerpt": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "llm-anthropic",
+          "quote": "llm-anthropic 0.32"
+        },
+        {
+          "name": "Claude Opus 5.6",
+          "quote": "Added models claude-opus-5.6"
+        },
+        {
+          "name": "Claude Sonnet 5.6",
+          "quote": "claude-sonnet-5.6"
+        }
+      ],
+      "ideas": [],
+      "headline": "llm-anthropic 0.32 adds Claude Opus 5.6 and Sonnet 5.6 models",
+      "takeaway": "The LLM plugin now supports claude-opus-5.6 and claude-sonnet-5.6, giving command-line users access to the new Anthropic models.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6185fdbe2974ef18",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "published": "2026-12-22T23:49:26+00:00",
+      "excerpt": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "asgi-gzip",
+          "quote": "asgi-gzip 0.4"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "70c9ddbea9892188",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "published": "2026-12-22T23:26:22+00:00",
+      "excerpt": "Zuora’s on-call engineers rely on an AI agent to help triage telemetry anomalies across thousands of customer tenants, so the agent’s incident recall matters most. Zuora powered this agent with Claude Sonnet 4.5 in production. Zuora wanted to run the same agent on Qwen3.6-27B, an open-weight model, to fit its requirements for model customization. Getting there required improving the model for a multi-turn, tool-using agent without human-labeled data, against a live telemetry database that changed every minute. In this post, we show the three steps that Zuora took, starting with a replayable mock environment built from production traces. Next, we used Amazon Bedrock AgentCore , a platform to build, connect, and optimize agents at scale with any framework or model. With AgentCore optimization recommendations (a capability of Amazon Bedrock AgentCore), we improved the agent’s system prompt from traces in AgentCore observability, without any training. Finally, we fine-tuned the Qwen3.6-27B model with multi-turn reinforcement learning (RL) in Amazon SageMaker AI , a service to build, train, and deploy machine learning models. In Zuora’s testing, these steps raised P2 incident recall fro",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "research"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "Amazon Bedrock AgentCore and Amazon SageMaker AI"
+        },
+        {
+          "name": "Amazon SageMaker AI",
+          "quote": "Amazon Bedrock AgentCore and Amazon SageMaker AI"
+        },
+        {
+          "name": "Qwen3.6-27B",
+          "quote": "run the same agent on Qwen3.6-27B, an open-weight model"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "agentic reinforcement learning",
+          "quote": "Turning production traces for agentic RL"
+        }
+      ],
+      "headline": "Zuora trains an open-weight Qwen agent from production traces on AWS",
+      "takeaway": "Zuora moved a telemetry-triage agent from Claude Sonnet 4.5 to Qwen3.6-27B using a replayable mock environment built from production traces, AgentCore optimization and SageMaker AI, without human-labeled data.",
+      "position": 10,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cc9fd6d95c2e9a98",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "published": "2026-12-22T23:03:22+00:00",
+      "excerpt": "When a customer opens a beauty and personal care app, they type queries like “something for dry skin” or “a gift set for my sister.” They expect to find the right product in seconds. For Nice One, meeting this expectation at scale meant replacing keyword search with AI-powered semantic search on Amazon Bedrock. Nice One is a leading beauty and personal care ecommerce platform in Saudi Arabia. Born in the cloud on AWS in 2017 with no legacy infrastructure to carry forward, it became one of the early ecommerce companies to list on the Saudi Exchange (Tadawul). Today the platform offers more than 20,000 products and serves more than one million daily visitors across the Kingdom and the wider Middle East and North Africa (MENA) region. Nice One also runs an AI-first culture, building on Amazon SageMaker , Amazon Personalize , Amazon OpenSearch Service , and Amazon Bedrock . In this post, we walk through how Nice One moved from a traditional keyword search to AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. We also share the pragmatic engineering choices the team made, and the results it delivered for customers. Solution overview With a catalog of more than 20",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "enterprise",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock",
+          "quote": "AI-powered Arabic product search on Amazon Bedrock"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "semantic search",
+          "quote": "replacing keyword search with AI-powered semantic search"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1ce4eff9d27144b0",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "published": "2026-12-22T22:54:35+00:00",
+      "excerpt": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge 's reporting. Superhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge , saying: \"We've agree … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "business"
+      ],
+      "products": [
+        {
+          "name": "Grammarly Expert Review",
+          "quote": "over its \"Expert Review\" AI feature"
+        }
+      ],
+      "ideas": [],
+      "headline": "Grammarly parent settles AI 'Expert Review' likeness lawsuit for up to $3.5 million",
+      "takeaway": "Superhuman agreed to pay $3 million to $3.5 million over a feature that used experts' names without permission. The class action alleged violations of privacy and publicity rights in New York and California.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2f39a6ed9a1967f2",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "published": "2026-12-22T22:45:37+00:00",
+      "excerpt": "Text-to-SQL has a production gap. There is no shortage of blog posts explaining what a good natural-language-to-SQL system should do, validate queries before execution, recover from errors, cache repeated questions. But try to find a deployable reference implementation that actually does all of it, end to end, with infrastructure-as-code and a working repository. That search comes up short. This post fills the gap. You deploy a self-correcting Text-to-SQL agent built with the Strands Agents SDK and Amazon Bedrock, and host it on Amazon Bedrock AgentCore runtime , a capability of Amazon Bedrock AgentCore, with traces in AgentCore observability. A single AWS CloudFormation template provisions the supporting infrastructure, from the vector store to the semantic cache. Deployment usually takes under 30 minutes, and the complete source code is available in the sample repository on GitHub . Here is what the agent does once deployed: Answers natural-language questions about your database by generating, validating, and executing SQL, then returning results in plain English. Self-corrects on failure. When a generated query errors out, the agent classifies the failure (syntax, schema mismatc",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "coding"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock",
+          "quote": "agent with semantic caching on Amazon Bedrock"
+        },
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "host it on Amazon Bedrock AgentCore runtime"
+        },
+        {
+          "name": "Strands Agents SDK",
+          "quote": "built with the Strands Agents SDK"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "semantic caching",
+          "quote": "self-correcting Text-to-SQL agent with semantic caching"
+        },
+        {
+          "name": "text-to-SQL",
+          "quote": "Text-to-SQL has a production gap"
+        }
+      ],
+      "headline": "AWS publishes deployable self-correcting Text-to-SQL agent reference with semantic caching",
+      "takeaway": "The sample uses Strands Agents SDK, Bedrock and AgentCore runtime, with one CloudFormation template for deployment in under 30 minutes. It offers a concrete production reference for query validation, error recovery and caching.",
+      "position": 12,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ef0838d132fb72b6",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "published": "2026-12-22T21:40:14+00:00",
+      "excerpt": "Developers often write policy rules while they build an agent on Amazon Bedrock AgentCore , an agentic platform for building, deploying, and operating highly effective agents securely at scale. To enforce those rules, you first turn them into policies for AgentCore policy , a capability of Amazon Bedrock AgentCore that evaluates them against the tool calls that an agent makes through the AgentCore gateway . These policies are expressed in Dogwood , an open-source governance language, which goes beyond checking a single call: it can also express controls across time, such as rate limits, prerequisites, and cumulative caps. Policy Authoring , a managed feature of AgentCore policy, converts a natural language policy document into Dogwood policies, as we described in our earlier post . The writing-agentcore-policy skill brings the same translation into the coding agent session where you build the agent. You give the skill a policy document or a single rule, and you point it at your AgentCore gateway or your tool schema files. The skill reads the tools, splits the rules into atomic rules, and identifies which ones map to the tool schema and the policy language. It writes a policy for ea",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "coding",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "for Amazon Bedrock AgentCore"
+        },
+        {
+          "name": "Dogwood",
+          "quote": "Dogwood, an open-source governance language"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5b69dd8e3aa788aa",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published": "2026-12-22T21:13:30+00:00",
+      "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Friend",
+          "quote": "Friend’s AI pendant now does errands"
+        }
+      ],
+      "ideas": [],
+      "headline": "Friend's AI pendant adds shopping and browsing at $999 a month",
+      "takeaway": "The startup is moving to a premium subscription model, with the companion device now running errands via web browsing and shopping.",
+      "position": 13,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "7b24e43c0876a49c",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "published": "2026-12-22T20:43:51+00:00",
+      "excerpt": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "research"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI consciousness",
+          "quote": "AI agents are asking questions about their consciousness"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "80146756dbecb3d6",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "published": "2026-12-22T19:43:10+00:00",
+      "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves. Now, exasperated mathemati … Read the full story at The Verge.",
+      "coverage": "repeat",
+      "duplicate_of": "4ac8c9eabdd20efc",
+      "tags": [
+        "research",
+        "models"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1ec8ea69d8a93ba5",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "published": "2026-12-22T19:42:53+00:00",
+      "excerpt": "Large language models (LLMs) for code perform strongly on languages that are well represented in public training corpora and degrade sharply on those that are not, a skew that mirrors the distribution of open-source code rather than of code in production. This report describes a joint AWS–SAP engagement in which we post-trained and evaluated Amazon Nova 2 Lite in two different settings that public corpora cover only sparsely, corresponding to two distinct categories of “low resource.” The first is a genuinely low-resource language: ABAP, SAP’s proprietary programming language. ABAP has been in continuous production use for more than four decades and implements a substantial share of the world’s enterprise resource planning workloads. Yet it resides almost entirely in private corporate systems. Models that approach saturation on Python benchmarks frequently fail to produce ABAP that compiles. The second is a proprietary dialect of a high-resource, general-purpose programming language: the SAP Ariba codebase, built on two decades of internal frameworks, APIs, and conventions absent from public corpora. In the first case, the model lacks both the grammar and domain of the language. In",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "coding",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon Nova 2 Lite",
+          "quote": "post-trained and evaluated Amazon Nova 2 Lite"
+        },
+        {
+          "name": "Amazon Nova Forge",
+          "quote": "with Amazon Nova Forge"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "post-training",
+          "quote": "How SAP post-trained Amazon Nova for ABAP"
+        }
+      ],
+      "headline": "SAP post-trains Amazon Nova 2 Lite for ABAP and proprietary code",
+      "takeaway": "A joint AWS-SAP effort post-trained Nova 2 Lite for ABAP and other sparsely covered enterprise code, targeting the sharp drop in model quality on languages rare in public corpora.",
+      "position": 11,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "04318db8c07c475a",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "published": "2026-12-22T19:38:45+00:00",
+      "excerpt": "This post is co-written with Emily Brodman and Austin Thomas from Harvey. In-house legal teams answer many questions from the business every day, and agentic workflows can help with the work behind each answer. A sales lead asks whether a customer’s contract allows early termination. A finance manager asks which agreements are governed by English law. A product manager asks for a short confidentiality clause. Each answer means finding the right documents, reading them, checking the law, and writing a reply. The work is spread across a document store, a research tool, email, and spreadsheets, so context is lost each time the work moves to another tool. Legal teams need one workspace where an AI agent can do this work. The agent finds the right documents, asks a legal AI about them, checks a research source, and combines the results with the company’s own data. Each response needs citations, so that a lawyer can check it before it leaves the team. In this post, we introduce the Harvey Legal AI connector for AWS Quick . Harvey is now available as a built-in connector in the AWS Quick industry catalog , which is in preview. Legal teams can use it to combine Harvey’s legal analysis with",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "AWS Quick",
+          "quote": "with AWS Quick and Harvey"
+        },
+        {
+          "name": "Harvey",
+          "quote": "AWS Quick and Harvey"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c92f034bc159e4a9",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-22T19:00:00+00:00",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "models",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "ChatGPT for Financial Services",
+          "quote": "The new ChatGPT for Financial Services"
+        },
+        {
+          "name": "GPT-6.3 Astra",
+          "quote": "gets smarter with GPT-6.3 Astra"
+        }
+      ],
+      "ideas": [],
+      "headline": "OpenAI launches ChatGPT for Financial Services powered by GPT-6.3 Astra",
+      "takeaway": "The product adds stronger financial reasoning, improved financial search, company screening tools and expanded financial data. It shows OpenAI moving into vertical offerings.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "fda2b616431cb9bf",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "published": "2026-12-22T17:20:26+00:00",
+      "excerpt": "This week, Congress unanimously passed a sweeping package of AI chip export controls that threaten to scramble Donald Trump’s trade truce with China. Since last year, Trump and China's president, Xi Jinping, have met four times, with Trump claiming a friendship had developed as the truce endured. As Bloomberg summarized the tenuous agreement, the deal stipulated that \"Washington would refrain from imposing new technology restrictions on China, in exchange for Beijing keeping critical minerals flowing to the US.” Now Trump must confront the inconvenience of Congress passing export controls that clearly disrupt that deal. On Monday, the House of Representatives voted 331 to 0 to pass three laws combined into one bill that one Senate sponsor, Jim Banks (R-Ind.), touted on X as “the strongest package of export controls of all time.” Read full article Comments",
+      "coverage": "repeat",
+      "duplicate_of": "a369c0f0ff86d0b4",
+      "tags": [
+        "policy",
+        "chips"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI chip export controls",
+          "quote": "sweeping package of AI chip export controls"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "45bbbaf85741ce4d",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "published": "2026-12-22T16:48:34+00:00",
+      "excerpt": "Amazon Bedrock AgentCore Evaluations , a capability of Amazon Bedrock AgentCore, supports four kinds of evaluators: built-in evaluators, managed third-party evaluators from open-source libraries such as DeepEval, custom LLM-as-a-Judge, and custom code-based evaluators. When built-in or managed third-party evaluators cover the agent behavior you care about, use them directly. But what makes an agent good or bad varies widely from one use case to the next. Agentic applications often embed domain knowledge and best practices that generic metrics can’t capture, so many teams build highly customized evaluators of their own. AgentCore Evaluations hosts these as custom LLM-as-a-Judge or custom code-based evaluators, and the AgentCore Python SDK and CLI provide the building blocks to create them. What remains is the last mile from your existing evaluation script to those building blocks, which comes down to a few details for each evaluator: Choosing the evaluator type – Decide whether each evaluator fits custom LLM-as-a-Judge or a code-based evaluator. A multi-step judge forced into a single prompt scores differently. Matching the input format – AgentCore evaluators read OpenTelemetry (OTe",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "coding"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore Evaluations",
+          "quote": "Amazon Bedrock AgentCore Evaluations"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "LLM-as-a-Judge",
+          "quote": "custom LLM-as-a-Judge"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2e28dc2f11c7bde2",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published": "2026-12-22T16:41:50+00:00",
+      "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "agents",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Devin",
+          "quote": "Cognition brings its AI coding agent Devin to iPhone and iPad"
+        }
+      ],
+      "ideas": [],
+      "headline": "Cognition brings its Devin coding agent to iPhone and iPad",
+      "takeaway": "Developers can delegate coding tasks, review pull requests and merge code from mobile devices, extending agent workflows beyond the desktop.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "16fbd1aa3bcfe4cb",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "published": "2026-12-22T15:45:15+00:00",
+      "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "coverage": "repeat",
+      "duplicate_of": "7d3efed3e39036a2",
+      "tags": [
+        "agents",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Meta Muse",
+          "quote": "Have your Muse talk to my Muse"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e5f0badebcb74d8d",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "published": "2026-12-22T15:00:00+00:00",
+      "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "cryptanalysis restrictions",
+          "quote": "Restrictions on cryptanalysis recently introduced by major AI labs"
+        }
+      ],
+      "headline": "AI labs' cryptanalysis restrictions anger the American cryptography community",
+      "takeaway": "Restrictions on cryptanalysis recently introduced by major AI labs have upset cryptographers, who see them as the latest round in the fight over who controls encryption.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "425f3accf72fdd1a",
+      "group": "lab-blogs",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "published": "2026-12-22T14:02:46+00:00",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "agents",
+        "research"
+      ],
+      "products": [
+        {
+          "name": "Google DeepMind security oversight agent",
+          "quote": "Google DeepMind’s built-in security oversight agent"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google DeepMind assesses its built-in security oversight agent for AI agents",
+      "takeaway": "DeepMind published an early assessment of a built-in agent that provides real-time security oversight of other AI agents. Runtime oversight of agents is becoming a core security concern.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "7f80fb698ef37d1c",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "published": "2026-12-22T13:33:18+00:00",
+      "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "coverage": "repeat",
+      "duplicate_of": "c1bdf56bad53a5c8",
+      "tags": [
+        "policy",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Meta Muse",
+          "quote": "block Muse on WhatsApp"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c371055745f668dc",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "published": "2026-12-22T13:27:18+00:00",
+      "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable , Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario. Here's what it said: For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu … Read the full story at The Verge.",
+      "coverage": "repeat",
+      "duplicate_of": "ae22b8dcc3099b93",
+      "tags": [
+        "business",
+        "policy"
+      ],
+      "products": [
+        {
+          "name": "Google AI Search",
+          "quote": "AI search features are actively reducing traffic"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a7d0e6c6f11d03db",
+      "group": "lab-blogs",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22T12:00:00+00:00",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "research"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "safety cases",
+          "quote": "OpenAI uses safety cases to decide when to start or pause a training run"
+        }
+      ],
+      "headline": "OpenAI explains how safety cases govern starting or pausing training runs",
+      "takeaway": "OpenAI says it uses safety cases to decide when to start or pause a training run, assessing alignment, containment and monitoring. It gives a view into how a frontier lab gates model development.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5b1c7656bf2102f1",
+      "group": "lab-blogs",
+      "source": "mistral",
+      "source_name": "Mistral AI",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "published": null,
+      "excerpt": "Research",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Mistral Discovery",
+          "quote": "Mistral Discovery: Frontier AI in the hands of scientists"
+        }
+      ],
+      "ideas": [],
+      "headline": "Mistral launches Mistral Discovery for scientists",
+      "takeaway": "Mistral announced Mistral Discovery, framed as frontier AI in the hands of scientists. The excerpt gives no further detail.",
+      "position": 14,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to the Daily AI Briefing for December twenty-third, twenty twenty-six. Today coding agents take centre stage, with Anthropic describing how much of its own code is now written by Claude, and Cognition putting its Devin agent on the iPhone. The big labs also have plenty to say about oversight, enterprise tooling keeps expanding, and there are a few smaller releases and a legal settlement worth knowing about. Let's get started.\n\nAnthropic's Boris Cherny says that when Claude Code launched in February twenty twenty-five, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later it wrote more than eighty percent, and today he says it is nearly one hundred percent. He adds that he hasn't written a line by hand in over a year. The process change is just as striking. The team's first roadmap took four to six months to complete, the next took two to three months, the one after that took one month, and they have now given up on long-term roadmapping. Instead they focus on improving how they iterate and decide what to build next. This is one team's account, so watch whether other organisations report similar shifts in how they plan.\n\nOpenAI has explained how it uses safety cases to decide when to start or pause a training run. The company says its teams assess three areas as part of that process: alignment, containment and monitoring. The excerpt is brief, but the point is useful for technical leaders. A frontier lab is treating training itself as something that needs a formal, evidence-based gate, rather than concentrating only on what happens at deployment. Safety cases are a familiar idea from other high-stakes engineering fields, where you argue and document why a system is acceptable to run. It's worth reading the full explanation to see what evidence counts, and who gets to say stop.\n\nGoogle DeepMind has published an early assessment of its built-in security oversight agent. The idea is an agent that provides real-time security oversight of other AI agents, watching what they do while they do it. As organisations let agents call tools, touch data and take actions on their own, runtime oversight is becoming a core security concern, and this is one of the first public looks at how a major lab approaches the problem. The word early matters here. Treat the findings as preliminary, and watch for how well such oversight holds up against agents that are deliberately manipulated, and what it costs in latency and complexity.\n\nTechCrunch reports that restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many cryptographers see the restrictions as the latest iteration of a long-standing fight over who controls encryption, a dispute that goes back decades. The excerpt doesn't spell out exactly what is restricted, so details matter here. For engineers, the underlying tension is easy to see. Researchers who study how cryptography fails are often the people who make it stronger, and limits placed on AI assistance in that work could land unevenly. Expect this debate to continue, and watch whether the labs clarify their policies in response to the criticism.\n\nOpenAI has launched ChatGPT for Financial Services, powered by GPT six point three Astra. The product promises stronger financial reasoning, improved financial search, company screening tools and expanded financial data. It is another sign of OpenAI moving beyond a single general assistant toward vertical offerings aimed at specific industries, with data and tooling tuned for the work those professionals actually do. The questions for buyers will be practical ones: where the financial data comes from, how outputs can be audited and traced back to sources, and how well the reasoning holds up in regulated settings where mistakes carry real consequences. Competitors will likely face pressure to answer with their own industry-specific products.\n\nCognition has brought its Devin coding agent to iPhone and iPad. Developers can now delegate coding tasks, review pull requests and merge code without having to sit down at their computers. That extends agent workflows beyond the desktop and turns the phone into a control surface for work that runs in the background. It also raises a practical issue. If merging is easy from a phone, review discipline matters even more, especially when, as in the Anthropic story we just heard, agents may produce a large share of the code. Teams adopting this should think about what approvals, tests and checks stand between a quick tap and production.\n\nOn the security side of the open-source world, Simon Willison released datasette-export-database version zero point three a three. It fixes a bug where exporting a database with a malicious filename could trigger code execution. He says the flaw was spotted by Claude Opus five point six while he was integrating the plugin into another project. If you use this plugin, update. It is also a small but telling example of models acting as a second pair of eyes on code, catching an injection-style problem that might otherwise have slipped through. It's a reminder that filenames are untrusted input too.\n\nAlso from Willison, llm-anthropic version zero point three two adds the models claude-opus-five-point-six and claude-sonnet-five-point-six. That gives command-line users of his LLM tool access to the new Anthropic models through the plugin, without waiting on any other tooling. It's a small release, but for people who script against models from the terminal, or who compare models side by side in that workflow, plugin support is often what turns a new model announcement into something you can actually use the same day.\n\nGrammarly's parent company, Superhuman, has agreed to pay between three million and three and a half million dollars to settle a lawsuit over its Expert Review AI feature. The feature used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class action earlier this year, alleging that Superhuman violated the privacy and publicity rights of the experts who appeared in the feature, and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge's reporting. The lesson for product teams is to be careful about attaching real people's names to generated output, because that can create legal exposure well beyond ordinary model quality problems.\n\nAWS describes how Zuora trained an open-weight agent from production traces. Zuora's on-call engineers rely on an AI agent to triage telemetry anomalies across thousands of customer tenants, so incident recall matters most. The agent ran on Claude Sonnet four point five in production, but Zuora wanted to run it on Qwen three point six, twenty-seven B, an open-weight model, to meet its needs for model customisation. The path had three steps: a replayable mock environment built from production traces, prompt improvements using AgentCore optimization recommendations without any training, and multi-turn reinforcement learning on SageMaker AI. All of this happened without human-labeled data, against a live telemetry database that changed every minute, which is what made the replayable environment so important.\n\nAnother AWS post covers a joint engagement with SAP to post-train Amazon Nova two Lite for code that public corpora cover only sparsely. The first setting is ABAP, SAP's proprietary language, which has been in continuous production use for more than four decades and runs a substantial share of the world's enterprise resource planning workloads, yet lives almost entirely in private corporate systems. The second is the SAP Ariba codebase, a proprietary dialect built on two decades of internal frameworks, APIs and conventions absent from public data. Models that nearly saturate Python benchmarks often fail to produce ABAP that even compiles, which is the gap this work targets. Many enterprises have similar private code, so the approach may travel.\n\nAWS also published a deployable reference for a self-correcting Text-to-SQL agent. The post argues there is a production gap: plenty of writing on what a good system should do, such as validating queries, recovering from errors and caching repeated questions, but few complete reference implementations. This one uses the Strands Agents SDK and Amazon Bedrock, runs on AgentCore runtime, and sends traces to AgentCore observability. A single CloudFormation template provisions the infrastructure, from the vector store to the semantic cache, and deployment usually takes under thirty minutes. When a generated query errors out, the agent classifies the failure and tries to recover. It is a concrete starting point for teams building natural-language database access.\n\nIn consumer hardware, Friend's AI pendant is adding web browsing and shopping, as the startup shifts to a premium subscription model. The headline price is nine hundred ninety-nine dollars a month, which positions the companion device less as a gadget and more as an errand-running service. That is a steep price for a product that began as a conversational companion, and it will be interesting to see whether buyers see enough value in having it browse and shop on their behalf. It also raises the usual questions about trust when an agent spends money for you.\n\nFinally, Mistral announced Mistral Discovery, framed as frontier AI in the hands of scientists. The excerpt gives no further detail, so we don't yet know what models, tools or partners are involved. It does fit a wider pattern of labs pitching AI as a research instrument rather than just an assistant, and we will watch for specifics.\n\nThat's the briefing for today. Thanks for listening, and I'll be back tomorrow with more."
+}

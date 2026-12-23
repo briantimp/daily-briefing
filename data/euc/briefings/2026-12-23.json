@@ -1,0 +1,713 @@
+{
+  "edition": "euc",
+  "date": "2026-12-23",
+  "title": "Quiet Day: Roadmap Items and Malicious AI Skills",
+  "tldr": "A light news day, led by Vercel removing thousands of malicious AI agent skills that delivered Windows credential-stealing malware. Several Microsoft 365 Roadmap items for early 2027 touch Purview DLP for AI and non-Microsoft apps, plus a new Edge policy. Autopilot ESP behavior and Windows 11 AI app gating round out the day.",
+  "generated_at": "2026-12-23T12:08:20+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "c5835fe25836bdf3",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "published": "2026-12-22T16:32:08+00:00",
+      "excerpt": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Vercel skills.sh",
+          "quote": "Vercel's skills.sh rankings"
+        }
+      ],
+      "ideas": [],
+      "headline": "Vercel removes 9,100 malicious AI skills delivering Windows infostealers",
+      "takeaway": "Attackers flooded Vercel's skills.sh rankings with thousands of malicious AI agent skills that deliver Windows malware stealing browser data, crypto wallets and gaming sessions. Admins should consider whether developers or users on managed endpoints install third-party AI agent skills.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e052965d3e9eed60",
+      "group": "news",
+      "source": "patchmypc",
+      "source_name": "Patch My PC",
+      "title": "What does “Try again” do in Windows Autopilot?",
+      "url": "https://patchmypc.com/blog/what-does-try-again-do-in-windows-autopilot/?utm_term=rss",
+      "published": "2026-12-23T10:01:30+00:00",
+      "excerpt": "When you click Try again after Apps fails on the Windows Autopilot Enrollment Status Page (ESP), does Intune actually try to install the app again? Back in 2022, I wrote Retry Win32 App Lola Retry . If that blue button could force a reinstall, I could have saved myself a lot of typing. What does Try again do? Try again restarts the ESP timer and asks Windows to check the unfinished steps again. Windows keeps the completed steps and can start another sync with Intune. The Intune Management Extension (IME) still decides whether to run the Win32 installer again. Clicking the button doesn’t force a new download or another install. When does a little more time help? Say the ESP is waiting for ten required Win32 apps. At 10:00 , it times out at 9 of 10 . You click Try again . A minute later, all ten apps show as installed. Did the IME just install the last app in a minute? Have a look at when the installer started. The IME started the installer at 9:58 . It was still running when you clicked the button. At 10:01 the IME reported success, and the ESP picked up the result. The installer ran once. Why can the same Apps error come straight back? At 9 of 10 , you can’t tell from the count alo",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "autopilot",
+        "intune",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows Autopilot",
+          "quote": "What does “Try again” do in Windows Autopilot?"
+        },
+        {
+          "name": "Enrollment Status Page",
+          "quote": "Windows Autopilot Enrollment Status Page (ESP)"
+        },
+        {
+          "name": "Microsoft Intune",
+          "quote": "does Intune actually try to install the app again?"
+        },
+        {
+          "name": "Intune Management Extension",
+          "quote": "The Intune Management Extension (IME) still decides whether to run the Win32 installer again"
+        }
+      ],
+      "ideas": [],
+      "headline": "What the Autopilot ESP 'Try again' button actually does",
+      "takeaway": "Try again restarts the ESP timer and rechecks unfinished steps, but does not force the Intune Management Extension to reinstall Win32 apps. Useful for troubleshooting slow app installs during provisioning.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "71931e9506a44397",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Paint and Notepad have been account-free since Windows 1.0, but Windows 11 now wants a Microsoft account before you can use their AI tools",
+      "url": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/",
+      "published": "2026-12-22T15:00:11+00:00",
+      "excerpt": "Image Creator in Paint and the writing tools in Notepad are both prominent buttons in their respective apps, but to use them, Microsoft first needs you to sign in, as the company’s support pages say. If you use Windows 11 with a local account, old-school drawing, cropping, and typing still work, but most of the AI buttons don’t. And on most PCs, signing in isn’t enough, as these tools run in the cloud and use AI credits that need a paid Microsoft 365 plan. Imagine my surprise when I learned that on Windows 11, Paint was letting me use AI to erase a red circle for no charge. But when I tried to generate an image, it asked me to subscribe to Microsoft 365 before I had begun describing it. In fact, all seven writing commands I tried in Notepad asked me to subscribe first . Microsoft started backtracking on the Copilot branding in Windows 11 because of user feedback. Well, I decided to see which AI features were still accessible without paying a dime. So I opened up my Legion 5 Pro running Windows 11 26H2 and got to work with Paint and Notepad. Both of my apps were signed in to the same account, and the plan was shown as Microsoft 365 (Free) . Paint and Notepad work without a Microsoft",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "copilot",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Paint",
+          "quote": "Image Creator in Paint"
+        },
+        {
+          "name": "Notepad",
+          "quote": "the writing tools in Notepad"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11 now wants a Microsoft account"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 Paint and Notepad AI tools require sign-in and paid plan",
+      "takeaway": "AI features such as Image Creator and Notepad writing tools need a Microsoft account, and on most PCs a paid Microsoft 365 plan for AI credits. Expect user questions on local-account and managed devices.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b8de17277938812b",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "I looked inside Windows 11’s “5GB” Copilot app and found Edge’s Internet Explorer mode files and Skype parts, though it’s far smaller",
+      "url": "https://www.windowslatest.com/2026/12/23/i-looked-inside-windows-11s-5gb-copilot-app-and-found-edges-internet-explorer-mode-files-and-skype-parts-though-its-far-smaller/",
+      "published": "2026-12-22T21:52:06+00:00",
+      "excerpt": "If Copilot is installed on your PC, open Windows Search or the Start menu, type Installed apps , and try to locate it. You might notice that Windows says Copilot is using almost 5GB of storage. In my case, it’s 4.76GB , compared to 4.98GB for Ubuntu, which I installed for the Windows Subsystem for Linux (WSL). That really made me wonder. How is something like Copilot using almost as much storage as Ubuntu on WSL? In my research, I realized that you shouldn’t take the storage figures in Settings at face value for many “AI” apps, including Copilot, ChatGPT, Edge, and Chrome. I tested all of these apps by analyzing files, binaries, logs, registry values, and running processes on my PC (Windows 11 Build 26300.10251). Now, I’ve complained about Microsoft turning Copilot into yet another copy of Edge , so before I dug into Copilot’s disk usage, I wondered how much space Microsoft Edge itself was taking up. And to my surprise, Windows put Edge at 4.77GB . Funnily enough, that’s exactly what Windows 11 had shown me for Copilot before it dropped to 4.76GB. For comparison, Google Chrome showed up at just 0.51GB, and as you might know, all three apps are based on Chromium. Turns out, I could ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Copilot app for Windows 11",
+          "quote": "Windows 11’s “5GB” Copilot app"
+        },
+        {
+          "name": "Microsoft Edge",
+          "quote": "Edge’s Internet Explorer mode files"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 Copilot app's reported 5GB size is overstated",
+      "takeaway": "An analysis finds the storage figure in Settings for Copilot is misleading, and the app bundles Edge-derived components. Relevant context for app footprint questions.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "95825af66153aadb",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
+      "published": "2026-12-23T00:15:15+00:00",
+      "excerpt": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts that contain supported sensitive information types Restricting sensitive prompts from being sent to Bing for web search GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "copilot",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Purview Data Loss Prevention",
+          "quote": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork"
+        },
+        {
+          "name": "Microsoft Cowork",
+          "quote": "Data Loss Prevention for Microsoft Cowork"
+        },
+        {
+          "name": "Microsoft 365 Copilot",
+          "quote": "single policy across Microsoft 365 Copilot and Cowork"
+        }
+      ],
+      "ideas": [],
+      "headline": "Purview DLP extends to Microsoft Cowork with a single Copilot policy",
+      "takeaway": "One DLP policy will cover both Microsoft 365 Copilot and Cowork, blocking labeled knowledge sources, sensitive prompts and sensitive prompts sent to Bing web search. GA is planned for January 2027.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "523693f1a20b91e1",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Purview: Data Loss Prevention-Data Security for non-Microsoft connected apps",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575286",
+      "published": "2026-12-23T00:13:34+00:00",
+      "excerpt": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app ie Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, Cisco Webex. The conditions and applications supported for each of these applications vary. GA date: March CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Purview Data Loss Prevention",
+          "quote": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app"
+        }
+      ],
+      "ideas": [],
+      "headline": "Purview DLP and auto-labeling extend to non-Microsoft connected apps",
+      "takeaway": "DLP and auto-labeling will cover apps such as Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS and Webex, with supported conditions varying per app. GA is planned for March 2027.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "15c3be4c12b89587",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Edge: User education for clearing browsing data on exit with policy control",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583416",
+      "published": "2026-12-23T00:15:15+00:00",
+      "excerpt": "Microsoft Edge shows a warning when the browser closes, a notice in the password save and update bubble, and a banner on the Passwords settings page when an organization requires clear browsing data on exit. Administrators can turn these messages on or off with the new ClearBrowsingDataOnExitEducationEnabled policy. This policy does not change what ClearBrowsingDataOnExit deletes. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "security",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "Microsoft Edge: User education for clearing browsing data on exit with policy control"
+        },
+        {
+          "name": "ClearBrowsingDataOnExitEducationEnabled",
+          "quote": "new ClearBrowsingDataOnExitEducationEnabled policy"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge adds policy to control clear-on-exit user warnings",
+      "takeaway": "The new ClearBrowsingDataOnExitEducationEnabled policy toggles warnings and banners shown when an organization enforces clearing browsing data on exit. It does not change what gets deleted. GA is planned for January 2027.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "01e64f6008f1b8e2",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "SharePoint: AI-powered workflows",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
+      "published": "2026-12-23T00:15:15+00:00",
+      "excerpt": "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes. AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document is uploaded to a SharePoint library, a workflow can review it against business requirements, identify potential issues, and notify the appropriate people. AI steps in workflows consume Copilot Credits. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "sharepoint-onedrive",
+        "copilot",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "SharePoint",
+          "quote": "SharePoint: AI-powered workflows"
+        },
+        {
+          "name": "Copilot Credits",
+          "quote": "AI steps in workflows consume Copilot Credits"
+        }
+      ],
+      "ideas": [],
+      "headline": "SharePoint AI-powered workflows to reach GA in January 2027",
+      "takeaway": "Users can build workflows in natural language that combine AI steps with existing actions, triggered by events or schedules. AI steps consume Copilot Credits, which matters for cost planning.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6b787a04bd18b515",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Teams: My Teams chat files is now a special folder in OneDrive",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582563",
+      "published": "2026-12-23T00:11:16+00:00",
+      "excerpt": "Files shared by users in Teams chats are stored in the Microsoft Teams chat files folder under My Files in OneDrive. This is now a special folder in OneDrive, which means users can rename the folder as they want. GA date: February CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "teams",
+        "sharepoint-onedrive",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Teams",
+          "quote": "My Teams chat files is now a special folder in OneDrive"
+        },
+        {
+          "name": "OneDrive",
+          "quote": "special folder in OneDrive"
+        }
+      ],
+      "ideas": [],
+      "headline": "Teams chat files folder becomes renameable special folder in OneDrive",
+      "takeaway": "The Microsoft Teams chat files folder in OneDrive becomes a special folder that users can rename. GA is planned for February 2027.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "e052965d3e9eed60",
+      "group": "news",
+      "source": "patchmypc",
+      "source_name": "Patch My PC",
+      "title": "What does “Try again” do in Windows Autopilot?",
+      "url": "https://patchmypc.com/blog/what-does-try-again-do-in-windows-autopilot/?utm_term=rss",
+      "published": "2026-12-23T10:01:30+00:00",
+      "excerpt": "When you click Try again after Apps fails on the Windows Autopilot Enrollment Status Page (ESP), does Intune actually try to install the app again? Back in 2022, I wrote Retry Win32 App Lola Retry . If that blue button could force a reinstall, I could have saved myself a lot of typing. What does Try again do? Try again restarts the ESP timer and asks Windows to check the unfinished steps again. Windows keeps the completed steps and can start another sync with Intune. The Intune Management Extension (IME) still decides whether to run the Win32 installer again. Clicking the button doesn’t force a new download or another install. When does a little more time help? Say the ESP is waiting for ten required Win32 apps. At 10:00 , it times out at 9 of 10 . You click Try again . A minute later, all ten apps show as installed. Did the IME just install the last app in a minute? Have a look at when the installer started. The IME started the installer at 9:58 . It was still running when you clicked the button. At 10:01 the IME reported success, and the ESP picked up the result. The installer ran once. Why can the same Apps error come straight back? At 9 of 10 , you can’t tell from the count alo",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "autopilot",
+        "intune",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows Autopilot",
+          "quote": "What does “Try again” do in Windows Autopilot?"
+        },
+        {
+          "name": "Enrollment Status Page",
+          "quote": "Windows Autopilot Enrollment Status Page (ESP)"
+        },
+        {
+          "name": "Microsoft Intune",
+          "quote": "does Intune actually try to install the app again?"
+        },
+        {
+          "name": "Intune Management Extension",
+          "quote": "The Intune Management Extension (IME) still decides whether to run the Win32 installer again"
+        }
+      ],
+      "ideas": [],
+      "headline": "What the Autopilot ESP 'Try again' button actually does",
+      "takeaway": "Try again restarts the ESP timer and rechecks unfinished steps, but does not force the Intune Management Extension to reinstall Win32 apps. Useful for troubleshooting slow app installs during provisioning.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "01e64f6008f1b8e2",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "SharePoint: AI-powered workflows",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583886",
+      "published": "2026-12-23T00:15:15+00:00",
+      "excerpt": "Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes. AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document is uploaded to a SharePoint library, a workflow can review it against business requirements, identify potential issues, and notify the appropriate people. AI steps in workflows consume Copilot Credits. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "sharepoint-onedrive",
+        "copilot",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "SharePoint",
+          "quote": "SharePoint: AI-powered workflows"
+        },
+        {
+          "name": "Copilot Credits",
+          "quote": "AI steps in workflows consume Copilot Credits"
+        }
+      ],
+      "ideas": [],
+      "headline": "SharePoint AI-powered workflows to reach GA in January 2027",
+      "takeaway": "Users can build workflows in natural language that combine AI steps with existing actions, triggered by events or schedules. AI steps consume Copilot Credits, which matters for cost planning.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "95825af66153aadb",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583635",
+      "published": "2026-12-23T00:15:15+00:00",
+      "excerpt": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork. This integration helps protect sensitive AI interactions by: Preventing the use of labeled knowledge sources Blocking prompts that contain supported sensitive information types Restricting sensitive prompts from being sent to Bing for web search GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "copilot",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Purview Data Loss Prevention",
+          "quote": "Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork"
+        },
+        {
+          "name": "Microsoft Cowork",
+          "quote": "Data Loss Prevention for Microsoft Cowork"
+        },
+        {
+          "name": "Microsoft 365 Copilot",
+          "quote": "single policy across Microsoft 365 Copilot and Cowork"
+        }
+      ],
+      "ideas": [],
+      "headline": "Purview DLP extends to Microsoft Cowork with a single Copilot policy",
+      "takeaway": "One DLP policy will cover both Microsoft 365 Copilot and Cowork, blocking labeled knowledge sources, sensitive prompts and sensitive prompts sent to Bing web search. GA is planned for January 2027.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "15c3be4c12b89587",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Edge: User education for clearing browsing data on exit with policy control",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583416",
+      "published": "2026-12-23T00:15:15+00:00",
+      "excerpt": "Microsoft Edge shows a warning when the browser closes, a notice in the password save and update bubble, and a banner on the Passwords settings page when an organization requires clear browsing data on exit. Administrators can turn these messages on or off with the new ClearBrowsingDataOnExitEducationEnabled policy. This policy does not change what ClearBrowsingDataOnExit deletes. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "security",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "Microsoft Edge: User education for clearing browsing data on exit with policy control"
+        },
+        {
+          "name": "ClearBrowsingDataOnExitEducationEnabled",
+          "quote": "new ClearBrowsingDataOnExitEducationEnabled policy"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge adds policy to control clear-on-exit user warnings",
+      "takeaway": "The new ClearBrowsingDataOnExitEducationEnabled policy toggles warnings and banners shown when an organization enforces clearing browsing data on exit. It does not change what gets deleted. GA is planned for January 2027.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "523693f1a20b91e1",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Purview: Data Loss Prevention-Data Security for non-Microsoft connected apps",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=575286",
+      "published": "2026-12-23T00:13:34+00:00",
+      "excerpt": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app ie Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS, Cisco Webex. The conditions and applications supported for each of these applications vary. GA date: March CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Purview Data Loss Prevention",
+          "quote": "Microsoft Purview Data Loss Prevention and Auto-labeling capabilities extend to non-Microsoft connected app"
+        }
+      ],
+      "ideas": [],
+      "headline": "Purview DLP and auto-labeling extend to non-Microsoft connected apps",
+      "takeaway": "DLP and auto-labeling will cover apps such as Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS and Webex, with supported conditions varying per app. GA is planned for March 2027.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6b787a04bd18b515",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Teams: My Teams chat files is now a special folder in OneDrive",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582563",
+      "published": "2026-12-23T00:11:16+00:00",
+      "excerpt": "Files shared by users in Teams chats are stored in the Microsoft Teams chat files folder under My Files in OneDrive. This is now a special folder in OneDrive, which means users can rename the folder as they want. GA date: February CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "teams",
+        "sharepoint-onedrive",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Teams",
+          "quote": "My Teams chat files is now a special folder in OneDrive"
+        },
+        {
+          "name": "OneDrive",
+          "quote": "special folder in OneDrive"
+        }
+      ],
+      "ideas": [],
+      "headline": "Teams chat files folder becomes renameable special folder in OneDrive",
+      "takeaway": "The Microsoft Teams chat files folder in OneDrive becomes a special folder that users can rename. GA is planned for February 2027.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "729c4a50f65502ae",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Planner: Undo and redo in unified plans",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583108",
+      "published": "2026-12-23T00:10:49+00:00",
+      "excerpt": "You can now undo and redo changes in unified plans in Microsoft Planner. If you make an edit by mistake, such as changing a task's details, moving a task, or deleting something, you can quickly reverse it with undo. If you change your mind, use redo to apply the change again. This makes it easier to correct mistakes and update your plan with confidence. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Planner",
+          "quote": "Planner: Undo and redo in unified plans"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b8de17277938812b",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "I looked inside Windows 11’s “5GB” Copilot app and found Edge’s Internet Explorer mode files and Skype parts, though it’s far smaller",
+      "url": "https://www.windowslatest.com/2026/12/23/i-looked-inside-windows-11s-5gb-copilot-app-and-found-edges-internet-explorer-mode-files-and-skype-parts-though-its-far-smaller/",
+      "published": "2026-12-22T21:52:06+00:00",
+      "excerpt": "If Copilot is installed on your PC, open Windows Search or the Start menu, type Installed apps , and try to locate it. You might notice that Windows says Copilot is using almost 5GB of storage. In my case, it’s 4.76GB , compared to 4.98GB for Ubuntu, which I installed for the Windows Subsystem for Linux (WSL). That really made me wonder. How is something like Copilot using almost as much storage as Ubuntu on WSL? In my research, I realized that you shouldn’t take the storage figures in Settings at face value for many “AI” apps, including Copilot, ChatGPT, Edge, and Chrome. I tested all of these apps by analyzing files, binaries, logs, registry values, and running processes on my PC (Windows 11 Build 26300.10251). Now, I’ve complained about Microsoft turning Copilot into yet another copy of Edge , so before I dug into Copilot’s disk usage, I wondered how much space Microsoft Edge itself was taking up. And to my surprise, Windows put Edge at 4.77GB . Funnily enough, that’s exactly what Windows 11 had shown me for Copilot before it dropped to 4.76GB. For comparison, Google Chrome showed up at just 0.51GB, and as you might know, all three apps are based on Chromium. Turns out, I could ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Copilot app for Windows 11",
+          "quote": "Windows 11’s “5GB” Copilot app"
+        },
+        {
+          "name": "Microsoft Edge",
+          "quote": "Edge’s Internet Explorer mode files"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 Copilot app's reported 5GB size is overstated",
+      "takeaway": "An analysis finds the storage figure in Settings for Copilot is misleading, and the app bundles Edge-derived components. Relevant context for app footprint questions.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c5835fe25836bdf3",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "published": "2026-12-22T16:32:08+00:00",
+      "excerpt": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Vercel skills.sh",
+          "quote": "Vercel's skills.sh rankings"
+        }
+      ],
+      "ideas": [],
+      "headline": "Vercel removes 9,100 malicious AI skills delivering Windows infostealers",
+      "takeaway": "Attackers flooded Vercel's skills.sh rankings with thousands of malicious AI agent skills that deliver Windows malware stealing browser data, crypto wallets and gaming sessions. Admins should consider whether developers or users on managed endpoints install third-party AI agent skills.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "fb7d08eafc37c911",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Microsoft summons the ghost of Windows XP to close out 2026",
+      "url": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157",
+      "published": "2026-12-22T16:05:00+00:00",
+      "excerpt": "Microsoft closed out 2026 with a year-end message to Windows Insiders that paired a nostalgic Windows XP wallpaper with a reference to Microsoft's \"commitment to Windows quality\" that might get critics going, especially in light of the OS's ongoing update bugs. The throwback free wallpaper pack comes in the form of what the company calls \"Windows Insider Horizon Theme,\" but it bears a distinct resemblance to the \"Bliss\" desktop background, which became the default for Windows XP. Charles \"Chuck\" O'Rear, who passed away earlier this month at the age of 84 , took the image. It showed a saturated blue sky with white clouds over rolling green hills near California's Napa Valley in 1996. Thirty years after the original photo, a Windows 11-ized version is available, with the green hills replaced by a green-hued bloom on a blue sky background. It's nice enough, and Windows boss Pavan Davuluri offered it as a thank you to Windows Insiders for their efforts over the past year. Davuluri wrote in March about a \"commitment to Windows quality,\" and Windows customers would be forgiven for hoping for something a bit more than a big bitmap from the company to make up for the succession of emergenc",
+      "coverage": "repeat",
+      "duplicate_of": "0976aba094ba32ce",
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows Insider Horizon Theme",
+          "quote": "what the company calls \"Windows Insider Horizon Theme,\""
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "71931e9506a44397",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Paint and Notepad have been account-free since Windows 1.0, but Windows 11 now wants a Microsoft account before you can use their AI tools",
+      "url": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/",
+      "published": "2026-12-22T15:00:11+00:00",
+      "excerpt": "Image Creator in Paint and the writing tools in Notepad are both prominent buttons in their respective apps, but to use them, Microsoft first needs you to sign in, as the company’s support pages say. If you use Windows 11 with a local account, old-school drawing, cropping, and typing still work, but most of the AI buttons don’t. And on most PCs, signing in isn’t enough, as these tools run in the cloud and use AI credits that need a paid Microsoft 365 plan. Imagine my surprise when I learned that on Windows 11, Paint was letting me use AI to erase a red circle for no charge. But when I tried to generate an image, it asked me to subscribe to Microsoft 365 before I had begun describing it. In fact, all seven writing commands I tried in Notepad asked me to subscribe first . Microsoft started backtracking on the Copilot branding in Windows 11 because of user feedback. Well, I decided to see which AI features were still accessible without paying a dime. So I opened up my Legion 5 Pro running Windows 11 26H2 and got to work with Paint and Notepad. Both of my apps were signed in to the same account, and the plan was shown as Microsoft 365 (Free) . Paint and Notepad work without a Microsoft",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "copilot",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Paint",
+          "quote": "Image Creator in Paint"
+        },
+        {
+          "name": "Notepad",
+          "quote": "the writing tools in Notepad"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11 now wants a Microsoft account"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows 11 Paint and Notepad AI tools require sign-in and paid plan",
+      "takeaway": "AI features such as Image Creator and Notepad writing tools need a Microsoft account, and on most PCs a paid Microsoft 365 plan for AI credits. Expect user questions on local-account and managed devices.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f43f8ef408aab26d",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "The 10 Best Identity Threat Detection and Response (ITDR) Solutions",
+      "url": "https://petri.com/10-best-identity-threat-detection-and-response-solutions/",
+      "published": "2026-12-22T13:49:34+00:00",
+      "excerpt": "Attackers rarely break in anymore. They log in. Stolen passwords, hijacked session tokens, abused service accounts and misconfigured delegation give them valid access, and from there Active Directory (AD) and Microsoft Entra ID become the fastest route to the rest of the business. Endpoint and network tools were not built to see that kind of activity, because to them it looks like a normal user doing normal things. Identity threat detection and response (ITDR) closes that gap. A good ITDR solution watches the identity layer itself, spots the techniques attackers use once they have a foothold, and acts before a compromised account becomes a compromised domain. The best ones go further and help you put the directory back into a trusted state afterwards, because stopping an attack does not undo the backdoors, group changes and policy edits it left behind. This list covers solutions that go beyond native logging and sign-in risk policies. In short, tools that: Detect identity-based attacks such as Kerberoasting, DCSync, DCShadow, Golden Ticket, password spraying and session hijacking in real time. Cover hybrid identity, including on-premises AD, Entra ID and, increasingly, other identi",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "identity",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Entra ID",
+          "quote": "Active Directory (AD) and Microsoft Entra ID become the fastest route"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Identity threat detection and response",
+          "quote": "Identity threat detection and response (ITDR) closes that gap"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to the Daily Workplace Briefing. It's Wednesday, the twenty-third of December, twenty twenty-six. It's a lighter news day, led by a malware campaign aimed at AI agent skills. After that we'll go through several Microsoft 365 Roadmap items for early twenty twenty-seven, including Purview data protection for AI and non-Microsoft apps, a new Edge policy, and SharePoint workflows. Then an Autopilot troubleshooting detail and a couple of Windows 11 AI app stories round out the day.\n\nWe start with security. According to BleepingComputer, threat actors flooded the top of Vercel's skills dot sh rankings with thousands of malicious AI agent skills, and Vercel has removed roughly nine thousand one hundred of them. The skills were designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. The tactic is familiar from package registries and browser extension stores: attackers game the popularity rankings so their content looks trusted and gets installed. For administrators, the first question is whether developers or other users on managed endpoints install third-party AI agent skills at all. If they do, those skills are effectively code running with the user's permissions, and a skill is not much different from any other script pulled from the internet. Browser data and saved sessions are exactly what an infostealer wants, and that material can lead to token theft and account compromise well beyond the single device. Check what your endpoint protection can see, review whether developer machines are covered by the same controls as everyone else, and consider setting policy on where agent tooling may come from. Even though the gaming targets sound consumer-focused, a browser profile on a work device often holds corporate sign-ins.\n\nNext, the first of three Purview items from the Microsoft 365 Roadmap. Data Loss Prevention is expanding to Microsoft Cowork, so data security admins can use a single policy across Microsoft 365 Copilot and Cowork. The policy can prevent the use of labeled knowledge sources, block prompts that contain supported sensitive information types, and restrict sensitive prompts from being sent to Bing for web search. General availability is planned for January twenty twenty-seven. The practical value is one policy instead of two, which keeps AI governance simpler and reduces the chance of gaps between tools. If you already use sensitivity labels, now is a good time to check that your labeling is mature enough, because blocking labeled knowledge sources only works if content is actually labeled. Review which sensitive information types you rely on, since the blocking applies to supported types. Also think about what users will see when a prompt is blocked, so your help desk is ready with a clear explanation rather than a flood of tickets.\n\nThe second Purview item reaches beyond Microsoft's own services. Data Loss Prevention and auto-labeling capabilities will extend to non-Microsoft connected apps, including Google Workspace, Box, Dropbox, Salesforce, ServiceNow, AWS and Cisco Webex. Microsoft notes that the conditions and applications supported for each of these vary, so don't assume feature parity across them. General availability is planned for March twenty twenty-seven. For organizations with a mixed SaaS estate, this could bring data protection under one policy framework instead of separate tools per vendor, and auto-labeling in particular could help classify content that lives outside Microsoft 365. The details to watch are the per-app support matrix once documentation lands, along with licensing requirements, which the roadmap entry doesn't spell out. It also makes sense to start inventorying which of these apps hold sensitive data in your environment, so you can prioritize when the capability arrives.\n\nThird on the Microsoft side, a small but useful Edge policy. When an organization requires clearing browsing data on exit, Edge shows a warning when the browser closes, a notice in the password save and update bubble, and a banner on the Passwords settings page. A new policy, ClearBrowsingDataOnExitEducationEnabled, lets administrators turn these messages on or off. Importantly, it does not change what the existing ClearBrowsingDataOnExit policy deletes, so it controls only the messaging, not the behavior. General availability is planned for January twenty twenty-seven. If you enforce clear-on-exit and get complaints about lost passwords or confusing prompts, the warnings may be worth keeping, since they tell users why their data disappears. If they just add noise, you now have a switch. Either way, test with a pilot group first and see how users react.\n\nAnother January item is SharePoint AI-powered workflows. Users can build workflows in natural language and combine AI steps with existing workflow actions, triggered by events or schedules. Microsoft's example is a new document uploaded to a library, where a workflow reviews it against business requirements, identifies potential issues, and notifies the appropriate people. The AI steps can analyze and reason over SharePoint content, which is what makes this more than simple automation. The cost point matters: AI steps in these workflows consume Copilot Credits. That means a popular workflow on a busy library could drive consumption in ways its owner doesn't anticipate, since every uploaded document might trigger a billable step. Plan for governance, ownership and credit monitoring before enabling it widely, and decide who is allowed to build these workflows in the first place.\n\nNow a practical note for Autopilot engineers, from Patch My PC. When the Enrollment Status Page fails on Apps and you click Try again, does Intune actually try to install the app again? The answer is no. Try again restarts the ESP timer and asks Windows to check the unfinished steps again. Windows keeps the completed steps and can start another sync with Intune, but the Intune Management Extension still decides whether to run the Win32 installer again. Clicking the button doesn't force a new download or another install. The article gives an example with ten required Win32 apps where the ESP times out at nine of ten. You click Try again, and a minute later all ten show as installed. It looks like the button fixed it, but the installer had actually started at two minutes before the timeout and was still running when you clicked. It reported success shortly after, and the ESP simply picked up the result. The installer ran once. The lesson is to check when the installer started before concluding the button did anything. A little more time helps when an install is genuinely still in progress. And if the same Apps error comes straight back, the count of nine of ten alone won't tell you why, so you'll need the logs to see what the extension actually did.\n\nTurning to the Windows 11 client, Windows Latest looked at Paint and Notepad AI features. Image Creator in Paint and the writing tools in Notepad are prominent buttons, but Microsoft requires sign-in with a Microsoft account to use them, as its support pages say. On a local account, old-school drawing, cropping and typing still work, but most of the AI buttons don't. Signing in often isn't enough either, because these tools run in the cloud and use AI credits that need a paid Microsoft 365 plan on most PCs. The author, on Windows 11 twenty-six H two with the plan shown as Microsoft 365 Free, could use Paint's AI erase at no charge, but image generation asked for a subscription before he had even described the image, and all seven Notepad writing commands he tried asked him to subscribe first. The article also notes that Microsoft has started backtracking on Copilot branding in Windows 11 because of user feedback. Expect questions from users on local-account and managed devices about why these buttons are visible but don't work, and decide whether to hide or block them.\n\nAnother roadmap item concerns OneDrive. Files shared by users in Teams chats are stored in the Microsoft Teams chat files folder under My Files. That folder becomes a special folder in OneDrive, which means users can rename it as they want. General availability is planned for February twenty twenty-seven. It's a minor change, but renamed folders can confuse support staff and any scripts or documentation that look for the default name, so note it now for your knowledge base.\n\nFinally, another Windows Latest piece, on the Copilot app. If you open Installed apps, Windows says Copilot is using almost five gigabytes of storage, four point seven six in the author's case, compared with four point nine eight for Ubuntu on the Windows Subsystem for Linux. Windows put Edge at four point seven seven, while Chrome showed just half a gigabyte, even though all three are based on Chromium. After analyzing files, binaries, logs, registry values and running processes on Windows 11 build twenty-six three hundred, the author concluded that storage figures in Settings shouldn't be taken at face value for many AI apps, including Copilot, ChatGPT, Edge and Chrome. He also notes that Copilot has become another copy of Edge, bundling Edge-derived components. If someone asks about app footprint on small disks, treat the Settings number with caution before blaming Copilot.\n\nThat's the briefing for today. Thanks for listening, and have a good rest of your day."
+}
