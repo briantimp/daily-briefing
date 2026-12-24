@@ -1,0 +1,438 @@
+{
+  "edition": "euc",
+  "date": "2026-12-24",
+  "title": "Unpatched SMB flaw leads the day",
+  "tldr": "Microsoft published mitigations for an unpatched Windows SMB flaw that can expose shared files without valid credentials. Elsewhere, Microsoft announced new AI-driven security tooling in Perception, and Edge and WinUI each got minor updates.",
+  "generated_at": "2026-12-24T12:17:16+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "662b21fd7f2d6ad1",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "published": "2026-12-24T10:50:25+00:00",
+      "excerpt": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Server Message Block (SMB)",
+          "quote": "unpatched flaw in the Server Message Block (SMB) network file-sharing protocol"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "takeaway": "An unpatched flaw in SMB lets attackers read, modify or delete shared files without valid credentials. No patch is available yet, so admins should review and apply Microsoft's mitigations on exposed file shares.",
+      "position": 1,
+      "action": "act_now",
+      "due": ""
+    },
+    {
+      "id": "2cb318e0b258656d",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Expands Perception With AI-Powered Threat Hunting and Remediation",
+      "url": "https://petri.com/microsoft-perception-ai-security-playbooks/",
+      "published": "2026-12-23T14:17:18+00:00",
+      "excerpt": "Key Takeaways: Microsoft has introduced new Perception playbooks for web application testing, threat hunting, and security remediation. The new capabilities target AI-driven threats, including activity associated with the ARTEX offensive framework. Automated investigations and remediation recommendations aim to reduce analyst workloads, while administrators retain control over changes. Microsoft has announced new AI-powered security capabilities in Microsoft Perception, designed to help organizations defend against increasingly sophisticated cyberattacks involving agentic offensive frameworks such as ARTEX. The new features expand automated vulnerability assessment, threat hunting, incident investigation, and remediation capabilities within Microsoft’s security ecosystem. According to Microsoft Threat Intelligence, both nation-state actors and cybercriminals are using ARTEX and similar frameworks to automate attack workflows and adapt their techniques. Microsoft identified 12,551 publicly accessible hosts potentially associated with ARTEX across 71 countries between October 1 and December 21. These figures represent suspected infrastructure, not confirmed attacks or compromised org",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Perception",
+          "quote": "new AI-powered security capabilities in Microsoft Perception"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "AI-powered threat hunting",
+          "quote": "playbooks for web application testing, threat hunting, and security remediation"
+        }
+      ],
+      "headline": "Microsoft adds AI threat hunting and remediation playbooks to Perception",
+      "takeaway": "New Perception playbooks cover web app testing, threat hunting and remediation, aimed at AI-driven threats such as the ARTEX offensive framework. Admins keep control over changes, and the playbooks aim to reduce analyst workload.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "fadffcd0ce6d718b",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“There’s a lot of bugs,” Microsoft says of WinUI, as Windows 11’s native apps can eat more RAM when you resize them, and it’s now fixing them",
+      "url": "https://www.windowslatest.com/2026/12/23/microsoft-confirms-winui-bugs-as-windows-11s-native-apps-can-eat-more-ram-when-you-resize-them-and-its-now-fixing-them/",
+      "published": "2026-12-23T12:27:10+00:00",
+      "excerpt": "WinUI apps are native and supposed to use fewer resources, but as I’ve been reporting for a long time, they’re certainly not bug-free, and even Microsoft admitted it at Ignite 2026 . When I wrote about Microsoft’s plans to cut WinUI’s RAM usage back in July, I mentioned that we didn’t have the numbers to tell you whether an app using 300MB would come down to 250MB or 200MB. Well, we’ve finally got some numbers. Developer David Zerbe (Raiken) discovered a memory leak in WinUI’s LinearGradientBrush and reported it to Microsoft on December 15 . He also wrote the test that resized a WinUI app’s window from 500 to 1,500 pixels and brought it back to 500 pixels. Hemant Kumar, who works at Microsoft, used a version of Zerbe’s test to measure the leak. By the time the window was back to its original size, an app with practically nothing in it was using an additional 138.7MB of memory! Now, this was a stress test with a rather complicated background, and it was not expected behavior. Thankfully, it looks like the problem is finally fixed, as a fix merged into WinUI’s GitHub development branch on December 22 addresses this specific behavior. For those unaware, WinUI is now open-source , so y",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "WinUI",
+          "quote": "Windows 11's native apps can eat more RAM when you resize them"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft acknowledges WinUI memory leaks and is working on fixes",
+      "takeaway": "A reported LinearGradientBrush leak added about 138.7MB to a near-empty WinUI app after a window resize. Microsoft is fixing WinUI bugs that can raise RAM use in native Windows 11 apps.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5be6197622bd8b09",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft used Claude to rebuild a built-in Windows 11 app as a web app, not native WinUI, and part of its code is called “VibePhotos”",
+      "url": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/",
+      "published": "2026-12-23T22:42:16+00:00",
+      "excerpt": "In April 2025, Microsoft boss Satya Nadella famously said that 20% to 30% of the code at the company was written by AI , and that did not go over well with the audience. Some wondered if the CEO was making stuff up, as most of us had no clue how much of an app we actually used was written by AI. Well, now we have one such example, and this time, Microsoft has openly declared that it used AI to rebuild the Gallery in Windows 11’s built-in Photos app. Interestingly, the company also admitted that it began the rewrite with Claude Code before moving to GitHub Copilot. “Its front end was written primarily by AI agents,” the company noted, referring to Gallery. The new Gallery in the Windows 11 Photos app | Image courtesy of Windows Latest Microsoft actually calls part of the Photos app “VibePhotos.” Yes, seriously! I’ve reverse-engineered the Photos app (WebView2 + WebGL) and Photo Viewer (native), and I can’t tell you how many lines were written by Claude Code. But when I went through Photos version 26.228.1122.3 on Windows 11 Build 26300, I found that Microsoft had named part of its C++ code VibePhotos . I even found references to two source files called VibePhotosUtilities.cpp and Vi",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 Photos app",
+          "quote": "rebuild the Gallery in Windows 11's built-in Photos app"
+        },
+        {
+          "name": "Claude Code",
+          "quote": "began the rewrite with Claude Code before moving to GitHub Copilot"
+        },
+        {
+          "name": "GitHub Copilot",
+          "quote": "before moving to GitHub Copilot"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft rebuilt Windows 11 Photos Gallery as a web app using AI",
+      "takeaway": "Microsoft says AI agents, starting with Claude Code and then GitHub Copilot, wrote most of the front end of the new Gallery in Photos. The app uses WebView2 and WebGL rather than native WinUI.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "0d486547fc74d272",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Edge: Modernized network error pages",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583239",
+      "published": "2026-12-24T00:00:52+00:00",
+      "excerpt": "Microsoft Edge is modernizing its built-in network error pages with updated visual styling and accessibility improvements using the latest Edge UI design system. Existing error page functionality, offline behavior, and enterprise policies remain unchanged. GA date: February CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "Microsoft Edge is modernizing its built-in network error pages"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge modernizes network error pages, GA February 2027",
+      "takeaway": "Edge's built-in network error pages get updated styling and accessibility improvements. Functionality, offline behavior and enterprise policies stay unchanged.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "662b21fd7f2d6ad1",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "published": "2026-12-24T10:50:25+00:00",
+      "excerpt": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Server Message Block (SMB)",
+          "quote": "unpatched flaw in the Server Message Block (SMB) network file-sharing protocol"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "takeaway": "An unpatched flaw in SMB lets attackers read, modify or delete shared files without valid credentials. No patch is available yet, so admins should review and apply Microsoft's mitigations on exposed file shares.",
+      "position": 1,
+      "action": "act_now",
+      "due": ""
+    },
+    {
+      "id": "0d486547fc74d272",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Edge: Modernized network error pages",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583239",
+      "published": "2026-12-24T00:00:52+00:00",
+      "excerpt": "Microsoft Edge is modernizing its built-in network error pages with updated visual styling and accessibility improvements using the latest Edge UI design system. Existing error page functionality, offline behavior, and enterprise policies remain unchanged. GA date: February CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "Microsoft Edge is modernizing its built-in network error pages"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge modernizes network error pages, GA February 2027",
+      "takeaway": "Edge's built-in network error pages get updated styling and accessibility improvements. Functionality, offline behavior and enterprise policies stay unchanged.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5be6197622bd8b09",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft used Claude to rebuild a built-in Windows 11 app as a web app, not native WinUI, and part of its code is called “VibePhotos”",
+      "url": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/",
+      "published": "2026-12-23T22:42:16+00:00",
+      "excerpt": "In April 2025, Microsoft boss Satya Nadella famously said that 20% to 30% of the code at the company was written by AI , and that did not go over well with the audience. Some wondered if the CEO was making stuff up, as most of us had no clue how much of an app we actually used was written by AI. Well, now we have one such example, and this time, Microsoft has openly declared that it used AI to rebuild the Gallery in Windows 11’s built-in Photos app. Interestingly, the company also admitted that it began the rewrite with Claude Code before moving to GitHub Copilot. “Its front end was written primarily by AI agents,” the company noted, referring to Gallery. The new Gallery in the Windows 11 Photos app | Image courtesy of Windows Latest Microsoft actually calls part of the Photos app “VibePhotos.” Yes, seriously! I’ve reverse-engineered the Photos app (WebView2 + WebGL) and Photo Viewer (native), and I can’t tell you how many lines were written by Claude Code. But when I went through Photos version 26.228.1122.3 on Windows 11 Build 26300, I found that Microsoft had named part of its C++ code VibePhotos . I even found references to two source files called VibePhotosUtilities.cpp and Vi",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 Photos app",
+          "quote": "rebuild the Gallery in Windows 11's built-in Photos app"
+        },
+        {
+          "name": "Claude Code",
+          "quote": "began the rewrite with Claude Code before moving to GitHub Copilot"
+        },
+        {
+          "name": "GitHub Copilot",
+          "quote": "before moving to GitHub Copilot"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft rebuilt Windows 11 Photos Gallery as a web app using AI",
+      "takeaway": "Microsoft says AI agents, starting with Claude Code and then GitHub Copilot, wrote most of the front end of the new Gallery in Photos. The app uses WebView2 and WebGL rather than native WinUI.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8203e94228acb6f0",
+      "group": "news",
+      "source": "directions",
+      "source_name": "Directions on Microsoft",
+      "title": "Tenant or Tenancy – Which Is It?",
+      "url": "https://www.directionsonmicrosoft.com/tenant-or-tenancy-which-is-it/",
+      "published": "2026-12-23T21:41:37+00:00",
+      "excerpt": "When we researched our report on Entra ID and its multitenant capabilities ( Entra ID Eases Inter-Tenant Collaboration, but Little Else ), we couldn’t help but notice that Microsoft was using the word tenant wrong. In fact, most technology companies use the term “tenant” incorrectly in user interfaces and documentation. While misuse of the term is unlikely to change, it’s worth being aware, especially when it comes to licensing. It all started when “multitenant applications” became the standard term used to describe multiple customers accessing one set of services at the same time. Multitenant software became the norm for service providers, as it allowed multiple customers to have their own instance of hosted applications, without doubling the resources needed to run each instance. The problem is that the colloquial use of “tenant” for software is at odds with the original legal definitions of the word, which can become a problem when getting into the pedantic world of licensing and software audits. The original use of the term “multitenant” was likely itself a misnomer, as each instance of the software is a tenancy, while the organization with the rights to access it referred to a",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "identity",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Entra ID",
+          "quote": "our report on Entra ID and its multitenant capabilities"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "multitenancy",
+          "quote": "multitenant applications became the standard term"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "141c3164f7d26210",
+      "group": "news",
+      "source": "directions",
+      "source_name": "Directions on Microsoft",
+      "title": "It’s the 19th and You’re Out of AI",
+      "url": "https://www.directionsonmicrosoft.com/its-the-19th-and-youre-out-of-ai/",
+      "published": "2026-12-23T21:14:52+00:00",
+      "excerpt": "When your best people run out of AI, it’s an outage, not a cost control. Every company has a star seller. Picture yours once she has gone all in on AI. Her CRM is wired to an AI assistant that never logs off. It drafts the quotes, reads the RFPs, checks the pricing and catches the mistakes she used to make at eleven at night. She answers five RFPs in the time one used to take, and she handles inbound customer requests while they run. Her boss noticed. She got a bigger territory and a bigger number, because she could carry both. The company’s forecast now assumes the AI version of her. Then comes the 19th. She has three proposals due by Friday, and the assistant stops in the middle of the second one. The message on her screen says she has used her AI allotment for the month. She has hit the cap, and it will not reset until the 1st. She calls her boss in a panic. Her boss is furious and calls the CEO. So do twenty-five other department heads, on the same day, because every allotment in the company started on the same date and the heaviest users all run out together. Every one of them has critical work on the line and their best people stopped cold. They all tell the CEO the same thin",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "licensing",
+        "copilot"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI usage caps",
+          "quote": "She has hit the cap, and it will not reset until the 1st"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3a9d881103d6ce48",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Best Enterprise Performance Management Tools in Microsoft 365",
+      "url": "https://petri.com/best-performance-management-tools-in-microsoft-365/",
+      "published": "2026-12-23T16:58:25+00:00",
+      "excerpt": "Key Takeaways: Performance ratings and manager feedback often live in spreadsheets, SharePoint lists and HR tools that IT never approved. That leaves some of the company’s most sensitive data outside the access controls and audit trails IT applies to every other workload. Native Microsoft 365 tools can run a simple review cycle, though enterprise programs tend to outgrow them. A Teams-native platform keeps performance data inside the identity boundary IT already manages, and a seven-step checklist helps you govern whichever route you choose. Where does your organization’s performance review data actually live? If you run IT for a large Microsoft 365 tenant, the honest answer is probably “in a lot of places.” Ratings sit in Excel files on OneDrive. Calibration notes travel by email. A business unit runs its reviews in a SaaS tool your team has never assessed. None of that is unusual, and all of it is a governance problem, because performance data is some of the most sensitive information a company holds. In this article, we’ll look at why the problem keeps coming back and compare two ways to solve it inside Microsoft 365 . We’ll finish with a checklist you can apply to either one. W",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "teams",
+        "sharepoint-onedrive"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Teams",
+          "quote": "A Teams-native platform keeps performance data inside the identity boundary"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2cb318e0b258656d",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Expands Perception With AI-Powered Threat Hunting and Remediation",
+      "url": "https://petri.com/microsoft-perception-ai-security-playbooks/",
+      "published": "2026-12-23T14:17:18+00:00",
+      "excerpt": "Key Takeaways: Microsoft has introduced new Perception playbooks for web application testing, threat hunting, and security remediation. The new capabilities target AI-driven threats, including activity associated with the ARTEX offensive framework. Automated investigations and remediation recommendations aim to reduce analyst workloads, while administrators retain control over changes. Microsoft has announced new AI-powered security capabilities in Microsoft Perception, designed to help organizations defend against increasingly sophisticated cyberattacks involving agentic offensive frameworks such as ARTEX. The new features expand automated vulnerability assessment, threat hunting, incident investigation, and remediation capabilities within Microsoft’s security ecosystem. According to Microsoft Threat Intelligence, both nation-state actors and cybercriminals are using ARTEX and similar frameworks to automate attack workflows and adapt their techniques. Microsoft identified 12,551 publicly accessible hosts potentially associated with ARTEX across 71 countries between October 1 and December 21. These figures represent suspected infrastructure, not confirmed attacks or compromised org",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Perception",
+          "quote": "new AI-powered security capabilities in Microsoft Perception"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "AI-powered threat hunting",
+          "quote": "playbooks for web application testing, threat hunting, and security remediation"
+        }
+      ],
+      "headline": "Microsoft adds AI threat hunting and remediation playbooks to Perception",
+      "takeaway": "New Perception playbooks cover web app testing, threat hunting and remediation, aimed at AI-driven threats such as the ARTEX offensive framework. Admins keep control over changes, and the playbooks aim to reduce analyst workload.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f23629fdb896b64e",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Azure Boost Adds 400 Gbps Networking and Guest RDMA Preview",
+      "url": "https://petri.com/azure-boost-400gbps-networking-rdma/",
+      "published": "2026-12-23T12:40:40+00:00",
+      "excerpt": "Key Takeaways: Azure Boost now supports up to 400 Gbps networking on select Azure virtual machines, targeting demanding AI and distributed workloads. Supported Azure VMs offer up to 20 GB/s remote storage throughput and 800,000 IOPS, while higher local storage figures remain engineering demonstrations. Guest RDMA is now in public preview, enabling lower-latency data transfers between supported virtual machines. Microsoft has announced new capabilities for Azure Boost, expanding networking, storage, and infrastructure acceleration across Azure virtual machines. These updates are designed to improve performance for AI applications, databases, and high-performance computing workloads. Azure Boost offloads virtualization, networking, and storage operations from host CPUs to specialized hardware and software, freeing additional processing resources for customer workloads. Microsoft says approximately 50% of Azure’s infrastructure is now Azure Boost-enabled, with the technology included in every new Azure VM series. Azure Boost expands networking and storage performance One of the biggest improvements is increased network bandwidth. Microsoft says its largest Esv7 and Edsv7 virtual machi",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "virtual-desktops"
+      ],
+      "products": [
+        {
+          "name": "Azure Boost",
+          "quote": "Azure Boost now supports up to 400 Gbps networking"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "fadffcd0ce6d718b",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“There’s a lot of bugs,” Microsoft says of WinUI, as Windows 11’s native apps can eat more RAM when you resize them, and it’s now fixing them",
+      "url": "https://www.windowslatest.com/2026/12/23/microsoft-confirms-winui-bugs-as-windows-11s-native-apps-can-eat-more-ram-when-you-resize-them-and-its-now-fixing-them/",
+      "published": "2026-12-23T12:27:10+00:00",
+      "excerpt": "WinUI apps are native and supposed to use fewer resources, but as I’ve been reporting for a long time, they’re certainly not bug-free, and even Microsoft admitted it at Ignite 2026 . When I wrote about Microsoft’s plans to cut WinUI’s RAM usage back in July, I mentioned that we didn’t have the numbers to tell you whether an app using 300MB would come down to 250MB or 200MB. Well, we’ve finally got some numbers. Developer David Zerbe (Raiken) discovered a memory leak in WinUI’s LinearGradientBrush and reported it to Microsoft on December 15 . He also wrote the test that resized a WinUI app’s window from 500 to 1,500 pixels and brought it back to 500 pixels. Hemant Kumar, who works at Microsoft, used a version of Zerbe’s test to measure the leak. By the time the window was back to its original size, an app with practically nothing in it was using an additional 138.7MB of memory! Now, this was a stress test with a rather complicated background, and it was not expected behavior. Thankfully, it looks like the problem is finally fixed, as a fix merged into WinUI’s GitHub development branch on December 22 addresses this specific behavior. For those unaware, WinUI is now open-source , so y",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "WinUI",
+          "quote": "Windows 11's native apps can eat more RAM when you resize them"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft acknowledges WinUI memory leaks and is working on fixes",
+      "takeaway": "A reported LinearGradientBrush leak added about 138.7MB to a near-empty WinUI app after a window resize. Microsoft is fixing WinUI bugs that can raise RAM use in native Windows 11 apps.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily Workplace Briefing. It's Thursday, the twenty-fourth of December, twenty twenty-six. Today we have an unpatched SMB flaw with mitigations from Microsoft, new AI-driven security playbooks in Microsoft Perception, a WinUI memory leak and its fix, a modest update to Edge error pages, and a look at how Microsoft rebuilt the Gallery in the Windows 11 Photos app.\n\nFirst, the one that needs attention before the holidays. Microsoft has warned customers about an unpatched flaw in the Server Message Block protocol, better known as SMB, the network file-sharing protocol that underpins file shares across Windows environments. According to the report from BleepingComputer, the flaw can let attackers read, modify or delete shared files without valid credentials. That is a serious combination, because it touches confidentiality, integrity and availability of data all at once, and it requires no authentication at all. There is no patch available yet, so Microsoft has published mitigations in the meantime. The practical advice is to review those mitigations and apply them, especially on file shares that are exposed beyond a tightly controlled internal segment. For administrators, a sensible approach is to start with an inventory of which servers and endpoints publish shares, then work out which of them are reachable from untrusted networks or from broad internal ranges, and prioritize those first. Check your firewall rules for SMB traffic, confirm what is actually permitted between network zones, and make sure you can roll back any change if a line-of-business application depends on a share you restrict. It is also worth telling your service desk what you plan to change, so a sudden failure to reach a share is recognized as a possible side effect and not treated as a mystery. Watch for the eventual fix as well. When Microsoft ships a patch, you will want to test it and then decide when the temporary controls can be relaxed. Until then, document what you changed and why, because mitigations that are forgotten tend to cause confusing breakage months later. With many teams running reduced staffing over the holiday period, a clear written record of what was applied, and by whom, is especially valuable.\n\nNext, Microsoft has announced new AI-powered security capabilities in Microsoft Perception. The additions are playbooks for web application testing, threat hunting and security remediation, and they target a growing class of agentic offensive frameworks, with one called ARTEX named as an example. According to Microsoft Threat Intelligence, both nation-state actors and cybercriminals are using ARTEX and similar frameworks to automate attack workflows and adapt their techniques as they go. Microsoft says it identified twelve thousand five hundred fifty-one publicly accessible hosts potentially associated with ARTEX across seventy-one countries between October first and December twenty-first. Importantly, those figures represent suspected infrastructure, not confirmed attacks or compromised organizations, so they are best read as a sign of scale and not as a count of victims. On the defensive side, the new features expand automated vulnerability assessment, threat hunting, incident investigation and remediation within Microsoft's security ecosystem. The stated aim is to reduce analyst workload through automated investigations and remediation recommendations, while administrators keep control over changes. That last point matters for anyone wary of automation making production changes on its own, and it suggests a model where the tooling proposes and people approve. If you run a security operations team, the questions to ask are how these playbooks fit your existing approval workflows, what permissions they need to do their work, and how their recommendations and any resulting actions get logged for audit. It is also worth asking how you would validate their findings, since a recommendation is only as useful as your ability to confirm it quickly. The broader message is that attackers are automating, and defenders are being pushed to do the same, but with humans still holding the final say.\n\nThird, a story on WinUI memory use. WinUI apps are meant to be native and lean, but as Windows Latest has reported for some time, they are not bug-free, and Microsoft acknowledged as much at Ignite twenty twenty-six. Back in July, Microsoft talked about plans to cut WinUI's RAM usage, but at that point there were no numbers showing whether an app using three hundred megabytes might drop to two hundred fifty or two hundred. Now there are some figures. Developer David Zerbe discovered a memory leak in WinUI's LinearGradientBrush and reported it to Microsoft on December fifteenth. He also wrote the test that resized a WinUI app window from five hundred to fifteen hundred pixels and then back to five hundred. Hemant Kumar, who works at Microsoft, used a version of that test to measure the leak, and by the time the window returned to its original size, an app with practically nothing in it was using an additional one hundred thirty-eight point seven megabytes. To be fair, this was a stress test with a rather complicated background, and it was not expected everyday behavior. The good news is that a fix addressing this specific behavior was merged into WinUI's GitHub development branch on December twenty-second, just a week after the report. WinUI is now open source, which makes this kind of report, measurement and fix visible to everyone. For endpoint engineers, the takeaway is that memory complaints about native Windows 11 apps may have real causes in the framework itself, not only in the apps built on it. A merged fix in a development branch is not the same as a fix on your devices, since it must still be released and then picked up by app developers, so keep watching. In the meantime, if users report sluggish apps after repeated window resizing, this is one possible explanation worth remembering.\n\nFourth, a small item from the Microsoft 365 roadmap. Microsoft Edge is modernizing its built-in network error pages, with updated visual styling and accessibility improvements using the latest Edge UI design system. Microsoft states that existing error page functionality, offline behavior and enterprise policies remain unchanged, which is the part administrators will care about most. In other words, nothing you have configured should break or need to be redone. General availability is listed as February twenty twenty-seven, so there is plenty of time. There is little to do here beyond awareness. If you have help desk documentation or training screenshots showing the current error pages, expect them to look different eventually, and it may be worth flagging that to the people who write your knowledge base articles. If you use accessibility tooling in testing, the improvements may be worth a look once the change arrives. Small as it is, it shows Edge continuing to align its interface pieces with a single design system.\n\nFinally, Microsoft has openly said it used AI to rebuild the Gallery in the Windows 11 Photos app. In April twenty twenty-five, Satya Nadella said that twenty to thirty percent of the code at the company was written by AI, and that did not go over well with the audience, with some wondering whether it was true, since few people could point to an example. Now there is one. The company admitted it began the rewrite with Claude Code before moving to GitHub Copilot, and noted that the front end of Gallery was written primarily by AI agents. Windows Latest reverse-engineered the Photos app and found it uses WebView2 and WebGL, while the separate Photo Viewer is native. In Photos version twenty-six point two twenty-eight point eleven twenty-two point three on Windows 11 build twenty-six three hundred, they found part of the C plus plus code named VibePhotos, including references to source files such as VibePhotosUtilities dot cpp. The author could not say how many lines were actually written by Claude Code. For administrators, the notable point is that this part of Photos is built on web technology and not native WinUI, which can matter for resource use, troubleshooting and how you think about the apps that ship in the box. It also hints at how much Microsoft's own software may increasingly be shaped by AI agents.\n\nThat's the briefing for today. Thanks for listening, stay safe over the holidays, and I'll be back next time."
+}
