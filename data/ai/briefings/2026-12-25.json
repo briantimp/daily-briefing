@@ -1,0 +1,423 @@
+{
+  "edition": "ai",
+  "date": "2026-12-25",
+  "title": "Meta publisher filing, Rabbit R1 relaunch, Datasette wrap-up",
+  "tldr": "An unredacted court filing shows Meta staff acknowledged their AI could drive traffic away from publishers. AI assistants keep moving into everyday apps, with Things now integrating ChatGPT and Claude and Rabbit relaunching the R1 on an agent-based OS. Simon Willison closed out his Datasette Advent series with plugin and database-sharing walkthroughs.",
+  "generated_at": "2026-12-25T12:01:27+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "4b13c3d6e58f2d82",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "published": "2026-12-24T13:08:03+00:00",
+      "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\" Entrepreneur alleges that Meta … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Unredacted filing shows Meta staff knew AI could hurt publishers",
+      "takeaway": "In Entrepreneur magazine's copyright suit against Meta, an unredacted filing quotes Meta employees saying the company is \"disintermediating websites\" and benefiting from their content without sharing revenue. It could shape arguments over AI training data and publisher compensation.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "65036cb55d36ddae",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published": "2026-12-24T15:00:00+00:00",
+      "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Things",
+          "quote": "Popular to-do app Things now works with ChatGPT and Claude"
+        },
+        {
+          "name": "ChatGPT",
+          "quote": "Things now works with ChatGPT and Claude"
+        },
+        {
+          "name": "Claude",
+          "quote": "Things now works with ChatGPT and Claude"
+        }
+      ],
+      "ideas": [],
+      "headline": "To-do app Things now works with ChatGPT and Claude",
+      "takeaway": "Users can ask their preferred AI assistant to create to-dos, organize projects and manage schedules in Things. It is another example of AI assistants being wired into everyday productivity apps.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3db15bfa91328134",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published": "2026-12-24T18:00:00+00:00",
+      "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review , calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions. While the R1 launched as a mostly standalone AI gadget, Rabbit fou … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Rabbit R1",
+          "quote": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+        },
+        {
+          "name": "Rabbit OS3",
+          "quote": "OS3 - which it calls an \"agentic operating system\""
+        }
+      ],
+      "ideas": [],
+      "headline": "Rabbit R1 gets OS3 'agentic' software overhaul",
+      "takeaway": "Rabbit has pushed OS3, which it calls an agentic operating system, to the R1 after launching it on macOS, Windows and Linux in September. It is a rethink of a device The Verge rated 3/10 at launch in 2024, made possible by improved AI agents.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "af749505355a0c78",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "published": "2026-12-25T11:31:54+00:00",
+      "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "Datasette",
+          "quote": "How I build and release Datasette plugins"
+        },
+        {
+          "name": "Claude Code",
+          "quote": "a little bit of help from Claude Code"
+        },
+        {
+          "name": "datasette-sparklines",
+          "quote": "The plugin built in the video is datasette-sparklines"
+        },
+        {
+          "name": "Datasette Lite",
+          "quote": "you can try it in Datasette Lite"
+        }
+      ],
+      "ideas": [],
+      "headline": "Simon Willison details his Datasette plugin build and release process",
+      "takeaway": "The video walks through using the datasette-plugin cookiecutter template, GitHub Actions and some help from Claude Code to ship datasette-sparklines, which renders JSON number arrays as inline charts. The plugin is on PyPI.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d73866f2b351f121",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "published": "2026-12-24T22:58:15+00:00",
+      "excerpt": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "dbshare.town",
+          "quote": "Sharing SQLite databases with others on dbshare.town"
+        },
+        {
+          "name": "Datasette Lite",
+          "quote": "its integration with Datasette Lite"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "AT Protocol",
+          "quote": "publishing SQLite databases using the AT Protocol that backs Bluesky"
+        }
+      ],
+      "headline": "dbshare.town shares SQLite databases via the AT Protocol",
+      "takeaway": "Alex Garcia's service publishes SQLite databases using the AT Protocol behind Bluesky, so he does not have to host the shared files himself. It integrates with Datasette Lite.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "6039f96706e0cd29",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "published": "2026-12-25T12:00:00+00:00",
+      "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder. Nvidia, founded in 1993, actually … Read the full story at The Verge.",
+      "coverage": "repeat",
+      "duplicate_of": "36772ae28dc62255",
+      "tags": [
+        "business",
+        "chips",
+        "policy"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "af749505355a0c78",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "published": "2026-12-25T11:31:54+00:00",
+      "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "open-source"
+      ],
+      "products": [
+        {
+          "name": "Datasette",
+          "quote": "How I build and release Datasette plugins"
+        },
+        {
+          "name": "Claude Code",
+          "quote": "a little bit of help from Claude Code"
+        },
+        {
+          "name": "datasette-sparklines",
+          "quote": "The plugin built in the video is datasette-sparklines"
+        },
+        {
+          "name": "Datasette Lite",
+          "quote": "you can try it in Datasette Lite"
+        }
+      ],
+      "ideas": [],
+      "headline": "Simon Willison details his Datasette plugin build and release process",
+      "takeaway": "The video walks through using the datasette-plugin cookiecutter template, GitHub Actions and some help from Claude Code to ship datasette-sparklines, which renders JSON number arrays as inline charts. The plugin is on PyPI.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d73866f2b351f121",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "published": "2026-12-24T22:58:15+00:00",
+      "excerpt": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "dbshare.town",
+          "quote": "Sharing SQLite databases with others on dbshare.town"
+        },
+        {
+          "name": "Datasette Lite",
+          "quote": "its integration with Datasette Lite"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "AT Protocol",
+          "quote": "publishing SQLite databases using the AT Protocol that backs Bluesky"
+        }
+      ],
+      "headline": "dbshare.town shares SQLite databases via the AT Protocol",
+      "takeaway": "Alex Garcia's service publishes SQLite databases using the AT Protocol behind Bluesky, so he does not have to host the shared files himself. It integrates with Datasette Lite.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e9adb5762f1263f0",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "2026-12-24T22:32:42+00:00",
+      "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "coverage": "repeat",
+      "duplicate_of": "e43dbfdd487f44c8",
+      "tags": [
+        "agents",
+        "research"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3db15bfa91328134",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published": "2026-12-24T18:00:00+00:00",
+      "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review , calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions. While the R1 launched as a mostly standalone AI gadget, Rabbit fou … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Rabbit R1",
+          "quote": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+        },
+        {
+          "name": "Rabbit OS3",
+          "quote": "OS3 - which it calls an \"agentic operating system\""
+        }
+      ],
+      "ideas": [],
+      "headline": "Rabbit R1 gets OS3 'agentic' software overhaul",
+      "takeaway": "Rabbit has pushed OS3, which it calls an agentic operating system, to the R1 after launching it on macOS, Windows and Linux in September. It is a rethink of a device The Verge rated 3/10 at launch in 2024, made possible by improved AI agents.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "788bf2a8057ad70c",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published": "2026-12-24T16:01:28+00:00",
+      "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "65036cb55d36ddae",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published": "2026-12-24T15:00:00+00:00",
+      "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "agents"
+      ],
+      "products": [
+        {
+          "name": "Things",
+          "quote": "Popular to-do app Things now works with ChatGPT and Claude"
+        },
+        {
+          "name": "ChatGPT",
+          "quote": "Things now works with ChatGPT and Claude"
+        },
+        {
+          "name": "Claude",
+          "quote": "Things now works with ChatGPT and Claude"
+        }
+      ],
+      "ideas": [],
+      "headline": "To-do app Things now works with ChatGPT and Claude",
+      "takeaway": "Users can ask their preferred AI assistant to create to-dos, organize projects and manage schedules in Things. It is another example of AI assistants being wired into everyday productivity apps.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4b13c3d6e58f2d82",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "published": "2026-12-24T13:08:03+00:00",
+      "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\" Entrepreneur alleges that Meta … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Unredacted filing shows Meta staff knew AI could hurt publishers",
+      "takeaway": "In Entrepreneur magazine's copyright suit against Meta, an unredacted filing quotes Meta employees saying the company is \"disintermediating websites\" and benefiting from their content without sharing revenue. It could shape arguments over AI training data and publisher compensation.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily AI Briefing for Friday, the twenty-fifth of December, twenty twenty-six. Today we look at an unredacted court filing that shows what Meta employees said internally about AI and publishers. Then two stories about AI agents moving into everyday software and hardware, and finally a pair of Datasette Advent videos from Simon Willison's holiday series.\n\nFirst, the lawsuit. In the copyright case between Entrepreneur magazine and Meta, a filing has now been unredacted, and it directly quotes Meta employees discussing the risk their AI models posed to the very websites those models were trained on. The filing was analyzed by Jason Kint, and The Verge reports on its contents. One employee admitted, in the words quoted, that \"we're benefitting from their content without sharing the benefits,\" with dollar signs in parentheses to make the point about money. Another acknowledged that \"we are disintermediating websites.\" A third flagged the risk that \"we drive traffic away from publishers' links.\" And one employee put it bluntly: \"Value to users is in opposition to value to publishers.\" Each of these remarks describes the same tension from a slightly different angle. The models get better by learning from publishers' work, the answers they produce can satisfy users without sending anyone to the original page, and the money that traffic would have generated never arrives. Why does this matter? Cases like this often turn on what a company knew and when. Internal statements that describe the tradeoff in plain terms can shape arguments over training data, over whether the use of content is fair, and over what compensation publishers might be owed. We should be careful here. The excerpt describes Entrepreneur's allegations and quotes from a filing. It is not a ruling, and nothing has been decided. Still, for engineers and technical leaders who build or buy AI systems trained on web content, the broader lesson is that internal discussion of downstream harm to content sources can later become evidence. Watch for how Meta responds, whether the court treats these quotes as significant, and whether other publishers cite the same language in their own cases.\n\nNext, a story about AI assistants showing up inside ordinary apps. TechCrunch reports that the to-do app Things now works with both ChatGPT and Claude. Users can ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules inside Things. That sounds like a modest feature, but it reflects a clear pattern. Instead of every app building its own chatbot, apps are exposing their functions so that the assistant a person already uses can act on their behalf. Task management is a natural fit, because the actions are small, structured, and easy to check. Add an item, move it to a project, set a date. If the assistant gets something wrong, the mistake is visible and cheap to fix, which makes this a relatively safe place to let an AI take actions rather than just give advice. For product teams, the takeaway is that being reachable from the major assistants is becoming a feature in itself, and that the assistant may become the front door to your app. People may increasingly describe what they want in a sentence rather than tapping through menus, and apps that cannot be reached that way may feel harder to use. For technical leaders, it raises practical questions about permissions, about what an assistant should be allowed to change, and about how users review what it did after the fact. The fact that Things supports two competing assistants, rather than tying itself to one, is also worth noting. It suggests users want a choice about which AI they bring to their tools, and that apps benefit from staying neutral. The excerpt is brief, so we do not know the technical details, but the direction is easy to see.\n\nThird, the Rabbit R1 is getting a second act. The Verge reports that Rabbit has updated the R1, one of the first dedicated AI gadgets to reach the market, with new software it calls a rebirth for the poorly received hardware. The software is OS3, which Rabbit describes as an agentic operating system. It had already launched on macOS, Windows, and Linux in September, and now it arrives on the device itself. Some background is useful here. When the R1 was released in twenty twenty-four, it underwhelmed. The Verge gave it three out of ten in its review, calling it underpowered and undercooked. According to The Verge, OS3 is a fundamental rethink of how the product should work, and it takes advantage of the fact that AI agents have now caught up to some of Rabbit's original ambitions. In other words, the company is arguing that the idea was early rather than wrong. The R1 launched as a mostly standalone AI gadget, and the new approach moves away from that model, with the same software spanning desktop platforms as well as the handheld. The excerpt is cut off, so we do not have every detail of how the pieces fit together, and we should not assume more than has been reported. The interesting point for practitioners is timing. A product idea can arrive before the surrounding technology is ready, and a later wave of capability can make that same idea far more viable. That is a useful reminder when you evaluate early AI products that disappointed: it is worth asking which limits were in the product and which were in the models underneath. Whether OS3 actually changes the verdict on the R1 is something reviewers and users will now test, and a three out of ten is a low bar to climb from but a high one to talk away.\n\nFourth, we turn to Simon Willison's Datasette Advent series, which reached day twenty-five. In this video he shares his full process for building and shipping a new Datasette plugin. He uses the datasette-plugin cookiecutter template, GitHub Actions, and a little help from Claude Code. The plugin he builds on screen is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It is published on the Python Package Index, known as PyPI, and you can try it in Datasette Lite. For engineers, the value here is the workflow rather than the plugin itself. A template scaffolds the project so you are not starting from a blank directory. Automation through GitHub Actions handles the repetitive work of testing and publishing. And an AI coding assistant is used as a helper rather than the driver, with the developer still making the decisions. That combination is a good model for how many small open source projects can now be run. The sparklines idea is also a nice small example of what a plugin can do, since a list of numbers in a database cell becomes something you can read at a glance. If you have been meaning to package a small tool and share it, a walkthrough like this lowers the barrier considerably, because it shows the whole path from an empty folder to something other people can install. It is also a quiet example of AI coding tools fitting into an established process instead of replacing it, which is how many teams are using them in practice.\n\nFinally, the day twenty-four entry in the same series. It covers dbshare.town, a project by Alex Garcia that supports publishing SQLite databases using the AT Protocol, the system that backs Bluesky. In the video, Alex shows how it works and how it integrates with Datasette Lite, so a shared database can be opened and explored in the browser. The notable design choice is that, because the service uses the AT Protocol, Alex does not have to host any of the shared files himself, even though he operates the dbshare.town service. That separation between running a service and storing everyone's data is a useful pattern for small projects that want to stay cheap and low-maintenance. It also means the people who publish databases are not locked into one operator's servers. For engineers, SQLite is already a convenient single-file format, and pairing it with a decentralized protocol for distribution is an interesting way to make sharing data simpler. It is worth watching if you are thinking about how to offer a data-sharing feature without taking on the cost and responsibility of storing everyone's files.\n\nThat is the briefing for today. Thanks for listening, and happy holidays. We will be back next time with more from the world of AI."
+}

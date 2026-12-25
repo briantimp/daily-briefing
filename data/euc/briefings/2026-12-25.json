@@ -1,0 +1,262 @@
+{
+  "edition": "euc",
+  "date": "2026-12-25",
+  "title": "Sign-in fix lands; Native NVMe coming to Windows 11",
+  "tldr": "Microsoft has fixed a Microsoft 365 sign-in problem that repeatedly prompted users to sign back in for over a week, following a service-side code error. Windows 11 is also set to get the Native NVMe storage driver already in Windows Server 2025, though no release date is confirmed. A Microsoft engineer says a chart suggesting a C#-to-Rust shift is not official guidance.",
+  "generated_at": "2026-12-25T12:02:32+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "27b2c48c103b00b6",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
+      "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
+      "published": "2026-12-24T13:18:16+00:00",
+      "excerpt": "Microsoft has celebrated the festive season with a fix for a Microsoft 365 sign-in problem that has plagued affected users for more than a week. The Windows behemoth admitted on December 11 that a problem was affecting users, confirming reports that they were repeatedly prompted to sign back in to Microsoft 365 applications and Microsoft 365 for the web. With the incident coming a month after the company's epic Exchange Online outage , which took down organizations worldwide in November, customers were understandably a little jumpy. As December 11 progressed, Microsoft reckoned the problem was a missing component that broke the authentication flow. It prepared some fixes which… didn't fix the problem, and on December 14, the company stated, \"We've identified that a recent service-side update introduced a code error.\" Ah yes, a code error introduced in an update. Microsoft has form here: November's monster outage had its roots in an update a few months previously, and an uncomfortably large number of outages over the years can be traced back to defects introduced in updates or configuration errors. It's almost as if the company isn't testing stuff properly before deploying to produc",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "identity"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365",
+          "quote": "a fix for a Microsoft 365 sign-in problem"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft fixes Microsoft 365 repeated sign-in prompts after more than a week",
+      "takeaway": "Users were repeatedly prompted to sign back in to Microsoft 365 apps and web apps from December 11. Microsoft traced it to a service-side update that introduced a code error and has now released a fix. Admins should confirm affected users are no longer prompted.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "072182949baafbde",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 to get a free SSD speed boost with a Native NVMe driver that made reads 34% faster in Microsoft’s Windows Server tests",
+      "url": "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/",
+      "published": "2026-12-24T13:19:26+00:00",
+      "excerpt": "Microsoft is bringing over Windows Server 2025’s Native NVMe support to Windows 11, but we don’t have a release date yet. Based on my understanding, I expect it to begin rolling out gradually at some point in early 2027. “We’re not just bringing it to server. We are also planning on bringing it to client as well,” Greg Garbern, a storage engineer at Microsoft, said at the Future of Memory and Storage (FMS) conference in early August, as spotted by Windows Latest. “Same exact code, same functionality.” Windows has supported NVMe SSDs for years, but support for Native NVMe has been missing from regular Windows 11 releases. Now, if you’ve got a PC with an NVMe SSD, the SSD supports multiple hardware queues, but Windows still relies on a storage architecture originally designed around single-queue SCSI devices. Microsoft says it developed a new NVMe disk driver (nvmedisk.sys) and introduced a multi-queue architecture called StorMQ within Storport. The multi-queue architecture drops the need for SCSI translation for reads and writes, and also natively understands NVMe commands, which contributes to overall better performance. According to the company, one of the biggest advantages of NV",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Native NVMe",
+          "quote": "Native NVMe driver that made reads 34% faster"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "Microsoft is bringing over Windows Server 2025’s Native NVMe support to Windows 11"
+        }
+      ],
+      "ideas": [],
+      "headline": "Native NVMe driver from Windows Server 2025 is coming to Windows 11",
+      "takeaway": "A Microsoft storage engineer said the same Native NVMe code will come to client, with a Windows Server test showing reads 34% faster. No release date is confirmed, and the source expects a gradual rollout around early 2027.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "673e1c4d8d416cc8",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“100% not official”: Microsoft engineer says C# isn’t being replaced with Rust, despite a chart on its own site that suggests it",
+      "url": "https://www.windowslatest.com/2026/12/25/100-not-official-microsoft-engineer-says-c-isnt-being-replaced-with-rust-despite-a-chart-on-its-own-site-that-suggests-it/",
+      "published": "2026-12-25T07:23:16+00:00",
+      "excerpt": "A decision tree on a Microsoft website set off a debate on X over the weekend, with developers calling it proof that Microsoft wants C# developers to move to Rust. Sergio Pedri , a senior software engineer at Microsoft, says the chart is “100% not official,” and that the company is still heavily investing in C# and .NET, including inside Windows. We first published that chart in our article about Microsoft rewriting Sysmon in Rust , and after the chart sparked heated interactions, I went back to the Microsoft page where I found it. Of course, the chart is real, but the problem is how Microsoft explains which language it wants you to pick. The Rust migration decision tree from Microsoft’s Rust for C# Programmers training book. Image: Microsoft Microsoft’s Rust chart comes from a training book, and its engineers say it isn’t official guidance A developer shared the chart on X , saying Microsoft has “lost the plot” and that “AI + Rust psychosis is going to be their undoing.” He also brought up David Fowler, who announced his exit after 18 years at Microsoft. Windows developer Rafael Rivera traced it to Rust for C# Programmers, one of seven books in Microsoft’s RustTraining repository ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Sysmon",
+          "quote": "our article about Microsoft rewriting Sysmon in Rust"
+        },
+        {
+          "name": "C#",
+          "quote": "C# isn’t being replaced with Rust"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft engineer says C# is not being replaced by Rust",
+      "takeaway": "A Rust migration decision tree from a Microsoft training book sparked debate. A senior Microsoft engineer says it is not official guidance and that Microsoft is still investing heavily in C# and .NET, including in Windows.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "673e1c4d8d416cc8",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“100% not official”: Microsoft engineer says C# isn’t being replaced with Rust, despite a chart on its own site that suggests it",
+      "url": "https://www.windowslatest.com/2026/12/25/100-not-official-microsoft-engineer-says-c-isnt-being-replaced-with-rust-despite-a-chart-on-its-own-site-that-suggests-it/",
+      "published": "2026-12-25T07:23:16+00:00",
+      "excerpt": "A decision tree on a Microsoft website set off a debate on X over the weekend, with developers calling it proof that Microsoft wants C# developers to move to Rust. Sergio Pedri , a senior software engineer at Microsoft, says the chart is “100% not official,” and that the company is still heavily investing in C# and .NET, including inside Windows. We first published that chart in our article about Microsoft rewriting Sysmon in Rust , and after the chart sparked heated interactions, I went back to the Microsoft page where I found it. Of course, the chart is real, but the problem is how Microsoft explains which language it wants you to pick. The Rust migration decision tree from Microsoft’s Rust for C# Programmers training book. Image: Microsoft Microsoft’s Rust chart comes from a training book, and its engineers say it isn’t official guidance A developer shared the chart on X , saying Microsoft has “lost the plot” and that “AI + Rust psychosis is going to be their undoing.” He also brought up David Fowler, who announced his exit after 18 years at Microsoft. Windows developer Rafael Rivera traced it to Rust for C# Programmers, one of seven books in Microsoft’s RustTraining repository ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Sysmon",
+          "quote": "our article about Microsoft rewriting Sysmon in Rust"
+        },
+        {
+          "name": "C#",
+          "quote": "C# isn’t being replaced with Rust"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft engineer says C# is not being replaced by Rust",
+      "takeaway": "A Rust migration decision tree from a Microsoft training book sparked debate. A senior Microsoft engineer says it is not official guidance and that Microsoft is still investing heavily in C# and .NET, including in Windows.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "10a716bac2b33e70",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“We’re not done”: Microsoft says Windows 11 got 20% faster in 2026, and 2027 could bring a free SSD speed boost and more RAM savings",
+      "url": "https://www.windowslatest.com/2026/12/25/were-not-done-microsoft-says-windows-11-got-20-faster-in-2026-and-2027-could-bring-a-free-ssd-speed-boost-and-more-ram-savings/",
+      "published": "2026-12-24T21:59:18+00:00",
+      "excerpt": "Microsoft’s Windows boss has said the company is “not done” making major changes to Windows 11, and 2027 could be even bigger. In 2026, Microsoft says it made Windows 11 up to 20% more responsive and added back more customization options, such as the ability to hide the Recommended feed . But there’s more to come. “Your feedback is shaping Windows 11, and you can feel it in the product. You told us what matters, and we listened. Windows 11 is faster, more reliable, better crafted for every customer. We’re not done,” Windows chief Pavan Davuluri said in a final speech to the community for the year. Microsoft’s efforts to revive Windows actually started fairly recently, in March 2026, particularly after every monthly cumulative update started to break something and all Copilot-related advancements were instantly labelled “Microslop.” At some point, it looks like Microsoft finally realized that Windows’ reputation could eventually hurt its cash cows, including Office, and eventually Copilot/AI efforts. “Our plan [is] to raise the bar on Windows 11 quality this year, with a focus on performance, reliability and well-crafted experiences,” Pavan, who heads Windows at Microsoft, has spent",
+      "coverage": "repeat",
+      "duplicate_of": "e4ef04a35371601a",
+      "tags": [
+        "windows",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Microsoft says Windows 11 got 20% faster in 2026"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "bf935aed9b032f8c",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Apply mitigations now for this unpatched Windows SMB bug",
+      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+      "published": "2026-12-24T16:48:25+00:00",
+      "excerpt": "An unpatched flaw in Windows’ Server Message Block (SMB) implementation could allow attackers who intercept certain SMB traffic to read or change shared files without a server account. Microsoft warned that CVE-2026-126983 , a nonce reuse weakness in SMB 3.1.1, affects multiple Windows 11 releases (versions 23H2 through 26H2), along with Windows Server 2022 and 2025. It listed the bug as publicly disclosed, with no known exploitation, and deemed exploitation “less likely.” “An attacker who can intercept SMB traffic for a session that negotiated AES-GMAC signing could forge signed SMB messages for that session,” Redmond warned in a Wednesday security advisory . “The attacker could then read, modify or delete files that the signed-in user can access.” Redmond acknowledged OpenAI Global Government Cyber CTO Dave Aitel and Stefan Metzmacher of the Samba Team in its advisory. Samba is the open source project that lets Linux and Unix systems use SMB to communicate with Windows. Microsoft said that it is developing a patch, but, in the meantime, urged organizations to apply one of three mitigations: Enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB M",
+      "coverage": "repeat",
+      "duplicate_of": "662b21fd7f2d6ad1",
+      "tags": [
+        "security",
+        "windows",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "SMB 3.1.1",
+          "quote": "a nonce reuse weakness in SMB 3.1.1"
+        },
+        {
+          "name": "Windows Server 2025",
+          "quote": "Windows Server 2022 and 2025"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "072182949baafbde",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 to get a free SSD speed boost with a Native NVMe driver that made reads 34% faster in Microsoft’s Windows Server tests",
+      "url": "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/",
+      "published": "2026-12-24T13:19:26+00:00",
+      "excerpt": "Microsoft is bringing over Windows Server 2025’s Native NVMe support to Windows 11, but we don’t have a release date yet. Based on my understanding, I expect it to begin rolling out gradually at some point in early 2027. “We’re not just bringing it to server. We are also planning on bringing it to client as well,” Greg Garbern, a storage engineer at Microsoft, said at the Future of Memory and Storage (FMS) conference in early August, as spotted by Windows Latest. “Same exact code, same functionality.” Windows has supported NVMe SSDs for years, but support for Native NVMe has been missing from regular Windows 11 releases. Now, if you’ve got a PC with an NVMe SSD, the SSD supports multiple hardware queues, but Windows still relies on a storage architecture originally designed around single-queue SCSI devices. Microsoft says it developed a new NVMe disk driver (nvmedisk.sys) and introduced a multi-queue architecture called StorMQ within Storport. The multi-queue architecture drops the need for SCSI translation for reads and writes, and also natively understands NVMe commands, which contributes to overall better performance. According to the company, one of the biggest advantages of NV",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Native NVMe",
+          "quote": "Native NVMe driver that made reads 34% faster"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "Microsoft is bringing over Windows Server 2025’s Native NVMe support to Windows 11"
+        }
+      ],
+      "ideas": [],
+      "headline": "Native NVMe driver from Windows Server 2025 is coming to Windows 11",
+      "takeaway": "A Microsoft storage engineer said the same Native NVMe code will come to client, with a Windows Server test showing reads 34% faster. No release date is confirmed, and the source expects a gradual rollout around early 2027.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "27b2c48c103b00b6",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
+      "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
+      "published": "2026-12-24T13:18:16+00:00",
+      "excerpt": "Microsoft has celebrated the festive season with a fix for a Microsoft 365 sign-in problem that has plagued affected users for more than a week. The Windows behemoth admitted on December 11 that a problem was affecting users, confirming reports that they were repeatedly prompted to sign back in to Microsoft 365 applications and Microsoft 365 for the web. With the incident coming a month after the company's epic Exchange Online outage , which took down organizations worldwide in November, customers were understandably a little jumpy. As December 11 progressed, Microsoft reckoned the problem was a missing component that broke the authentication flow. It prepared some fixes which… didn't fix the problem, and on December 14, the company stated, \"We've identified that a recent service-side update introduced a code error.\" Ah yes, a code error introduced in an update. Microsoft has form here: November's monster outage had its roots in an update a few months previously, and an uncomfortably large number of outages over the years can be traced back to defects introduced in updates or configuration errors. It's almost as if the company isn't testing stuff properly before deploying to produc",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "identity"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365",
+          "quote": "a fix for a Microsoft 365 sign-in problem"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft fixes Microsoft 365 repeated sign-in prompts after more than a week",
+      "takeaway": "Users were repeatedly prompted to sign back in to Microsoft 365 apps and web apps from December 11. Microsoft traced it to a service-side update that introduced a code error and has now released a fix. Admins should confirm affected users are no longer prompted.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily Workplace Briefing. It's Friday, December twenty-fifth, twenty twenty-six. Merry Christmas to those who celebrate, and to everyone on call over the holiday, thank you for keeping things running. Today we cover a Microsoft 365 sign-in problem that has finally been fixed, a storage driver headed for Windows 11, and a debate about C sharp and Rust at Microsoft.\n\nFirst, Microsoft 365. Microsoft has fixed a sign-in problem that plagued affected users for more than a week. On December eleventh, Microsoft acknowledged that users were being repeatedly prompted to sign back in to Microsoft 365 applications and to Microsoft 365 for the web. That confirmed the reports that many admins had already been collecting from their help desks, where the same complaint was probably arriving again and again from the same people. As the eleventh went on, Microsoft's working theory was a missing component that broke the authentication flow. The company prepared some fixes, but those did not resolve the problem, which meant users kept getting interrupted while the investigation continued. On December fourteenth, Microsoft said it had identified that a recent service-side update introduced a code error. That is a more useful diagnosis, because it points to a change on Microsoft's side rather than anything in tenant configuration, and it tells administrators that local troubleshooting was never going to cure the root cause. The timing made customers nervous. The incident arrived about a month after the large Exchange Online outage in November that took down organizations worldwide, so many teams were already on edge about the reliability of the service. The Register notes that the November outage also had its roots in an update made a few months earlier, and it points out that a large number of outages over the years trace back to defects introduced in updates or to configuration errors. That is the publication's own pointed commentary, including its suggestion about testing before production, but the pattern it describes is worth keeping in mind when you plan for service risk. For administrators, the practical lesson is that repeated sign-in prompts are not always a local problem. Before you spend hours on token lifetimes, conditional access policies, cached credentials, device registration or client builds, check the Microsoft 365 service health dashboard for an active incident. Once Microsoft says the fix is out, confirm it on your side. Ask a sample of previously affected users whether the prompts have stopped, in both the desktop apps and the web apps, and note any who still see problems, since they may have a separate issue. Close any tickets that were left open pending the vendor fix, and keep notes on the timeline from December eleventh to the resolution, because they will help if you need to answer questions from management or review service credit options. Also consider whether your communications plan worked. A week is a long time for users to be interrupted repeatedly, and a short internal note about the cause and the fix can reduce repeat tickets and rebuild some confidence. Finally, watch for a post-incident report from Microsoft, which should explain how the faulty update got through and what is changing to prevent a repeat.\n\nNext, storage. Microsoft is bringing the Native NVMe support that debuted in Windows Server 2025 to Windows 11, though there is no release date yet. Windows Latest says it expects a gradual rollout at some point in early twenty twenty-seven, but that is the publication's own understanding, not a Microsoft commitment, so treat the timing as uncertain. The confirmation comes from Greg Garbern, a storage engineer at Microsoft, who spoke at the Future of Memory and Storage conference in early August. He said Microsoft is not just bringing it to server, but is also planning to bring it to client, with the same exact code and the same functionality. The background matters here. Windows has supported NVMe SSDs for years, but regular Windows 11 releases have lacked Native NVMe support. Many NVMe drives can expose multiple hardware queues, yet Windows has still relied on a storage architecture originally designed around single-queue SCSI devices, so a modern drive has been working through a model built for older hardware. Microsoft says it developed a new NVMe disk driver, named nvmedisk dot sys, and a multi-queue architecture called StorMQ within Storport. This design removes the need for SCSI translation for reads and writes, and it understands NVMe commands natively, which contributes to better overall performance. The summary of the story mentions a Windows Server test showing reads thirty-four percent faster. That is a server result, so you should treat any figure as workload dependent, and client machines will not necessarily see the same gains. Everyday office laptops spend much of their time on light workloads, so the difference may be most visible in heavy tasks such as large file operations, builds, or data processing. For endpoint teams, this is something to plan for rather than act on today. When it does arrive, expect to validate it on your hardware models, particularly where third-party storage drivers, disk encryption, backup agents and imaging tools depend on the storage stack. Changing the driver underneath those tools is exactly the kind of thing that can surface surprises. A pilot ring with a mix of SSD vendors and device generations would be sensible. Keep an eye on Windows Insider builds and Microsoft's release notes for the first signs of client availability, and for any controls that let you opt in or out. It is also worth asking your hardware vendors now how they plan to support the new driver model.\n\nFinally, a debate in the developer world that reached a lot of Windows people. A decision tree on a Microsoft website set off arguments on X over the weekend, with some developers calling it proof that Microsoft wants C sharp developers to move to Rust. Sergio Pedri, a senior software engineer at Microsoft, says the chart is one hundred percent not official, and that the company is still investing heavily in C sharp and dot net, including inside Windows. Windows Latest first published the chart in an article about Microsoft rewriting Sysmon in Rust, and then went back to the source page after the heated reaction. The chart is real. It is a Rust migration decision tree from a training book called Rust for C Sharp Programmers. Windows developer Rafael Rivera traced it to that book, which is one of seven in Microsoft's RustTraining repository. So this is training material, not a strategy document. The problem, as Windows Latest frames it, is how Microsoft explains which language it wants you to pick, since anything hosted on a Microsoft site can easily read as company direction. One developer said Microsoft has lost the plot and blamed an obsession with AI and Rust, and the discussion also brought up David Fowler, who announced his exit after eighteen years at Microsoft. That departure added fuel to the argument, though it is separate from the chart itself. For admins and consultants, the point is simple. Training material and repository content are not roadmap statements. If you maintain internal tools, scripts or line-of-business apps in C sharp or dot net, there is no official signal here to start rewriting anything, and Microsoft engineers are saying so directly. Still, Rust is clearly being used in security and systems tooling, as the Sysmon example shows, so it is reasonable for teams that work close to the operating system to build some familiarity. When you see a striking chart go viral, check where it came from and who stands behind it before you change any plans.\n\nThat's the briefing for today. Thanks for listening, and enjoy the holiday. I'll be back next time."
+}
