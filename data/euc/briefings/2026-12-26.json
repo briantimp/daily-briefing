@@ -1,0 +1,167 @@
+{
+  "edition": "euc",
+  "date": "2026-12-26",
+  "title": "Windows UI framework debate heats up",
+  "tldr": "Today's coverage centres on commentary about Windows 11's UI foundations. A former Nadella adviser criticises WinUI, and Microsoft's design chief explains why replacing legacy Windows 95-era components takes years. Neither story requires admin action.",
+  "generated_at": "2026-12-26T11:33:32+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "872dc88416745e4a",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“The obsession for WinUI holds Windows back”: Satya Nadella’s ex-adviser says Microsoft’s native app framework was made for a “pre-AI world”",
+      "url": "https://www.windowslatest.com/2026/12/26/the-obsession-for-winui-holds-windows-back-satya-nadellas-ex-adviser-says-microsofts-native-app-framework-was-made-for-a-pre-ai-world/",
+      "published": "2026-12-26T02:00:13+00:00",
+      "excerpt": "Mat Velloso , who worked for four years as Satya Nadella ’s technical advisor , says Microsoft should stop pushing WinUI as the way to build Windows apps. He believes AI agents build software faster with tools already known by developers, and he said it after WinRust , an unofficial Rust rewrite of the Windows shell, claimed to open folders seven times faster than Windows 11. I actually like WinUI, so I don’t fully agree with Velloso. But Microsoft hasn’t made the framework easy for me to defend, and the company’s own apps and teams aren’t helping. WinRust rebuilds the Windows 11 taskbar and File Explorer in Rust, with wild speed claims You might’ve already seen the viral claims from WinRust on X. It’s an open-source project on GitHub that swaps the taskbar, File Explorer, file search, and Task Manager in place of small Rust apps, with no .NET or Electron. Of course, this is not a Microsoft project. WinRust desktop with Rust Explorer and Settings (via GitHub) Its developers’ benchmarks look wild, to be honest. Test Windows 11 WinRust Opening a folder 420ms 60ms Shell memory 366MB 46MB File search 8,340ms 45ms I say to take these with a grain of salt. The tests were on one laptop wi",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "WinUI",
+          "quote": "Microsoft should stop pushing WinUI as the way to build Windows apps"
+        },
+        {
+          "name": "WinRust",
+          "quote": "WinRust, an unofficial Rust rewrite of the Windows shell"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "claimed to open folders seven times faster than Windows 11"
+        }
+      ],
+      "ideas": [],
+      "headline": "Ex-Nadella adviser says WinUI is wrong path for Windows apps",
+      "takeaway": "Mat Velloso argues Microsoft should stop pushing WinUI because AI agents build software faster with tools developers already know. His comments follow WinRust, an unofficial open-source Rust rewrite of the Windows shell that claims faster folder opening. This is opinion and a community project, not a Microsoft roadmap change.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "920f69399ffb0f29",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft says replacing Windows 11’s Windows 95-era parts isn’t “a vibe coded weekend project,” because “break stuff also isn’t an option”",
+      "url": "https://www.windowslatest.com/2026/12/26/microsoft-says-replacing-windows-11s-windows-95-era-parts-isnt-a-vibe-coded-weekend-project-but-its-teams-outlook-and-photos-apps-are-web-apps/",
+      "published": "2026-12-25T19:30:05+00:00",
+      "excerpt": "It’s a running joke that Windows 11 still has parts of its interface made with code from the Windows 95 days, but Microsoft’s design chief has a compelling reason why replacing them takes years. Marcus Ash , Corporate Vice President of Design and Research for Windows and Devices, says these are platform components that billions of people depend on, and a rebuild can’t break them. Let me say right off the bat that I completely understand his point. But Microsoft recently published a post about rebuilding the Photos Gallery using Claude Code, and it runs on WebView2 , which, apart from not being native code, is also a RAM hog. There is no Windows 95 code here to make it time-consuming. WinUI is preached about often. Tokens for coding are unlimited. And Photos is used more than Run. So, why be pretentious? Microsoft says replacing Windows 95-era parts isn’t a weekend project It started when Ash posted on X about the new Run dialog , saying it helped Microsoft rethink how WinUI scales down to the smallest parts of Windows, and that Insiders will get the next round of shell performance and memory improvements in January. All this is good news, and I’m excited for what’s to come in 2027.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11 still has parts of its interface made with code from the Windows 95 days"
+        },
+        {
+          "name": "Claude Code",
+          "quote": "rebuilding the Photos Gallery using Claude Code"
+        },
+        {
+          "name": "WebView2",
+          "quote": "it runs on WebView2"
+        },
+        {
+          "name": "WinUI",
+          "quote": "WinUI is preached about often"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft design chief explains slow replacement of Windows 95-era components",
+      "takeaway": "Marcus Ash says legacy interface parts are platform components billions rely on, so rebuilding them must not break compatibility. The story also notes Microsoft's Photos Gallery rebuild with Claude Code runs on WebView2. No new admin changes were announced.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "872dc88416745e4a",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“The obsession for WinUI holds Windows back”: Satya Nadella’s ex-adviser says Microsoft’s native app framework was made for a “pre-AI world”",
+      "url": "https://www.windowslatest.com/2026/12/26/the-obsession-for-winui-holds-windows-back-satya-nadellas-ex-adviser-says-microsofts-native-app-framework-was-made-for-a-pre-ai-world/",
+      "published": "2026-12-26T02:00:13+00:00",
+      "excerpt": "Mat Velloso , who worked for four years as Satya Nadella ’s technical advisor , says Microsoft should stop pushing WinUI as the way to build Windows apps. He believes AI agents build software faster with tools already known by developers, and he said it after WinRust , an unofficial Rust rewrite of the Windows shell, claimed to open folders seven times faster than Windows 11. I actually like WinUI, so I don’t fully agree with Velloso. But Microsoft hasn’t made the framework easy for me to defend, and the company’s own apps and teams aren’t helping. WinRust rebuilds the Windows 11 taskbar and File Explorer in Rust, with wild speed claims You might’ve already seen the viral claims from WinRust on X. It’s an open-source project on GitHub that swaps the taskbar, File Explorer, file search, and Task Manager in place of small Rust apps, with no .NET or Electron. Of course, this is not a Microsoft project. WinRust desktop with Rust Explorer and Settings (via GitHub) Its developers’ benchmarks look wild, to be honest. Test Windows 11 WinRust Opening a folder 420ms 60ms Shell memory 366MB 46MB File search 8,340ms 45ms I say to take these with a grain of salt. The tests were on one laptop wi",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "WinUI",
+          "quote": "Microsoft should stop pushing WinUI as the way to build Windows apps"
+        },
+        {
+          "name": "WinRust",
+          "quote": "WinRust, an unofficial Rust rewrite of the Windows shell"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "claimed to open folders seven times faster than Windows 11"
+        }
+      ],
+      "ideas": [],
+      "headline": "Ex-Nadella adviser says WinUI is wrong path for Windows apps",
+      "takeaway": "Mat Velloso argues Microsoft should stop pushing WinUI because AI agents build software faster with tools developers already know. His comments follow WinRust, an unofficial open-source Rust rewrite of the Windows shell that claims faster folder opening. This is opinion and a community project, not a Microsoft roadmap change.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "920f69399ffb0f29",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft says replacing Windows 11’s Windows 95-era parts isn’t “a vibe coded weekend project,” because “break stuff also isn’t an option”",
+      "url": "https://www.windowslatest.com/2026/12/26/microsoft-says-replacing-windows-11s-windows-95-era-parts-isnt-a-vibe-coded-weekend-project-but-its-teams-outlook-and-photos-apps-are-web-apps/",
+      "published": "2026-12-25T19:30:05+00:00",
+      "excerpt": "It’s a running joke that Windows 11 still has parts of its interface made with code from the Windows 95 days, but Microsoft’s design chief has a compelling reason why replacing them takes years. Marcus Ash , Corporate Vice President of Design and Research for Windows and Devices, says these are platform components that billions of people depend on, and a rebuild can’t break them. Let me say right off the bat that I completely understand his point. But Microsoft recently published a post about rebuilding the Photos Gallery using Claude Code, and it runs on WebView2 , which, apart from not being native code, is also a RAM hog. There is no Windows 95 code here to make it time-consuming. WinUI is preached about often. Tokens for coding are unlimited. And Photos is used more than Run. So, why be pretentious? Microsoft says replacing Windows 95-era parts isn’t a weekend project It started when Ash posted on X about the new Run dialog , saying it helped Microsoft rethink how WinUI scales down to the smallest parts of Windows, and that Insiders will get the next round of shell performance and memory improvements in January. All this is good news, and I’m excited for what’s to come in 2027.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11 still has parts of its interface made with code from the Windows 95 days"
+        },
+        {
+          "name": "Claude Code",
+          "quote": "rebuilding the Photos Gallery using Claude Code"
+        },
+        {
+          "name": "WebView2",
+          "quote": "it runs on WebView2"
+        },
+        {
+          "name": "WinUI",
+          "quote": "WinUI is preached about often"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft design chief explains slow replacement of Windows 95-era components",
+      "takeaway": "Marcus Ash says legacy interface parts are platform components billions rely on, so rebuilding them must not break compatibility. The story also notes Microsoft's Photos Gallery rebuild with Claude Code runs on WebView2. No new admin changes were announced.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily Workplace Briefing. It's the twenty-sixth of December, twenty twenty-six, and thanks for spending part of the holiday period with me. Today's two stories are both commentary about the user interface foundations of Windows eleven. Neither one needs any action from you as an administrator, but both say something about where the platform is heading, and how much weight to give the noise around it.\n\nFirst, a former adviser to Satya Nadella has said Microsoft is on the wrong path with WinUI. Mat Velloso worked for four years as Nadella's technical advisor, and he now argues that Microsoft should stop pushing WinUI as the way to build Windows apps. His reasoning is about artificial intelligence. He believes AI agents build software faster when they use tools that developers already know, so steering people toward a newer, Microsoft-specific framework works against that. It's a pointed claim, and it matters because the person making it spent years close to the company's senior leadership. It's still an opinion, though, not a roadmap change, and nothing in the coverage suggests Microsoft has altered its guidance. The timing is what gave the comments traction. They followed the appearance of WinRust, an unofficial, open-source project on GitHub that rewrites parts of the Windows shell in Rust. According to the coverage, WinRust swaps the taskbar, File Explorer, file search and Task Manager for small Rust applications, with no dot-net runtime and no Electron involved. It went viral on X thanks to some striking benchmark numbers. In the project's own tests, opening a folder took four hundred and twenty milliseconds on Windows eleven and sixty milliseconds with WinRust, which is where the claim of seven times faster comes from. Shell memory use was three hundred and sixty-six megabytes against forty-six. File search took eight thousand, three hundred and forty milliseconds on Windows eleven and forty-five milliseconds with WinRust. Those are dramatic differences, and the author of the piece rightly tells readers to take them with a grain of salt. The tests ran on a single laptop, which means they say little about how the results would hold across the hardware and configurations we manage in real fleets. Nobody has shown how the numbers behave on older devices, on machines running endpoint security agents, or inside virtual desktop sessions. It's also worth remembering what a comparison like this leaves out. A small replacement that does a narrow set of tasks will naturally look lean beside the shipping Windows shell, which carries years of compatibility, accessibility, policy handling, extensibility and enterprise behaviour. Group policy, management hooks, third-party shell extensions and assistive technology all depend on the shell behaving in predictable ways. Whether WinRust could ever match that breadth is an open question, and the project is not a Microsoft product, so nobody should be planning deployments around it, or letting it near a managed device. The author of the article says he actually likes WinUI and doesn't fully agree with Velloso. Even so, he concedes that Microsoft hasn't made the framework easy to defend, and he points out that the company's own apps and teams aren't helping. That is a fair summary of a long-running frustration among developers. When the vendor's flagship applications don't consistently use its recommended framework, it sends a mixed message about whether that framework is the future, and developers deciding where to invest their time notice. For those of us on the endpoint side, the relevance is indirect but real. The responsiveness of File Explorer, the taskbar and search is what users actually notice and report to the service desk. Memory used by the shell is memory not available for line-of-business applications, particularly on lower-spec devices and in virtual desktop sessions where density matters. So the debate over frameworks is really a debate about everyday performance and the cost of running Windows at scale. What should you watch next? First, whether Microsoft responds to the performance comparison, either with its own figures or with improvements to the shell. Second, whether the argument about AI-assisted development changes how Microsoft positions its UI frameworks to third-party developers, since that would eventually affect the applications you package and support. And third, whether WinRust stays a curiosity or attracts enough contributors to be taken seriously. For now, treat it as an interesting community experiment and a useful reminder that users care about speed more than they care about frameworks.\n\nOur second story comes from the same debate, this time from the Microsoft side. Marcus Ash, Corporate Vice President of Design and Research for Windows and Devices, has explained why replacing parts of the interface that date back to the Windows ninety-five era takes years. It's a running joke among Windows users that some dialogs still look like they came from another century, and Ash's answer is that these are platform components that billions of people depend on. A rebuild, in his words as reported, can't break them. For anyone who manages enterprise estates, that argument will sound very familiar. Old dialogs and components are often called by older applications, scripts, automation tools and accessibility software. Change how one behaves and something in a customer's environment quietly stops working, usually on a Monday morning. Compatibility is the reason Windows is still the default business platform, and it is also the reason progress on the visible surface can feel slow. The author of the piece says he completely understands the point. The context for Ash's comments was a post on X about the new Run dialog. He said that work helped Microsoft rethink how WinUI scales down to the smallest parts of Windows. That phrase matters, because it suggests the Run dialog served as a test of whether the framework can handle tiny, frequently used pieces of the shell, not only full application windows. He also said Insiders will get the next round of shell performance and memory improvements in January. That is the most concrete forward-looking detail in the story, and it's worth noting for anyone who runs Insider rings or pilot groups. If you do, January is the time to compare shell responsiveness and memory use before and after, since those are exactly the areas Microsoft is promising to improve. Baseline measurements taken now would make that comparison far more meaningful than impressions alone. The author is clearly looking forward to what the company delivers in twenty twenty-seven, but he doesn't let Microsoft off lightly. He highlights that the company recently published a post about rebuilding the Photos Gallery using Claude Code, and that the result runs on WebView2. WebView2 is not native code, and the author calls it a RAM hog. His argument is that there is no Windows ninety-five code in Photos to make the work slow, so the usual excuse doesn't apply. He also notes that WinUI is preached about often, that coding tokens are effectively unlimited, and that Photos is used far more than the Run dialog. The question he's really asking is why Microsoft chose a web-based approach for a heavily used app when it keeps telling developers to adopt its native framework. That connects directly to the first story. Velloso says WinUI is the wrong path, WinRust claims huge gains from native Rust, and here a Microsoft rebuild leans on WebView2 while the company's design chief defends the slow pace of native replacement. The picture is of a platform whose owner is still working out how its own UI stack fits together. It is worth being fair to Microsoft. Ash's point about compatibility is legitimate, and the promised January improvements show active work on the shell's performance and memory. But the author's criticism is also fair, because consistency matters. Developers and IT teams look at what Microsoft ships itself to judge where a technology is going. As for practical impact, the coverage announces no new administrative changes, policies or settings. There is nothing to deploy, block or reconfigure. What you can do is keep an eye on memory use in apps that rely on WebView2, particularly on shared or constrained devices, and plan to test the Insider shell improvements in January if you have a pilot ring. Beyond that, the story is a useful reminder that the visible parts of Windows will keep changing gradually, and that compatibility will remain the brake on how quickly.\n\nThat's the briefing for today. Both stories are commentary rather than change, so there's nothing urgent to action. The things to watch are the January Insider shell improvements and how Microsoft responds on framework strategy. Thanks for listening, and I'll be back with the next briefing."
+}
