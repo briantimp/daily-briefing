@@ -1,0 +1,254 @@
+{
+  "edition": "euc",
+  "date": "2026-12-27",
+  "title": "Windows agents and WinUI density",
+  "tldr": "Quiet day with two Windows commentary pieces. Microsoft's Windows lead says AI agents are becoming OS users and are being contained with fixed rules, while Microsoft's design team acknowledges WinUI apps show less information than legacy Win32 tools. Neither item requires admin action.",
+  "generated_at": "2026-12-27T11:42:35+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "4d08c759e4615163",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows boss says Windows was built for people and apps, but AI agents are becoming its newest users, and Microsoft is building ways to contain them",
+      "url": "https://www.windowslatest.com/2026/12/27/windows-boss-says-windows-was-built-for-people-and-apps-but-ai-agents-are-becoming-its-newest-users-and-microsoft-is-building-ways-to-contain-them/",
+      "published": "2026-12-27T10:00:16+00:00",
+      "excerpt": "Pavan Davuluri , who heads Windows at Microsoft, says a lot of the security that is added to the OS was made for a world where you open an app, and the app does its job. Well, we have AI agents now that can keep working for hours, write their own code, and get a lot more stuff done, so Microsoft is putting them inside containers with rules they can’t change. If you remember, he called Windows an “agentic OS” in November 2025 and had to lock the replies on X because everyone hated the idea. He didn’t use that phrase even once in his latest interview, and for good reason, because this is nothing like what he said a year ago. But he did put AI agents right next to us on the list of who uses Windows. OpenClaw agent running inside MXC on a Windows 11 device with its own identity. Image: Microsoft AI agents are joining you on Windows, and its old security wasn’t made for them, says Pavan Davuluri At Microsoft Ignite, the host of the YouTube channel Future with Fawzi wanted agent security explained in simple terms, so he could go home and update his mom about “AI agents going rogue.” Davuluri smiled and started with who the OS was made for: “Operating systems for a long time now have been",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "OpenClaw agent running inside MXC on a Windows 11 device with its own identity"
+        },
+        {
+          "name": "OpenClaw",
+          "quote": "OpenClaw agent running inside MXC on a Windows 11 device"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "agentic OS",
+          "quote": "he called Windows an \"agentic OS\" in November 2025"
+        },
+        {
+          "name": "AI agent containment",
+          "quote": "Microsoft is putting them inside containers with rules they can't change"
+        }
+      ],
+      "headline": "Microsoft plans to contain AI agents on Windows with fixed rules",
+      "takeaway": "Windows head Pavan Davuluri says the OS's security model was built for apps, not long-running agents that write their own code. Microsoft is placing agents in containers with rules they can't change and giving them their own identity, which is relevant to future endpoint security planning.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8285ae93eae06d72",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Old Win32 still beats WinUI in one big way, as Microsoft confirms Windows 11’s legacy tools fit more on screen than its modern apps",
+      "url": "https://www.windowslatest.com/2026/12/26/old-win32-still-beats-winui-in-one-big-way-as-microsoft-confirms-windows-11s-legacy-tools-fit-more-on-screen-than-its-modern-apps/",
+      "published": "2026-12-26T18:15:24+00:00",
+      "excerpt": "You’re not alone if you’ve felt that Windows 11’s modern apps show less on your screen than the old ones. Microsoft’s design team now agrees there’s work to do. March Rogers , Partner Director of Design at Microsoft, says WinUI is getting refinements so that apps built with it can fit as much information as Windows’ decades-old admin tools. Truth be told, I learnt about WinUI’s padding problem the hard way. In November, I tried Microsoft’s WinUI Registry Editor sample, and I genuinely liked how roomy it looked, but power users on X roasted us and consequently Microsoft for it. Later, I counted the rows in my screenshot, and, well, they do have a point. Computer Management window with high information density. Credit: Windows Latest Microsoft wants WinUI to match the information density of MMC and older Windows apps Earlier this month, Marcus Ash , Corporate Vice President of Design and Research for Windows and Devices, posted on X that building the new Run dialog helped Microsoft rethink how WinUI scales from full apps down to the smallest parts of Windows. All that is well and good, and WinUI definitely needs as much love as it can get. But one user wasn’t impressed: “You did a ru",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "WinUI",
+          "quote": "WinUI is getting refinements so that apps built with it can fit as much information"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11's legacy tools fit more on screen than its modern apps"
+        },
+        {
+          "name": "Microsoft Management Console",
+          "quote": "match the information density of MMC and older Windows apps"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "information density",
+          "quote": "match the information density of MMC and older Windows apps"
+        }
+      ],
+      "headline": "Microsoft admits WinUI apps show less information than legacy Windows tools",
+      "takeaway": "Microsoft design leaders say WinUI is being refined so apps can match the information density of MMC and older Win32 admin tools. This is relevant to admins who find modern Windows 11 admin interfaces too spacious.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "4d08c759e4615163",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows boss says Windows was built for people and apps, but AI agents are becoming its newest users, and Microsoft is building ways to contain them",
+      "url": "https://www.windowslatest.com/2026/12/27/windows-boss-says-windows-was-built-for-people-and-apps-but-ai-agents-are-becoming-its-newest-users-and-microsoft-is-building-ways-to-contain-them/",
+      "published": "2026-12-27T10:00:16+00:00",
+      "excerpt": "Pavan Davuluri , who heads Windows at Microsoft, says a lot of the security that is added to the OS was made for a world where you open an app, and the app does its job. Well, we have AI agents now that can keep working for hours, write their own code, and get a lot more stuff done, so Microsoft is putting them inside containers with rules they can’t change. If you remember, he called Windows an “agentic OS” in November 2025 and had to lock the replies on X because everyone hated the idea. He didn’t use that phrase even once in his latest interview, and for good reason, because this is nothing like what he said a year ago. But he did put AI agents right next to us on the list of who uses Windows. OpenClaw agent running inside MXC on a Windows 11 device with its own identity. Image: Microsoft AI agents are joining you on Windows, and its old security wasn’t made for them, says Pavan Davuluri At Microsoft Ignite, the host of the YouTube channel Future with Fawzi wanted agent security explained in simple terms, so he could go home and update his mom about “AI agents going rogue.” Davuluri smiled and started with who the OS was made for: “Operating systems for a long time now have been",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "OpenClaw agent running inside MXC on a Windows 11 device with its own identity"
+        },
+        {
+          "name": "OpenClaw",
+          "quote": "OpenClaw agent running inside MXC on a Windows 11 device"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "agentic OS",
+          "quote": "he called Windows an \"agentic OS\" in November 2025"
+        },
+        {
+          "name": "AI agent containment",
+          "quote": "Microsoft is putting them inside containers with rules they can't change"
+        }
+      ],
+      "headline": "Microsoft plans to contain AI agents on Windows with fixed rules",
+      "takeaway": "Windows head Pavan Davuluri says the OS's security model was built for apps, not long-running agents that write their own code. Microsoft is placing agents in containers with rules they can't change and giving them their own identity, which is relevant to future endpoint security planning.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1c06fe57b7be52b8",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft defends its Windows XP Bliss Remix, saying it wasn’t made with AI but by “a few people who genuinely care about Windows”",
+      "url": "https://www.windowslatest.com/2026/12/27/microsoft-defends-its-windows-xp-bliss-remix-saying-it-wasnt-made-with-ai-but-by-a-few-people-who-genuinely-care-about-windows/",
+      "published": "2026-12-26T23:47:21+00:00",
+      "excerpt": "“No AI. No committees. No endless meetings.” Microsoft just denied allegations that it used AI to create a new Windows 11 wallpaper that closely resembles Windows XP’s famous Bliss . I don’t believe Microsoft used AI to recreate Bliss, but the denial makes it clear to me that the company’s obsession with AI is costing it people’s trust. Diego Baca, Microsoft’s vice president of design for Windows, explained that the Windows XP Bliss remix was actually created by people who love Windows. “Just a few people who genuinely care about Windows and our community, carving out extra time from our busy schedules to create something special,” Baca wrote on X. Microsoft’s clarification about the use of AI isn’t coming out of nowhere. The Bliss remix has received mixed reviews, with one user calling it “Bliss AI edition, not a remake” on Reddit. “I don’t like it. I hate the fakeness/artificial feeling of it, and it doesn’t even keep the same shape of the Bliss Hill. The right side is completely wrong. And everything is too high up, like there isn’t enough sky or clouds. The clouds are all wrong. It’s a cheap knockoff. And probably AI slop,” another user wrote in the same thread. New Bliss wallp",
+      "coverage": "repeat",
+      "duplicate_of": "0976aba094ba32ce",
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "a new Windows 11 wallpaper that closely resembles Windows XP's famous Bliss"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "50d3df88f595728e",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft says AI-coded software is already on hundreds of millions of Windows 11 PCs by default, and AI agents now help build OneDrive and SharePoint",
+      "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
+      "published": "2026-12-26T21:48:07+00:00",
+      "excerpt": "Microsoft has confirmed that AI agents are helping build OneDrive and SharePoint, but you don’t have to pay for either service to see their work. In fact, even the new Gallery in Windows 11’s inbox Photos app is the result of AI agents going berserk, and Microsoft is quite proud of it. “Across the OneDrive and SharePoint team, we’ve been embracing human-agent software development this year to build more secure, reliable and faster services and more delightful experiences – across desktop, web, and mobile,” Jeff Teper, Microsoft’s executive vice president of Apps and Agents, wrote on X on December 23 . “They [the team] decided to go “all-in” and rewrote Windows Photos from scratch – 1021 commits in 5 weeks, with better performance, and more features – and ship it as the default on hundreds of millions of Windows 11 PCs . The user feedback has been great, and the team is excited we now have a loop takes customer and product team ideas to build better products every day,” he added. Windows boss Pavan Davuluri also shared Jeff’s post, which pointed us to Windows 11’s fancy new Photos app . Microsoft says it started rebuilding the Gallery in Windows 11’s Photos app using Claude Code dir",
+      "coverage": "repeat",
+      "duplicate_of": "5be6197622bd8b09",
+      "tags": [
+        "windows",
+        "sharepoint-onedrive",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Windows Photos",
+          "quote": "rewrote Windows Photos from scratch – 1021 commits in 5 weeks"
+        },
+        {
+          "name": "OneDrive",
+          "quote": "AI agents are helping build OneDrive and SharePoint"
+        },
+        {
+          "name": "SharePoint",
+          "quote": "AI agents are helping build OneDrive and SharePoint"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "default on hundreds of millions of Windows 11 PCs"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "human-agent software development",
+          "quote": "embracing human-agent software development this year"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8285ae93eae06d72",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Old Win32 still beats WinUI in one big way, as Microsoft confirms Windows 11’s legacy tools fit more on screen than its modern apps",
+      "url": "https://www.windowslatest.com/2026/12/26/old-win32-still-beats-winui-in-one-big-way-as-microsoft-confirms-windows-11s-legacy-tools-fit-more-on-screen-than-its-modern-apps/",
+      "published": "2026-12-26T18:15:24+00:00",
+      "excerpt": "You’re not alone if you’ve felt that Windows 11’s modern apps show less on your screen than the old ones. Microsoft’s design team now agrees there’s work to do. March Rogers , Partner Director of Design at Microsoft, says WinUI is getting refinements so that apps built with it can fit as much information as Windows’ decades-old admin tools. Truth be told, I learnt about WinUI’s padding problem the hard way. In November, I tried Microsoft’s WinUI Registry Editor sample, and I genuinely liked how roomy it looked, but power users on X roasted us and consequently Microsoft for it. Later, I counted the rows in my screenshot, and, well, they do have a point. Computer Management window with high information density. Credit: Windows Latest Microsoft wants WinUI to match the information density of MMC and older Windows apps Earlier this month, Marcus Ash , Corporate Vice President of Design and Research for Windows and Devices, posted on X that building the new Run dialog helped Microsoft rethink how WinUI scales from full apps down to the smallest parts of Windows. All that is well and good, and WinUI definitely needs as much love as it can get. But one user wasn’t impressed: “You did a ru",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "WinUI",
+          "quote": "WinUI is getting refinements so that apps built with it can fit as much information"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11's legacy tools fit more on screen than its modern apps"
+        },
+        {
+          "name": "Microsoft Management Console",
+          "quote": "match the information density of MMC and older Windows apps"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "information density",
+          "quote": "match the information density of MMC and older Windows apps"
+        }
+      ],
+      "headline": "Microsoft admits WinUI apps show less information than legacy Windows tools",
+      "takeaway": "Microsoft design leaders say WinUI is being refined so apps can match the information density of MMC and older Win32 admin tools. This is relevant to admins who find modern Windows 11 admin interfaces too spacious.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily Workplace Briefing. It's Sunday, the twenty-seventh of December, twenty twenty-six. It's a quiet day, with two commentary pieces on Windows. One is about AI agents and how Microsoft plans to secure them, and the other is about how much information modern Windows apps put on screen compared with the older administrative tools. Neither item calls for admin action today, but both say something useful about where the platform is heading, so let's take them in order.\n\nFirst, the security model for AI agents on Windows. Windows Latest reports on an interview with Pavan Davuluri, who heads Windows at Microsoft. His starting point is a simple observation about history. He says a lot of the security that has been added to the operating system was made for a world where you open an app, and the app does its job. That assumption has shaped decades of design, from permissions to prompts to how software is trusted once it is running. AI agents break it. According to the report, these agents can keep working for hours, write their own code, and get a lot more done than a traditional application ever would. That is a very different risk profile from a program that does one defined task and then closes. Microsoft's answer, as Davuluri describes it, is to put agents inside containers with rules they cannot change. The article includes an image showing an OpenClaw agent running inside something labeled M X C on a Windows eleven device, with its own identity. That detail matters for anyone working in endpoint security. Giving an agent its own identity means its actions can be separated from those of the person who is signed in, which is the foundation for auditing, for access decisions, and for working out afterward who or what actually did something. The excerpt does not explain how M X C works internally, so it would be a mistake to read more into the label than the source supports. There is also some context worth knowing. In November twenty twenty-five, Davuluri called Windows an agentic OS, and the article says he had to lock replies on X because so many people hated the idea. In this latest interview, according to the author, he did not use that phrase even once, and the author says that is for good reason, because what he describes now is nothing like what he said a year ago. The tone has moved from announcing a vision to explaining constraints. What he did do was place AI agents right next to people on the list of who uses Windows. That is a notable shift in framing, because it treats an agent as a kind of user of the operating system rather than as a feature bolted onto it. The conversation took place at Microsoft Ignite, where the host of the YouTube channel Future with Fawzi asked for agent security to be explained in simple terms, so he could go home and update his mother about AI agents going rogue. Davuluri smiled and began with who operating systems were originally built for, and the excerpt cuts off just as the argument starts. For admins, nothing needs to change right now. The excerpt gives no timelines, no policy controls, and no management settings, so there is nothing to deploy or block. It is still a useful signal for planning. If agents are going to be treated as users with their own identities, expect questions about how those identities appear in logs, how they are governed through tools like Entra and Intune, what conditional access means for a non-human user, and how containment rules will sit alongside existing endpoint protection. Those are my questions, not claims from the article, but they are the natural next ones. The thing to watch is documentation. When Microsoft publishes concrete guidance on agent identity and containment, that is where this idea either becomes something manageable or becomes one more thing for security teams to chase.\n\nSecond, a story about screen density, which will sound familiar to anyone who spends their day in admin consoles. Windows Latest says you are not alone if you have felt that Windows eleven's modern apps show less on your screen than the old ones, and Microsoft's design team now agrees there is work to do. Marc Rogers, Partner Director of Design at Microsoft, says WinUI is getting refinements so that apps built with it can fit as much information as Windows' decades-old admin tools. That is a direct acknowledgment of a complaint power users have made for years. The author adds a personal note, saying they learned about WinUI's padding problem the hard way. In November, they tried Microsoft's WinUI Registry Editor sample and genuinely liked how roomy it looked. Power users on X then roasted the author and, as a result, Microsoft. Later, the author counted the rows in their own screenshot and admitted the critics had a point. The comparison in the article is with Computer Management, a window that shows a great deal of information at once and is the kind of M M C based tool many admins have used for decades. The headline goal is that WinUI should match the information density of M M C and older Windows apps. There is a second thread from earlier this month. Marcus Ash, Corporate Vice President of Design and Research for Windows and Devices, posted on X that building the new Run dialog helped Microsoft rethink how WinUI scales from full apps down to the smallest parts of Windows. In other words, the company is treating small surfaces like the Run dialog as a test of whether the framework can flex in both directions, rather than only producing large, airy layouts. The author says all of that is well and good, and that WinUI definitely needs as much love as it can get, but notes that one user was not impressed by the response. The excerpt ends mid-quote, so we do not know the full complaint. For admins and engineers, this matters because density is a real productivity issue rather than a matter of taste. Tools such as Event Viewer, Device Manager, Services and Computer Management let you scan many rows at once, compare values, and spot anomalies without scrolling. Anyone who has moved between those and newer, more spacious interfaces knows how much that changes the work. Fewer rows on screen means more scrolling, more clicking, and more chances to miss something during troubleshooting. There is no release date and no specific change described in the excerpt, so treat this as an acknowledgment rather than a fix. What to watch is whether future Microsoft admin tools offer compact layouts or density options, and whether samples like the registry editor get tighter spacing. If Microsoft wants administrators to move off the legacy consoles, matching their information density is a reasonable place to start.\n\nThat's the briefing for today. Neither story needs action, but both are worth keeping in mind as you plan around agents on endpoints and the tools your team will use. Thanks for listening, and I'll be back with the next edition."
+}
