@@ -1,0 +1,557 @@
+{
+  "edition": "ai",
+  "date": "2026-12-28",
+  "title": "AI and security dominate year-end",
+  "tldr": "Year-end coverage centers on AI's impact on security, with Meta's Muse vulnerability, a suspected AI-assisted attack on China's payment sector, and Google adding guardrails to Gemini around cryptography. Commentary also looks at agentic engineering's effects on open source and technical debt.",
+  "generated_at": "2026-12-28T14:01:40+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "0b197a857e2bc281",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "published": "2026-12-28T13:00:38+00:00",
+      "excerpt": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack. Muse: The poster child for AI insecurity Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent . Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "agents",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Meta Muse",
+          "quote": "Muse, Meta’s extraordinarily privileged agentic assistant"
+        }
+      ],
+      "ideas": [],
+      "headline": "AI reshaped security in 2026, from Muse flaws to AI-found bugs",
+      "takeaway": "Ars Technica's review says AI was both target and tool: Meta's Muse agent had a zero-day giving installed apps and terminal commands full control, while AI also aided vulnerability discovery and faster attacks. It frames agentic assistants' broad privileges as a danger.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c18e3d3b655ffe2c",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published": "2026-12-27T17:00:00+00:00",
+      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI-assisted cyberattacks",
+          "quote": "a suspected AI-assisted attack hits China’s payment sector"
+        }
+      ],
+      "headline": "Asia-Pacific on high cyber alert after suspected AI-assisted attack",
+      "takeaway": "A suspected AI-assisted attack hit China's payment sector, alongside a string of regional data breaches exposing millions of people's personal data. It shows AI-assisted attacks are appearing in real incidents.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "64a3d26e520d067f",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "2026-12-27T19:32:22+00:00",
+      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Gemini",
+          "quote": "adding guardrails to prevent Gemini from weakening cryptography"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "guardrails",
+          "quote": "adding guardrails to prevent Gemini from weakening cryptography"
+        }
+      ],
+      "headline": "Google adds guardrails to stop Gemini weakening cryptography",
+      "takeaway": "Google says it is restricting Gemini capabilities to prevent it from weakening cryptography. Limiting model abilities for safety is a fraught decision for tech companies.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3b5d908fd649e111",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "published": "2026-12-27T11:54:04+00:00",
+      "excerpt": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first. Many of our communities see this change as a threat to their existence, and they",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "coding",
+        "open-source"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "agentic engineering",
+          "quote": "end-of-year review of the current state of agentic engineering"
+        }
+      ],
+      "headline": "Armin Ronacher reviews agentic engineering and its open source impact",
+      "takeaway": "Ronacher's year-end essay warns that people opting out of agentic engineering are the voices most needed to guide it, and that the technology will deeply affect Python, Rust and JavaScript communities and open source norms.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a8558527419ec1ff",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "published": "2026-12-27T10:05:56+00:00",
+      "excerpt": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "agents"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "technical debt",
+          "quote": "my tolerance for technical debt has gone WAY down"
+        },
+        {
+          "name": "coding agents",
+          "quote": "Since I started leaning hard into coding agents"
+        }
+      ],
+      "headline": "Coding agents are lowering Willison's tolerance for technical debt",
+      "takeaway": "Simon Willison notes that with coding agents, refactors become cheap side tasks reviewed minutes later, so accumulating technical debt is less justifiable as a tradeoff.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cff41fc835e2066c",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "published": "2026-12-28T12:30:00+00:00",
+      "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in generative AI content.\" A noble mission indeed. But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "research"
+      ],
+      "products": [
+        {
+          "name": "Pangram",
+          "quote": "Pangram, an AI-detection startup founded in 2023"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "AI detection",
+          "quote": "rebuild trust amid the increase in generative AI content"
+        }
+      ],
+      "headline": "AI writing erodes trust in text; detector Pangram under scrutiny",
+      "takeaway": "AI-generated writing is appearing in publishing, prizes and newspapers, and publishers are pulling books over suspected AI use. Detection startup Pangram has become a focal point of the resulting trust disputes.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2708e4382788ccab",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T13:00:00+00:00",
+      "excerpt": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near when we don't have to engage with an email platform directly. It can't come soon enough. This summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would have slipped through the cracks had the agents not brought them to my attention. \"Huh,\" I thought. \"That's nice.\" I'm not alone: Joanna Stern gave Chat … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "products"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI email agents",
+          "quote": "the AI agents I was testing were flagging a couple of interesting emails"
+        }
+      ],
+      "headline": "Agents that triage email suggest inboxes may soon be automated",
+      "takeaway": "The Verge's writer found AI agents surfaced important emails that would have been missed, and argues people may soon stop engaging with email platforms directly.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "0b197a857e2bc281",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "published": "2026-12-28T13:00:38+00:00",
+      "excerpt": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack. Muse: The poster child for AI insecurity Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent . Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "agents",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Meta Muse",
+          "quote": "Muse, Meta’s extraordinarily privileged agentic assistant"
+        }
+      ],
+      "ideas": [],
+      "headline": "AI reshaped security in 2026, from Muse flaws to AI-found bugs",
+      "takeaway": "Ars Technica's review says AI was both target and tool: Meta's Muse agent had a zero-day giving installed apps and terminal commands full control, while AI also aided vulnerability discovery and faster attacks. It frames agentic assistants' broad privileges as a danger.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2708e4382788ccab",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T13:00:00+00:00",
+      "excerpt": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near when we don't have to engage with an email platform directly. It can't come soon enough. This summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would have slipped through the cracks had the agents not brought them to my attention. \"Huh,\" I thought. \"That's nice.\" I'm not alone: Joanna Stern gave Chat … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "products"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI email agents",
+          "quote": "the AI agents I was testing were flagging a couple of interesting emails"
+        }
+      ],
+      "headline": "Agents that triage email suggest inboxes may soon be automated",
+      "takeaway": "The Verge's writer found AI agents surfaced important emails that would have been missed, and argues people may soon stop engaging with email platforms directly.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cff41fc835e2066c",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "published": "2026-12-28T12:30:00+00:00",
+      "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in generative AI content.\" A noble mission indeed. But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "research"
+      ],
+      "products": [
+        {
+          "name": "Pangram",
+          "quote": "Pangram, an AI-detection startup founded in 2023"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "AI detection",
+          "quote": "rebuild trust amid the increase in generative AI content"
+        }
+      ],
+      "headline": "AI writing erodes trust in text; detector Pangram under scrutiny",
+      "takeaway": "AI-generated writing is appearing in publishing, prizes and newspapers, and publishers are pulling books over suspected AI use. Detection startup Pangram has become a focal point of the resulting trust disputes.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "783659d3cc196af5",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "published": "2026-12-28T12:00:00+00:00",
+      "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even its own creators believe has a non-negligible chance of wiping out humanity. AI companies, investors, and politicians all need you to understand: This is urgent. But a race to what , exactly? It's almost comical that a concept invoked to explain so much of what happens in AI is itself so po … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI race",
+          "quote": "the great AI race"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "7354ee6467f84972",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published": "2026-12-27T22:15:00+00:00",
+      "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "coverage": "repeat",
+      "duplicate_of": "a369c0f0ff86d0b4",
+      "tags": [
+        "policy",
+        "chips"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "chip export controls",
+          "quote": "new chip export controls “could end up, literally, in World War III.”"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "64a3d26e520d067f",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "2026-12-27T19:32:22+00:00",
+      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Gemini",
+          "quote": "adding guardrails to prevent Gemini from weakening cryptography"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "guardrails",
+          "quote": "adding guardrails to prevent Gemini from weakening cryptography"
+        }
+      ],
+      "headline": "Google adds guardrails to stop Gemini weakening cryptography",
+      "takeaway": "Google says it is restricting Gemini capabilities to prevent it from weakening cryptography. Limiting model abilities for safety is a fraught decision for tech companies.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c18e3d3b655ffe2c",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published": "2026-12-27T17:00:00+00:00",
+      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI-assisted cyberattacks",
+          "quote": "a suspected AI-assisted attack hits China’s payment sector"
+        }
+      ],
+      "headline": "Asia-Pacific on high cyber alert after suspected AI-assisted attack",
+      "takeaway": "A suspected AI-assisted attack hit China's payment sector, alongside a string of regional data breaches exposing millions of people's personal data. It shows AI-assisted attacks are appearing in real incidents.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5de0ad4cef8718a9",
+      "group": "lab-blogs",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published": "2026-12-27T14:50:31+00:00",
+      "excerpt": "",
+      "coverage": "syndicated",
+      "duplicate_of": "64a3d26e520d067f",
+      "tags": [
+        "safety",
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Gemini",
+          "quote": "Dedicated cryptanalysis safeguards for Gemini"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "cryptanalysis safeguards",
+          "quote": "Dedicated cryptanalysis safeguards for Gemini"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "1c7fc239d8a21dfe",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "published": "2026-12-27T12:25:25+00:00",
+      "excerpt": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "coding"
+      ],
+      "products": [
+        {
+          "name": "Git",
+          "quote": "Git's \"dumb protocol\""
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3b5d908fd649e111",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "published": "2026-12-27T11:54:04+00:00",
+      "excerpt": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first. Many of our communities see this change as a threat to their existence, and they",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "coding",
+        "open-source"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "agentic engineering",
+          "quote": "end-of-year review of the current state of agentic engineering"
+        }
+      ],
+      "headline": "Armin Ronacher reviews agentic engineering and its open source impact",
+      "takeaway": "Ronacher's year-end essay warns that people opting out of agentic engineering are the voices most needed to guide it, and that the technology will deeply affect Python, Rust and JavaScript communities and open source norms.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a8558527419ec1ff",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "published": "2026-12-27T10:05:56+00:00",
+      "excerpt": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "agents"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "technical debt",
+          "quote": "my tolerance for technical debt has gone WAY down"
+        },
+        {
+          "name": "coding agents",
+          "quote": "Since I started leaning hard into coding agents"
+        }
+      ],
+      "headline": "Coding agents are lowering Willison's tolerance for technical debt",
+      "takeaway": "Simon Willison notes that with coding agents, refactors become cheap side tasks reviewed minutes later, so accumulating technical debt is less justifiable as a tradeoff.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily AI Briefing. It's Monday, the twenty-eighth of December, twenty twenty-six. Today is a year-end edition, and security dominates it: AI as a target, AI as a tool for attackers and researchers, and guardrails placed on the models themselves. Then we turn to what agentic engineering is doing to open source and to code quality, and we finish with two stories about trust in text and the possible fate of the inbox.\n\nFirst, Ars Technica's review of the biggest security stories of the year, which it says were dominated by AI. The review sorts them into a few kinds. In some cases the AI was the thing being hacked. In others, AI systems assisted in vulnerability discoveries that would not have been possible otherwise. Elsewhere, AI helped unleash attacks with unprecedented speed. And the review adds, with some bite, that the role of AI in security was hyped to shameful, never-before-seen levels. Its poster child for insecurity is Muse, Meta's extraordinarily privileged agentic assistant. Within days of founder and CEO Mark Zuckerberg declaring that Muse was built from the ground up for privacy and security, researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent. Ars argues that failures this severe pose a clear and present danger, not only to users but potentially to people who don't use AI at all but interact with those who do. The lesson for engineers is the one the review keeps returning to: an agent with broad privileges is an attractive target, because whoever controls the agent inherits everything it can do. If you are building or deploying assistants with access to files, terminals and accounts, the privilege boundary around them deserves as much scrutiny as the model itself. It is also worth noting the timing in this story. A public claim about security design was followed within days by a researcher showing a serious flaw, which is a reminder that marketing statements are not a substitute for adversarial testing.\n\nNext, the threat picture in Asia. TechCrunch reports that the region is ending twenty twenty-six on high cyber alert. A suspected AI-assisted attack has hit China's payment sector, and a string of data breaches across the region has put millions of people's personal information at risk. The excerpt is brief, and the word suspected matters, so we shouldn't read more into the attribution than the reporting supports. We don't have details on how the attack worked or what role AI actually played. Still, it fits the theme of the Ars review: AI-assisted attacks are appearing in real incidents, not only in research demos and vendor slides. Payment systems are a revealing target because speed and scale matter so much there, and those are exactly the areas where automation tends to help attackers. The breaches add a second pressure. Personal data exposed at that scale becomes raw material for follow-on fraud and phishing, which is where automation can help attackers again. For security teams, the practical question is whether detection and response can keep pace when the other side may be automating reconnaissance and exploitation. Watch for more detail on how the attack was carried out, and for whether regulators in the region respond to the breaches with new requirements.\n\nThird, Google is adding guardrails to stop Gemini from weakening cryptography, according to TechCrunch. The report frames the move with a simple observation: it can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety. That tension is real. Cryptography is a domain where the same knowledge serves defenders and attackers, and where a subtly weakened implementation can look correct while being broken. A model that quietly steers a developer toward a weaker algorithm, or a flawed way of using a sound one, could do damage that nobody notices for years. Restricting the model here protects against that outcome, but it can also get in the way of legitimate security work and research, and companies are rarely eager to disappoint their paying users. For engineers, the takeaway is to treat model-generated cryptographic code with the same suspicion you would give any unreviewed code, and to expect more domain-specific limits from vendors over time. How Google draws the line, and how openly it explains where that line sits, will be worth watching, because other providers will face the same choice.\n\nNow to the question of how we build software with these tools. Simon Willison highlights Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. Willison says there is a lot to think about in it, and he shares Ronacher's concern that the people who have opted out of this new world are the ones whose voices and experience are most needed to guide everyone in the right direction. Ronacher admits that many people he worked with and learned from have made the opposite choice, and that to many of his former colleagues he has lost the plot. He writes anyway, because he believes the technology is about to have a painful impact on the communities he calls home. It does not matter, he says, whether it is Python, Rust or JavaScript; all of them will be affected. He also looks at open source history. The fight for freely available software under liberal licenses was important, and in his words, it was won. Now the environment is dramatically different: large language models are trained on information shared in the open, while the doors are being closed behind the companies that came first. Many communities see this change as a threat to their existence. If you maintain or depend on open source projects, this is a debate you will be pulled into, and the argument that skeptics should stay at the table rather than walk away is worth taking seriously.\n\nOn a more practical note, Willison also shared a comment about technical debt, posted in a Hacker News discussion of an interview with Colin Percival. Since he started leaning hard into coding agents, he says, his tolerance for technical debt has gone way down. Taking on debt used to be a development time tradeoff: the whole point of accumulating it was a short-term advantage in exchange for paying it down later. Now, telling an agent to restructure a method into a new class, then update the tests, the docs and every place that uses it, is just a prompt. It can run as a side quest, and he can review the resulting work a few minutes later. The implication is that when refactoring becomes cheap, the justification for shortcuts weakens, and teams may need to revisit the habits and excuses that built up when cleanup was expensive. The catch, which his own description implies, is that review remains the bottleneck. A cheap refactor still needs a careful reader, and the human attention spent on it is now the scarce resource.\n\nOur sixth story is about trust in writing. The Verge describes AI-generated text turning up everywhere: on fanfiction websites, on the opinion pages of major newspapers, in small literary journals you have never heard of, and in magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI, and literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all sits Pangram, an AI-detection startup founded in twenty twenty-three, whose stated mission is to rebuild trust amid the increase in generative AI content. The Verge calls that a noble mission, but suggests that rather than rebuilding trust, Pangram is becoming an avatar for the fissures in a hopelessly fractured landscape. For technical leaders, the point is that this is no longer only a literary problem. Any organization that accepts written work, whether applications, reports or documentation, faces the same question of what to do when authorship is uncertain. Detection is contested and imperfect, so policies built on a single detector's verdict invite disputes, and clear expectations about disclosure may matter more than any tool.\n\nFinally, a lighter note from The Verge on email. The writer says they never want to look directly into their inbox again. They delete emails and the emails come right back the next day; they unsubscribe from a list and somehow end up signed right back up. Managing an inbox, they say, is a chore that's rarely worth the effort. But this summer, the AI agents they were testing began flagging a couple of interesting emails, things that would have slipped through the cracks had the agents not brought them to their attention. The writer's reaction was simply that it was nice, and they note they are not alone, pointing to Joanna Stern's experiments as well. The argument is that the time is near when we won't have to engage with an email platform directly, and that it can't come soon enough. The security stories earlier in this episode are the natural counterweight. An agent that reads and acts on your inbox is exactly the kind of privileged assistant that needs careful limits, so the convenience is real, but so is the risk.\n\nThat's the briefing for today. Thanks for listening, and see you next time."
+}

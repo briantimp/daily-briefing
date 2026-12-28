@@ -1,0 +1,393 @@
+{
+  "edition": "euc",
+  "date": "2026-12-28",
+  "title": "Teams file blocking and Intune MCP",
+  "tldr": "A quiet holiday-period day: Teams admins can now customize the blocked file extension list, and Microsoft's MCP Server for IT Admins brings AI access to Entra and Intune data. Other items cover Microsoft's multi-model Copilot strategy and a roundup of 2026 Microsoft 365 features.",
+  "generated_at": "2026-12-28T14:02:48+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "e72c918d001207c9",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "published": "2026-12-28T13:28:56+00:00",
+      "excerpt": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "teams",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Teams",
+          "quote": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats"
+        }
+      ],
+      "ideas": [],
+      "headline": "Teams lets admins customize blocked file extensions",
+      "takeaway": "Administrators can now modify the list of file extensions Teams treats as security threats to match company requirements. Review your policy and add extensions that fit your risk profile.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ff69b9500f9b5f50",
+      "group": "news",
+      "source": "msendpointmgr",
+      "source_name": "MSEndpointMgr",
+      "title": "Intune and MCP, Part 1: Where does my data go?",
+      "url": "https://msendpointmgr.com/2026/12/28/intune-and-mcp-part-1-where-does-my-data-go/",
+      "published": "2026-12-28T13:54:27+00:00",
+      "excerpt": "I’ve had some time off over Christmas and I’ve been using some of my turkey digestion time to catch up on what came out of Ignite . Microsoft now has an MCP server that can read Intune, and I wanted to dig into it. It’s called Microsoft MCP Server for IT Admins , and it covers Entra and Intune. Not to be confused with Work IQ MCP , which is also from Microsoft. That one lets an assistant work with somebody’s Microsoft 365 data, such as email, files and Teams. So if you want help with your inbox, that’s Work IQ. You may also know Microsoft MCP Server for IT Admins by its old name, Microsoft MCP Server for Enterprise. That name and its /enterprise address are deprecated . We’ve previously looked at getting started with Security Copilot and the Security Copilot agents in Intune , so this felt like the obvious next thing to poke at. My plan was a quick beginner’s guide. Grant a permission, ask a question, take a screenshot, job done. But the rabbit hole went deeper than I had anticipated. That’s how this guide became four parts. This one is about where your data goes, and part two is about what the assistant can do. Part three is the guide I meant to write in the first place, and part ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "identity",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Microsoft MCP Server for IT Admins",
+          "quote": "It’s called Microsoft MCP Server for IT Admins , and it covers Entra and Intune."
+        },
+        {
+          "name": "Microsoft Intune",
+          "quote": "Microsoft now has an MCP server that can read Intune"
+        },
+        {
+          "name": "Work IQ MCP",
+          "quote": "Not to be confused with Work IQ MCP , which is also from Microsoft."
+        },
+        {
+          "name": "Security Copilot",
+          "quote": "getting started with Security Copilot and the Security Copilot agents in Intune"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Model Context Protocol",
+          "quote": "Microsoft now has an MCP server that can read Intune"
+        }
+      ],
+      "headline": "Microsoft MCP Server for IT Admins covers Entra and Intune",
+      "takeaway": "Microsoft's MCP server for Entra and Intune was formerly named Microsoft MCP Server for Enterprise, and the old name and its /enterprise address are deprecated. It is distinct from Work IQ MCP, which covers Microsoft 365 data such as email, files and Teams; check where your data goes before enabling it.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5007b16b49881eab",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“It stinks that we don’t have our own model,” a top Microsoft exec once thought, and now Copilot Cowork has five Claude models and none of Microsoft’s",
+      "url": "https://www.windowslatest.com/2026/12/28/it-stinks-that-we-dont-have-our-own-model-a-top-microsoft-exec-once-thought-and-now-copilot-cowork-has-five-claude-models-and-none-of-microsofts/",
+      "published": "2026-12-27T18:50:16+00:00",
+      "excerpt": "Charles Lamanna , the Microsoft Executive Vice President for Copilot’s platform, Office and Teams, says one PowerPoint deck made in Copilot can go through as many as three AI models before it appears on screen. Claude Opus makes the slides, OpenAI’s GPT Image makes the pictures, and a smaller model may read your data. He’s clearly proud of it, which is funny, because he’d have told you a very different story a year and a half ago. Back then, Copilot used OpenAI’s models, and Microsoft had already invested $13.75 billion in the ChatGPT maker. Now, Redmond has a whole family of MAI models, reportedly pays Anthropic more than $2 billion a year, and even lets Elon Musk’s Grok into Office. But a certain colleague of Lamanna wants to get rid of that Anthropic bill. Microsoft wasn’t allowed to build a giant AI model 18 months ago because of its OpenAI deal Lamanna spoke to Abhijay Arora at the Power Platform Community Conference, and I watched the video that came out on December 17. It’s a paid partnership with Microsoft, so yes, there’s a ton of Copilot sales pitch, which I’m gladly immune to. But when Arora asked what has changed with Copilot, Lamanna said this: “If you’d asked me 18 mo",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Copilot Cowork",
+          "quote": "now Copilot Cowork has five Claude models and none of Microsoft’s"
+        }
+      ],
+      "ideas": [],
+      "headline": "Copilot Cowork uses five Claude models and no Microsoft models",
+      "takeaway": "Microsoft's Copilot platform lead says one PowerPoint deck may pass through up to three AI models. Microsoft reportedly pays Anthropic over $2 billion a year, which is relevant to data handling and model governance questions.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8ae504a4b21cbe06",
+      "group": "news",
+      "source": "computerworld",
+      "source_name": "Computerworld",
+      "title": "20 don’t-miss Microsoft 365 features introduced in 2026",
+      "url": "https://www.computerworld.com/article/4265020/dont-miss-microsoft-365-features-introduced-in-2026.html",
+      "published": "2026-12-28T08:02:33+00:00",
+      "excerpt": "Microsoft’s new Copilot “super-app,” which unifies AI chat, code, and agents , may have grabbed the most headlines this year, but the company hasn’t been neglecting the individual apps in its Microsoft 365 suite. In fact, Microsoft rolled out so many new features in Word, Excel, PowerPoint and other M365 apps in 2026 that it’s tough to keep track of them all. This year’s updates were dominated by AI as Microsoft expanded Copilot throughout its office suite. Excel got the most AI additions: 2026 may henceforth be known as the year when Copilot super-powered Excel. But a number of new non-AI features are worth knowing about as well. Here are some highly useful features added to M365 apps this year that you might have missed. Note: Between the array of different M365 and Copilot licenses and Microsoft’s propensity for rolling out new features very gradually, you may not have access to all the features covered here. But they’re worth keeping an eye out for. New in Excel 1. Query local workbooks with Copilot : You can use Copilot Chat to query Excel files that are stored locally on your PC. Previously, your files needed to be stored on OneDrive for Copilot Chat to interact with them. 2.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365",
+          "quote": "20 don’t-miss Microsoft 365 features introduced in 2026"
+        },
+        {
+          "name": "Microsoft 365 Copilot",
+          "quote": "Microsoft’s new Copilot “super-app,” which unifies AI chat, code, and agents"
+        },
+        {
+          "name": "Excel",
+          "quote": "Excel got the most AI additions"
+        }
+      ],
+      "ideas": [],
+      "headline": "Computerworld lists 20 Microsoft 365 features added in 2026",
+      "takeaway": "The roundup highlights new Copilot-driven and non-AI features across Word, Excel and PowerPoint, with Excel getting the most AI additions. Availability varies by license and gradual rollout.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "ff69b9500f9b5f50",
+      "group": "news",
+      "source": "msendpointmgr",
+      "source_name": "MSEndpointMgr",
+      "title": "Intune and MCP, Part 1: Where does my data go?",
+      "url": "https://msendpointmgr.com/2026/12/28/intune-and-mcp-part-1-where-does-my-data-go/",
+      "published": "2026-12-28T13:54:27+00:00",
+      "excerpt": "I’ve had some time off over Christmas and I’ve been using some of my turkey digestion time to catch up on what came out of Ignite . Microsoft now has an MCP server that can read Intune, and I wanted to dig into it. It’s called Microsoft MCP Server for IT Admins , and it covers Entra and Intune. Not to be confused with Work IQ MCP , which is also from Microsoft. That one lets an assistant work with somebody’s Microsoft 365 data, such as email, files and Teams. So if you want help with your inbox, that’s Work IQ. You may also know Microsoft MCP Server for IT Admins by its old name, Microsoft MCP Server for Enterprise. That name and its /enterprise address are deprecated . We’ve previously looked at getting started with Security Copilot and the Security Copilot agents in Intune , so this felt like the obvious next thing to poke at. My plan was a quick beginner’s guide. Grant a permission, ask a question, take a screenshot, job done. But the rabbit hole went deeper than I had anticipated. That’s how this guide became four parts. This one is about where your data goes, and part two is about what the assistant can do. Part three is the guide I meant to write in the first place, and part ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "identity",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Microsoft MCP Server for IT Admins",
+          "quote": "It’s called Microsoft MCP Server for IT Admins , and it covers Entra and Intune."
+        },
+        {
+          "name": "Microsoft Intune",
+          "quote": "Microsoft now has an MCP server that can read Intune"
+        },
+        {
+          "name": "Work IQ MCP",
+          "quote": "Not to be confused with Work IQ MCP , which is also from Microsoft."
+        },
+        {
+          "name": "Security Copilot",
+          "quote": "getting started with Security Copilot and the Security Copilot agents in Intune"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Model Context Protocol",
+          "quote": "Microsoft now has an MCP server that can read Intune"
+        }
+      ],
+      "headline": "Microsoft MCP Server for IT Admins covers Entra and Intune",
+      "takeaway": "Microsoft's MCP server for Entra and Intune was formerly named Microsoft MCP Server for Enterprise, and the old name and its /enterprise address are deprecated. It is distinct from Work IQ MCP, which covers Microsoft 365 data such as email, files and Teams; check where your data goes before enabling it.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e72c918d001207c9",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "published": "2026-12-28T13:28:56+00:00",
+      "excerpt": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "teams",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Teams",
+          "quote": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats"
+        }
+      ],
+      "ideas": [],
+      "headline": "Teams lets admins customize blocked file extensions",
+      "takeaway": "Administrators can now modify the list of file extensions Teams treats as security threats to match company requirements. Review your policy and add extensions that fit your risk profile.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f7b8b6c1319e27cc",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "I tested a free Rust rebuild of Windows 11’s shell, and it ran up to 10x faster than Microsoft’s, from Task Manager to File Explorer and the taskbar",
+      "url": "https://www.windowslatest.com/2026/12/28/i-tested-a-free-rust-rebuild-of-windows-11s-shell-and-it-ran-up-to-10x-faster-than-microsofts-from-task-manager-to-file-explorer-and-the-taskbar/",
+      "published": "2026-12-28T11:50:48+00:00",
+      "excerpt": "WinRust is a free, six-week-old project that can replace Windows 11’s taskbar, File Explorer, Search, and Task Manager with tiny apps written in Rust. I installed it on my Windows 11 virtual machine with just 4GB of RAM, where everything tests my patience, but now it’s astonishingly fast. For example, the Rust Task Manager opened in about a tenth of a second, while Microsoft’s took 1.3 seconds. https://www.windowslatest.com/wp-content/uploads/2026/12/Shell-actions-in-WinRust-are-extremely-fast.mp4 Note that WinRust isn’t a new operating system. The kernel, your drivers, Microsoft Defender, and all your apps are still Windows 11, and WinRust only swaps the shell parts you see and click. The interesting part is that Microsoft spent most of 2026 trying to make those parts faster, but a bunch of strangers on GitHub did it better. WinRust lets you choose which parts of Windows 11 to replace. Credit: Windows Latest WinRust’s Task Manager opens almost 10 times faster than Windows 11’s on my 4GB RAM PC I recorded both Task Managers opening from the taskbar’s right-click menu, and then went through the videos frame by frame (yes, I had a fun weekend). On Windows 11, the menu closed, and I s",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "WinRust",
+          "quote": "WinRust is a free, six-week-old project that can replace Windows 11’s taskbar, File Explorer, Search, and Task Manager"
+        },
+        {
+          "name": "Windows 11",
+          "quote": "replace Windows 11’s taskbar, File Explorer, Search, and Task Manager with tiny apps written in Rust"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8ae504a4b21cbe06",
+      "group": "news",
+      "source": "computerworld",
+      "source_name": "Computerworld",
+      "title": "20 don’t-miss Microsoft 365 features introduced in 2026",
+      "url": "https://www.computerworld.com/article/4265020/dont-miss-microsoft-365-features-introduced-in-2026.html",
+      "published": "2026-12-28T08:02:33+00:00",
+      "excerpt": "Microsoft’s new Copilot “super-app,” which unifies AI chat, code, and agents , may have grabbed the most headlines this year, but the company hasn’t been neglecting the individual apps in its Microsoft 365 suite. In fact, Microsoft rolled out so many new features in Word, Excel, PowerPoint and other M365 apps in 2026 that it’s tough to keep track of them all. This year’s updates were dominated by AI as Microsoft expanded Copilot throughout its office suite. Excel got the most AI additions: 2026 may henceforth be known as the year when Copilot super-powered Excel. But a number of new non-AI features are worth knowing about as well. Here are some highly useful features added to M365 apps this year that you might have missed. Note: Between the array of different M365 and Copilot licenses and Microsoft’s propensity for rolling out new features very gradually, you may not have access to all the features covered here. But they’re worth keeping an eye out for. New in Excel 1. Query local workbooks with Copilot : You can use Copilot Chat to query Excel files that are stored locally on your PC. Previously, your files needed to be stored on OneDrive for Copilot Chat to interact with them. 2.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365",
+          "quote": "20 don’t-miss Microsoft 365 features introduced in 2026"
+        },
+        {
+          "name": "Microsoft 365 Copilot",
+          "quote": "Microsoft’s new Copilot “super-app,” which unifies AI chat, code, and agents"
+        },
+        {
+          "name": "Excel",
+          "quote": "Excel got the most AI additions"
+        }
+      ],
+      "ideas": [],
+      "headline": "Computerworld lists 20 Microsoft 365 features added in 2026",
+      "takeaway": "The roundup highlights new Copilot-driven and non-AI features across Word, Excel and PowerPoint, with Excel getting the most AI additions. Availability varies by license and gradual rollout.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "05a9bb095d3ea598",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“Why can’t it vibe-code using its own frameworks?”: An ex-Microsoft Windows 7 manager questions why Windows 11’s AI-built Photos app is a web app",
+      "url": "https://www.windowslatest.com/2026/12/28/why-cant-it-vibe-code-using-its-own-frameworks-an-ex-microsoft-windows-7-manager-questions-why-windows-11s-ai-built-photos-app-is-a-web-app/",
+      "published": "2026-12-27T22:08:00+00:00",
+      "excerpt": "Nadella once said that 20% to 30% of the code at Microsoft was being written using AI . He made that bold claim almost a year ago, but it looks like the number is on the higher side. More recently, Microsoft said it built the Windows Photos app using WebView2 and WebGL with Claude Code, and I do not mind an inbox app being “vibe-coded,” but if the company had to brag about using AI to code an app, why not ask it to build a native Windows app? I am not the only one left with that question, and neither are you. A former senior program manager at Microsoft who worked on Windows 7 has the same question, and he does not understand why the company is refusing to use its own frameworks to “vibe-code” its own apps. “Microsoft owns WPF and WinUI 3.0, why can’t it vibe-code using its own frameworks?” Daniel Kornev wrote on X on December 25 . Daniel shared Windows Latest’s findings on the Microsoft Photos app , including the fact that the company “accidentally” left references to “VibePhotos” and instructions for an AI agent. References to “VibePhotos” in Microsoft Photos | Image courtesy of Windows Latest “But bringing an entire web browser for your app that doesn’t really need it? It’s wast",
+      "coverage": "repeat",
+      "duplicate_of": "5be6197622bd8b09",
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows Photos",
+          "quote": "Microsoft said it built the Windows Photos app using WebView2 and WebGL with Claude Code"
+        },
+        {
+          "name": "WinUI 3",
+          "quote": "Microsoft owns WPF and WinUI 3.0, why can’t it vibe-code using its own frameworks?"
+        },
+        {
+          "name": "Claude Code",
+          "quote": "built the Windows Photos app using WebView2 and WebGL with Claude Code"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "vibe coding",
+          "quote": "why can’t it vibe-code using its own frameworks?"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5007b16b49881eab",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“It stinks that we don’t have our own model,” a top Microsoft exec once thought, and now Copilot Cowork has five Claude models and none of Microsoft’s",
+      "url": "https://www.windowslatest.com/2026/12/28/it-stinks-that-we-dont-have-our-own-model-a-top-microsoft-exec-once-thought-and-now-copilot-cowork-has-five-claude-models-and-none-of-microsofts/",
+      "published": "2026-12-27T18:50:16+00:00",
+      "excerpt": "Charles Lamanna , the Microsoft Executive Vice President for Copilot’s platform, Office and Teams, says one PowerPoint deck made in Copilot can go through as many as three AI models before it appears on screen. Claude Opus makes the slides, OpenAI’s GPT Image makes the pictures, and a smaller model may read your data. He’s clearly proud of it, which is funny, because he’d have told you a very different story a year and a half ago. Back then, Copilot used OpenAI’s models, and Microsoft had already invested $13.75 billion in the ChatGPT maker. Now, Redmond has a whole family of MAI models, reportedly pays Anthropic more than $2 billion a year, and even lets Elon Musk’s Grok into Office. But a certain colleague of Lamanna wants to get rid of that Anthropic bill. Microsoft wasn’t allowed to build a giant AI model 18 months ago because of its OpenAI deal Lamanna spoke to Abhijay Arora at the Power Platform Community Conference, and I watched the video that came out on December 17. It’s a paid partnership with Microsoft, so yes, there’s a ton of Copilot sales pitch, which I’m gladly immune to. But when Arora asked what has changed with Copilot, Lamanna said this: “If you’d asked me 18 mo",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Copilot Cowork",
+          "quote": "now Copilot Cowork has five Claude models and none of Microsoft’s"
+        }
+      ],
+      "ideas": [],
+      "headline": "Copilot Cowork uses five Claude models and no Microsoft models",
+      "takeaway": "Microsoft's Copilot platform lead says one PowerPoint deck may pass through up to three AI models. Microsoft reportedly pays Anthropic over $2 billion a year, which is relevant to data handling and model governance questions.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9e61fbb9f04709c1",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+      "published": "2026-12-27T14:28:00+00:00",
+      "excerpt": "Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality. If you've had to restart the spooler service or wondered what happened to testing at Microsoft, he likely has the answer. Morris left Microsoft in 2014, just as the company decided it didn't need the testing teams of old. \"We had a boatload of testers that were pounding on Windows every day, he recalls. \"You wanted to make sure that you found the bugs and that we could fix the bugs before any customers ever had those.\" Bugs still escaped, and testers had to judge which edge cases customers were likely to encounter. \"I also spent time managing the print lab, which originally was basically two regular offices with a little bit of additional electrical outlets. The rooms were lined with shelves that had printers to the ceiling, and then we had a bunch of computers on the floor, and those were our print servers. \"The testing environment wasn't the greatest,\" Morris laughs, \"until later when we actually got real lab space [in around 1996].\" Morris says his goal, working on Windows and testing the print system, was to ensure that as far as the consumer was concerned, h",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows print spooler",
+          "quote": "If you've had to restart the spooler service"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily Workplace Briefing. It's Monday, the twenty-eighth of December, twenty twenty-six. This is a quiet stretch of the holiday period, but there is still plenty worth your attention. Today we look at a new Teams control over blocked file extensions, Microsoft's MCP server for Entra and Intune, the multi-model reality behind Copilot, and a roundup of Microsoft 365 features you may have missed this year.\n\nFirst up, Microsoft Teams now lets administrators modify the list of file extensions it treats as security threats. According to BleepingComputer, the change allows organizations to tailor that list to their own security requirements, rather than living with a single fixed set of extensions chosen by Microsoft for everyone. That matters because blocklists like this are a blunt instrument. A default list will catch the obvious executable and script types, but every organization has its own risk profile. A software development company may legitimately share file types that a financial services firm would never want moving through chat, and the reverse can be true as well. Being able to adjust the list means you can tighten controls where your threat model demands it, and perhaps relax them where the default causes friction for a real business workflow. The practical advice is simple. Start by reviewing what is blocked in your tenant today. Compare that list with the file types your users actually exchange, and with what your email gateway and endpoint protection already handle, so that Teams isn't the weakest door in the building. Consider adding extensions that fit your risk profile, which is exactly what Microsoft's own guidance points toward. Be more careful about removing any, because loosening the list without a compensating control could open a gap that attackers are quite happy to use. Treat this like any other policy change. Document what you altered and why, brief your helpdesk so they recognize the symptoms, and watch for user reports of blocked files in the days after you adjust it. It's a small setting, but it's a useful one for defense in depth, and it's a good reminder that collaboration tools deserve the same attention as email when it comes to file based threats.\n\nNext, a closer look at Microsoft's MCP server for IT administrators. The MSEndpointMgr site has started a four-part series on it, written during some time off over Christmas while catching up on what came out of Ignite. The server is called Microsoft MCP Server for IT Admins, and it covers Entra and Intune. In plain terms, it gives an AI assistant a way to read your tenant data in those two areas. There are two naming points to get right, because they are easy to confuse. First, the product was previously called Microsoft MCP Server for Enterprise, and that old name, along with its slash enterprise address, is now deprecated. If you have seen older material or bookmarked the old endpoint, update your notes and any internal documentation. Second, it is not the same thing as Work IQ MCP. Work IQ is also from Microsoft, but it lets an assistant work with a person's Microsoft 365 data, such as email, files and Teams. So if you want help with your inbox, that's Work IQ. If you want help with identity and device management, that's the IT Admins server. The author originally planned a quick beginner's guide: grant a permission, ask a question, take a screenshot, done. But the topic went deeper than expected, and the guide grew into four parts. This first part is about where your data goes, and part two covers what the assistant can do. Part three is the guide the author meant to write in the first place. That ordering is telling. Before you grant a permission and ask a question, you should understand the data flow. Connecting an assistant to Entra and Intune means configuration, device and identity information is being read by an AI tool, so think about which permissions you grant, who is allowed to consent to them, and what your governance and privacy teams expect. The author also ties this to earlier posts on getting started with Security Copilot and the Security Copilot agents in Intune, so this server sits in a growing family of AI features aimed at endpoint management. My suggestion is to test it in a lab or low-risk tenant first, keep Work IQ and the IT Admins server clearly separated in your own planning, and read the series before enabling anything in production.\n\nThird, a story about how Copilot is actually built. Windows Latest reports on comments from Charles Lamanna, the Microsoft executive vice president for Copilot's platform, Office and Teams. He says a single PowerPoint deck made in Copilot can pass through as many as three AI models before it appears on screen. Claude Opus makes the slides, OpenAI's GPT Image makes the pictures, and a smaller model may read your data. The headline from the report is that Copilot Cowork uses five Claude models and no Microsoft models. That is quite a shift. About eighteen months ago, Copilot used OpenAI's models, and Microsoft had already invested thirteen point seven five billion dollars in the maker of ChatGPT. Back then, according to the report, Microsoft wasn't allowed to build a giant AI model of its own because of its OpenAI deal. Now Microsoft has a whole family of MAI models, reportedly pays Anthropic more than two billion dollars a year, and even lets Elon Musk's Grok into Office. The article adds that a colleague of Lamanna wants to get rid of that Anthropic bill, which suggests the mix behind Copilot could change again. Lamanna was speaking to Abhijay Arora at the Power Platform Community Conference, in a video published on the seventeenth of December. The author points out that it was a paid partnership with Microsoft, so there is a lot of sales pitch in it, and that's worth keeping in mind when you weigh the claims. For administrators, the useful takeaway isn't the business drama. It's that one Copilot request may touch several models, possibly from different providers. That raises fair questions about data handling, where processing happens, which contractual terms apply, and how you explain all of this to security, legal and compliance teams. Check Microsoft's documentation on model providers and subprocessors for your tenant, and revisit it periodically, because the model lineup behind a feature can change without much fanfare. If your data governance statements name a single model vendor, they may already be out of date.\n\nFinally, Computerworld has published a list of twenty Microsoft 365 features added in twenty twenty-six. Microsoft's new Copilot super-app, which unifies AI chat, code and agents, may have grabbed the most headlines this year, but the company hasn't neglected the individual apps in the suite. Word, Excel, PowerPoint and other Microsoft 365 apps received so many new features that it's tough to keep track of them all. The year was dominated by AI as Microsoft expanded Copilot throughout its office suite, and Excel got the most AI additions. The author suggests twenty twenty-six may be remembered as the year Copilot super-powered Excel. There are non-AI improvements worth knowing about too. The first item in the excerpt is that you can use Copilot Chat to query Excel files stored locally on your PC. Previously, your files needed to be stored on OneDrive for Copilot Chat to interact with them. That's a notable change for people and organizations who keep working files outside cloud storage, though it also deserves a look from a data governance perspective, since it changes which files an AI assistant can reach. The author adds an important caveat. Between the array of different Microsoft 365 and Copilot licenses and Microsoft's propensity for rolling out new features very gradually, you may not have access to every feature on the list. They are still worth keeping an eye out for. For administrators, this makes a handy year-end checklist. Skim the list, identify the features your users would value most, check your licensing and release channel settings, and decide what to pilot in the new year. It's also a decent source for user communications, since people rarely notice quiet improvements unless someone points them out.\n\nThat's the briefing for today. Review the blocked file extensions in Teams, read up on the data flow before trying the MCP server for Entra and Intune, and keep an eye on which models sit behind Copilot. Thanks for listening, and I'll be back tomorrow."
+}
