@@ -1,0 +1,714 @@
+{
+  "edition": "euc",
+  "date": "2026-12-29",
+  "title": "Citrix breach, Defender iOS gap, Exchange basic auth",
+  "tldr": "Citrix disclosed a breach of its Endpoint Management cloud service and is urging credential rotation, while Microsoft confirmed Defender for Endpoint web protection fails to block sites on iPhones updated to iOS 27. Microsoft also confirmed that SMTP basic auth in Exchange Online will be disabled by default from late January 2027, and a Windows Server 2016 end-of-support date is approaching.",
+  "generated_at": "2026-12-29T13:27:24+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "01814a6738ec87bb",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "published": "2026-12-29T08:14:58+00:00",
+      "excerpt": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "virtual-desktops"
+      ],
+      "products": [
+        {
+          "name": "Citrix Endpoint Management",
+          "quote": "breached its Endpoint Management cloud service on Christmas Eve"
+        }
+      ],
+      "ideas": [],
+      "headline": "Citrix discloses Endpoint Management cloud breach, urges credential rotation",
+      "takeaway": "Attackers who breached Citrix's Endpoint Management cloud service on Christmas Eve stole sensitive data including credentials and API keys. Customers are advised to rotate credentials.",
+      "position": 1,
+      "action": "act_now",
+      "due": ""
+    },
+    {
+      "id": "7e17d8fdb8fd5d64",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "published": "2026-12-29T10:56:50+00:00",
+      "excerpt": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "apple"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Defender for Endpoint",
+          "quote": "blocked using Microsoft Defender for Endpoint Web Protection"
+        },
+        {
+          "name": "iOS 27",
+          "quote": "iPhone users who updated to iOS 27"
+        }
+      ],
+      "ideas": [],
+      "headline": "Defender for Endpoint web protection fails to block sites on iOS 27",
+      "takeaway": "Microsoft says iPhone users who updated to iOS 27 can still open malicious sites that IT teams blocked via Defender for Endpoint Web Protection. Admins should treat iOS 27 devices as lacking web filtering until a fix is released.",
+      "position": 2,
+      "action": "patch",
+      "due": ""
+    },
+    {
+      "id": "d29826a88db5acbe",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "published": "2026-12-28T14:39:18+00:00",
+      "excerpt": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "security",
+        "retirements"
+      ],
+      "products": [
+        {
+          "name": "Exchange Online",
+          "quote": "turning off SMTP basic authentication for Exchange Online by default"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Basic authentication deprecation",
+          "quote": "disable Exchange Online basic auth by default in January"
+        }
+      ],
+      "headline": "Microsoft to disable Exchange Online SMTP basic auth by default in January",
+      "takeaway": "Microsoft will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. Admins should identify devices and apps still relying on it and move them to modern authentication.",
+      "position": 3,
+      "action": "deadline",
+      "due": "2027-01-31"
+    },
+    {
+      "id": "110e56d444fa42bb",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Windows Server EOL Dates: What IT Admins Need to Know and Do",
+      "url": "https://petri.com/windows-server-eol-dates-it-admins/",
+      "published": "2026-12-28T15:07:47+00:00",
+      "excerpt": "Microsoft establishes a Windows Server EOL (End of Life) date for every version of Windows Server that it releases. Although a Windows Server operating system that has exceeded its End of Life date will continue to function, the End of Life date effectively means that Microsoft no longer officially supports the operating system (although the company may offer an extended support phase). This may leave an organization vulnerable to security threats or compliance issues. Windows Server end of life dates Windows Server version Mainstream support ends Extended support ends (EOL) Windows Server 2025 November 13, 2029 November 14, 2034 Windows Server 2022 October 13, 2026 October 14, 2031 Windows Server 2019 January 9, 2024 January 9, 2029 Windows Server 2016 January 11, 2022 January 12, 2027 Windows Server 2012 R2 October 9, 2018 October 10, 2023 Windows Server 2012 October 9, 2018 October 10, 2023 Windows Server 2008 R2 January 13, 2015 January 14, 2020 Windows Server 2008 January 13, 2015 January 14, 2020 Windows Server end of life dates Windows Server 2016 Extended Update Support dates Windows Server 2016 reaches end of extended support on January 12, 2027. For IT teams still running",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "retirements",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Windows Server",
+          "quote": "Microsoft establishes a Windows Server EOL (End of Life) date"
+        },
+        {
+          "name": "Windows Server 2016",
+          "quote": "Windows Server 2016 January 11, 2022 January 12, 2027"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows Server end-of-life dates refresher: 2016 extended support ends January 2027",
+      "takeaway": "Petri's summary lists Windows Server 2016 extended support ending January 12, 2027, with Server 2019 following in January 2029. Plan upgrades for servers still on 2016.",
+      "position": 4,
+      "action": "deadline",
+      "due": "2027-01-12"
+    },
+    {
+      "id": "ccad46d87dc101d8",
+      "group": "news",
+      "source": "patchmypc",
+      "source_name": "Patch My PC",
+      "title": "Failed to get AAD token: errorCode = 3399614476",
+      "url": "https://patchmypc.com/blog/failed-to-get-aad-token-errorcode-3399614476/?utm_term=rss",
+      "published": "2026-12-29T10:46:20+00:00",
+      "excerpt": "Win32 app installs stopped without any visible change in Intune. The portal still looked healthy, but on the device, the Intune Management Extension had already failed to get an AAD token. When authentication breaks at that level, nothing else in the flow ever starts. Introduction Some Intune issues are difficult not because they are complex, but because nothing appears to have changed. Let me explain! There were no recent policy adjustments, nothing that could explain what was happening. From the outside, the tenant looked exactly the same as it had the day before. And yet, something fundamental stopped working. This investigation began when Win32 apps suddenly stopped installing on devices that had been managed for an extended period. And yet again, the company portal was stuck on downloading: These were not only freshly enrolled machines. These devices had been stable for months, sometimes years, and had installed many apps without issues in the past. At first glance, it felt like one of those situations where Intune simply needs time to catch up. But waiting did not help. Reassigning apps did not help either. And the longer we looked at the Intune portal, the clearer it became ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "identity"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Intune",
+          "quote": "Win32 app installs stopped without any visible change in Intune"
+        },
+        {
+          "name": "Intune Management Extension",
+          "quote": "the Intune Management Extension had already failed to get an AAD token"
+        }
+      ],
+      "ideas": [],
+      "headline": "Intune Win32 app installs fail with 'Failed to get AAD token' error",
+      "takeaway": "Long-managed devices stopped installing Win32 apps because the Intune Management Extension could not get an AAD token, while the portal looked healthy. The write-up is a useful troubleshooting reference for authentication failures.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9aaf1a5f25719f42",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft says it’s working on Windows 11’s buggy search indexer, as File Explorer can take over 8 minutes to find a file taskbar Search finds in a second",
+      "url": "https://www.windowslatest.com/2026/12/29/microsoft-says-its-working-on-windows-11s-buggy-search-indexer-as-file-explorer-can-take-over-8-minutes-to-find-a-file-taskbar-search-finds-in-a-second/",
+      "published": "2026-12-29T12:10:27+00:00",
+      "excerpt": "One of the biggest annoyances in Windows 11 is Search, and no, I am not actually talking about the interface. In fact, Windows Search looks a lot better now , takes up less space on the desktop, and no longer forces Bing on you . But our biggest worry is the Search Indexer, which is still not the best. Searching a file in new Windows 11 Search. Credit: Windows Latest For example, when we searched for a picture called “Secure Boot” on one of our Windows 11 PCs back in July, Windows Search found it in about a second, as we’d just opened that very picture. However, when we tried to locate the same file using the search bar in File Explorer, we were still waiting eight minutes later. Microsoft now says it’s working on improving the Search Indexer, which indexes your files so Windows Search, File Explorer, and other parts of Windows can locate them. More recently, Microsoft tried to make Search on the taskbar more reliable, so it can even understand typos. Now, some of those changes are making their way to File Explorer. https://www.windowslatest.com/wp-content/uploads/2026/11/Decreasing-brightness-using-inline-actions-in-the-new-Windows-11-Search.mp4 On X, a Windows user told Marcus As",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "One of the biggest annoyances in Windows 11 is Search"
+        },
+        {
+          "name": "Windows Search",
+          "quote": "Search Indexer, which indexes your files so Windows Search, File Explorer"
+        },
+        {
+          "name": "File Explorer",
+          "quote": "File Explorer can take over 8 minutes to find a file"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft says it is working on Windows 11 Search Indexer problems",
+      "takeaway": "Windows Latest reports File Explorer search can be far slower than taskbar search, and Microsoft says it is improving the Search Indexer. No fix or timeline is given.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2a0296ea0955f5a2",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Google engineers are rebuilding Chrome’s tabs, address bar and toolbar in Rust for Windows 11 and Mac, as Google weighs Rust against a web-based UI",
+      "url": "https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui/",
+      "published": "2026-12-28T23:47:36+00:00",
+      "excerpt": "As spotted by Windows Latest, Google is making steady progress in rewriting parts of Chrome’s interface in Rust. Right now, Chrome is primarily written in C++, but it’s no stranger to Rust, as the language is increasingly being used for memory-safe components. But the Rust “rewrite” isn’t coming out of nowhere. For those unaware, Google actually confirmed that it was exploring a rewrite of Chrome’s top-level interface in either Rust or web components (HTML, CSS, and TypeScript). This announcement was buried in a rather long blog post on how the company was making Chrome more secure. “In addition to Rust, we are also exploring options like implementing the browser’s top-level user interface using HTML, CSS, and TypeScript,” Google noted at the time, as it wanted to rely less on traditional C++ frameworks. I previously found that Google was experimenting with a web-based toolbar and even an address bar in Chromium builds, but that never shipped in production. However, Google never really clarified whether it had decided on Rust, the web, or another framework for Chrome, and we’ve seen early signs the company is still investing in Rust. This week, I found two separate Rust prototypes ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Google Chrome",
+          "quote": "rebuilding Chrome's tabs, address bar and toolbar in Rust"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Rust memory-safe rewrite",
+          "quote": "the language is increasingly being used for memory-safe components"
+        }
+      ],
+      "headline": "Google is rebuilding Chrome's tabs and toolbar UI in Rust",
+      "takeaway": "Google is progressing on rewriting parts of Chrome's top-level interface in Rust for Windows and Mac, while still weighing a web-based UI. It is an early-stage engineering change with no admin action needed.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cfac3fecb82af6b7",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Outlook: Quick Actions for Calendar Events",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582580",
+      "published": "2026-12-29T00:05:34+00:00",
+      "excerpt": "Enable users to quickly edit, duplicate, RSVP to, and manage events directly from the calendar grid without opening event details. Simply long-press an event when viewing your calendar, and select the action from the context menu. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Outlook",
+          "quote": "Quick Actions for Calendar Events"
+        }
+      ],
+      "ideas": [],
+      "headline": "Outlook adds quick actions for calendar events in January 2027",
+      "takeaway": "Users will be able to edit, duplicate and RSVP to events from the calendar grid via a long-press context menu. GA is planned for January 2027.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e6a44d886b1e14af",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Outlook: Select a range of cells in a table column in received email on Outlook on the web and new Outlook for Windows",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583235",
+      "published": "2026-12-29T00:15:13+00:00",
+      "excerpt": "When you receive a table in an email on Outlook Web or New Outlook for Windows, your ability to select content will be much improved. Soon, you will be able to use your mouse to select content in a column, not just content across a row or the whole table. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Outlook on the web",
+          "quote": "received email on Outlook on the web and new Outlook for Windows"
+        },
+        {
+          "name": "New Outlook for Windows",
+          "quote": "new Outlook for Windows"
+        }
+      ],
+      "ideas": [],
+      "headline": "Outlook web and new Outlook improve table column selection in received email",
+      "takeaway": "Users will be able to select content within a table column in received emails. GA is planned for January 2027.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "5195ffaab9e4d11a",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Teams Adds Custom File Extension Blocking for IT Admins",
+      "url": "https://petri.com/microsoft-teams-custom-file-blocking/",
+      "published": "2026-12-29T12:20:13+00:00",
+      "excerpt": "Key Takeaways: Microsoft Teams now supports custom file extension block lists, allowing administrators to control which attachment types are restricted. Weaponizable File Protection blocks messages containing prohibited file types, with notifications sent to affected users. Custom lists require ongoing maintenance, as organizations using them will no longer receive automatic updates to Microsoft’s default block list. Microsoft has introduced new security controls in Microsoft Teams that allow IT administrators to customize which file extensions are blocked in chats and channels. This capability expands the platform’s existing Weaponizable File Protection feature, giving organizations more control over potentially dangerous attachments. This feature began rolling out in November 2026 and reached general availability in December across Microsoft Teams desktop, web, Android, iOS, and macOS clients. Previously, Microsoft Teams relied on a Microsoft-managed list of file extensions commonly associated with malware and other security threats. Administrators can now modify that list to meet their organization’s security requirements. Microsoft Teams expands file protection controls Weaponi",
+      "coverage": "repeat",
+      "duplicate_of": "e72c918d001207c9",
+      "tags": [
+        "teams",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Teams",
+          "quote": "Microsoft Teams now supports custom file extension block lists"
+        },
+        {
+          "name": "Weaponizable File Protection",
+          "quote": "expands the platform's existing Weaponizable File Protection feature"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9aaf1a5f25719f42",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft says it’s working on Windows 11’s buggy search indexer, as File Explorer can take over 8 minutes to find a file taskbar Search finds in a second",
+      "url": "https://www.windowslatest.com/2026/12/29/microsoft-says-its-working-on-windows-11s-buggy-search-indexer-as-file-explorer-can-take-over-8-minutes-to-find-a-file-taskbar-search-finds-in-a-second/",
+      "published": "2026-12-29T12:10:27+00:00",
+      "excerpt": "One of the biggest annoyances in Windows 11 is Search, and no, I am not actually talking about the interface. In fact, Windows Search looks a lot better now , takes up less space on the desktop, and no longer forces Bing on you . But our biggest worry is the Search Indexer, which is still not the best. Searching a file in new Windows 11 Search. Credit: Windows Latest For example, when we searched for a picture called “Secure Boot” on one of our Windows 11 PCs back in July, Windows Search found it in about a second, as we’d just opened that very picture. However, when we tried to locate the same file using the search bar in File Explorer, we were still waiting eight minutes later. Microsoft now says it’s working on improving the Search Indexer, which indexes your files so Windows Search, File Explorer, and other parts of Windows can locate them. More recently, Microsoft tried to make Search on the taskbar more reliable, so it can even understand typos. Now, some of those changes are making their way to File Explorer. https://www.windowslatest.com/wp-content/uploads/2026/11/Decreasing-brightness-using-inline-actions-in-the-new-Windows-11-Search.mp4 On X, a Windows user told Marcus As",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "One of the biggest annoyances in Windows 11 is Search"
+        },
+        {
+          "name": "Windows Search",
+          "quote": "Search Indexer, which indexes your files so Windows Search, File Explorer"
+        },
+        {
+          "name": "File Explorer",
+          "quote": "File Explorer can take over 8 minutes to find a file"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft says it is working on Windows 11 Search Indexer problems",
+      "takeaway": "Windows Latest reports File Explorer search can be far slower than taskbar search, and Microsoft says it is improving the Search Indexer. No fix or timeline is given.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c2bffbce57aa941f",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Exclusive: Lenovo’s ThinkBook 6-in-1 concept turns a laptop into two side-by-side monitors on a kickstand, with a detachable keyboard",
+      "url": "https://www.windowslatest.com/2026/12/29/exclusive-lenovos-thinkbook-6-in-1-concept-turns-a-laptop-into-two-side-by-side-monitors-on-a-kickstand-with-a-detachable-keyboard/",
+      "published": "2026-12-29T11:00:26+00:00",
+      "excerpt": "You’ve got to hand it to Lenovo for bringing out wild concepts at a time when the entire PC market is struggling with sales. Just last week, we leaked a Yoga concept with a foldable 11.6-inch screen , and now there’s the ThinkBook 6-in-1 AI PC Concept , a Windows 11 “laptop” with two screens, a detachable keyboard, and a dual hinge that gives it six modes . Marketing images and copy obtained exclusively by Windows Latest say it’s “Coming Soon,” and we expect to see it at CES during Lenovo Tech World on January 6 . Note that we got all this well ahead of the launch, so the specs, the design, or even the name could change by then. Lenovo’s ThinkBook 6-in-1 hides a second screen under the keyboard and is thinner than a Zenbook Duo The concept is 13.9mm thick and weighs just 1.3kg. When the keyboard is covering the lower display, it looks like a regular laptop, until you detach it. With the keyboard off, the lower half of the ThinkBook 6-in-1 AI PC Concept is a second screen. Credit: Windows Latest The copy we got doesn’t say if both the numbers include the keyboard. But even if they don’t, it’s still thinner and lighter than an ASUS Zenbook Duo without its keyboard. Dual-screen laptop",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Lenovo ThinkBook 6-in-1 AI PC Concept",
+          "quote": "ThinkBook 6-in-1 AI PC Concept , a Windows 11 \"laptop\" with two screens"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "7e17d8fdb8fd5d64",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "published": "2026-12-29T10:56:50+00:00",
+      "excerpt": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "apple"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Defender for Endpoint",
+          "quote": "blocked using Microsoft Defender for Endpoint Web Protection"
+        },
+        {
+          "name": "iOS 27",
+          "quote": "iPhone users who updated to iOS 27"
+        }
+      ],
+      "ideas": [],
+      "headline": "Defender for Endpoint web protection fails to block sites on iOS 27",
+      "takeaway": "Microsoft says iPhone users who updated to iOS 27 can still open malicious sites that IT teams blocked via Defender for Endpoint Web Protection. Admins should treat iOS 27 devices as lacking web filtering until a fix is released.",
+      "position": 2,
+      "action": "patch",
+      "due": ""
+    },
+    {
+      "id": "ccad46d87dc101d8",
+      "group": "news",
+      "source": "patchmypc",
+      "source_name": "Patch My PC",
+      "title": "Failed to get AAD token: errorCode = 3399614476",
+      "url": "https://patchmypc.com/blog/failed-to-get-aad-token-errorcode-3399614476/?utm_term=rss",
+      "published": "2026-12-29T10:46:20+00:00",
+      "excerpt": "Win32 app installs stopped without any visible change in Intune. The portal still looked healthy, but on the device, the Intune Management Extension had already failed to get an AAD token. When authentication breaks at that level, nothing else in the flow ever starts. Introduction Some Intune issues are difficult not because they are complex, but because nothing appears to have changed. Let me explain! There were no recent policy adjustments, nothing that could explain what was happening. From the outside, the tenant looked exactly the same as it had the day before. And yet, something fundamental stopped working. This investigation began when Win32 apps suddenly stopped installing on devices that had been managed for an extended period. And yet again, the company portal was stuck on downloading: These were not only freshly enrolled machines. These devices had been stable for months, sometimes years, and had installed many apps without issues in the past. At first glance, it felt like one of those situations where Intune simply needs time to catch up. But waiting did not help. Reassigning apps did not help either. And the longer we looked at the Intune portal, the clearer it became ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "identity"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Intune",
+          "quote": "Win32 app installs stopped without any visible change in Intune"
+        },
+        {
+          "name": "Intune Management Extension",
+          "quote": "the Intune Management Extension had already failed to get an AAD token"
+        }
+      ],
+      "ideas": [],
+      "headline": "Intune Win32 app installs fail with 'Failed to get AAD token' error",
+      "takeaway": "Long-managed devices stopped installing Win32 apps because the Intune Management Extension could not get an AAD token, while the portal looked healthy. The write-up is a useful troubleshooting reference for authentication failures.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "01814a6738ec87bb",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "published": "2026-12-29T08:14:58+00:00",
+      "excerpt": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security",
+        "virtual-desktops"
+      ],
+      "products": [
+        {
+          "name": "Citrix Endpoint Management",
+          "quote": "breached its Endpoint Management cloud service on Christmas Eve"
+        }
+      ],
+      "ideas": [],
+      "headline": "Citrix discloses Endpoint Management cloud breach, urges credential rotation",
+      "takeaway": "Attackers who breached Citrix's Endpoint Management cloud service on Christmas Eve stole sensitive data including credentials and API keys. Customers are advised to rotate credentials.",
+      "position": 1,
+      "action": "act_now",
+      "due": ""
+    },
+    {
+      "id": "e6a44d886b1e14af",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Outlook: Select a range of cells in a table column in received email on Outlook on the web and new Outlook for Windows",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583235",
+      "published": "2026-12-29T00:15:13+00:00",
+      "excerpt": "When you receive a table in an email on Outlook Web or New Outlook for Windows, your ability to select content will be much improved. Soon, you will be able to use your mouse to select content in a column, not just content across a row or the whole table. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Outlook on the web",
+          "quote": "received email on Outlook on the web and new Outlook for Windows"
+        },
+        {
+          "name": "New Outlook for Windows",
+          "quote": "new Outlook for Windows"
+        }
+      ],
+      "ideas": [],
+      "headline": "Outlook web and new Outlook improve table column selection in received email",
+      "takeaway": "Users will be able to select content within a table column in received emails. GA is planned for January 2027.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cfac3fecb82af6b7",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Outlook: Quick Actions for Calendar Events",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582580",
+      "published": "2026-12-29T00:05:34+00:00",
+      "excerpt": "Enable users to quickly edit, duplicate, RSVP to, and manage events directly from the calendar grid without opening event details. Simply long-press an event when viewing your calendar, and select the action from the context menu. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Outlook",
+          "quote": "Quick Actions for Calendar Events"
+        }
+      ],
+      "ideas": [],
+      "headline": "Outlook adds quick actions for calendar events in January 2027",
+      "takeaway": "Users will be able to edit, duplicate and RSVP to events from the calendar grid via a long-press context menu. GA is planned for January 2027.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2a0296ea0955f5a2",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Google engineers are rebuilding Chrome’s tabs, address bar and toolbar in Rust for Windows 11 and Mac, as Google weighs Rust against a web-based UI",
+      "url": "https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui/",
+      "published": "2026-12-28T23:47:36+00:00",
+      "excerpt": "As spotted by Windows Latest, Google is making steady progress in rewriting parts of Chrome’s interface in Rust. Right now, Chrome is primarily written in C++, but it’s no stranger to Rust, as the language is increasingly being used for memory-safe components. But the Rust “rewrite” isn’t coming out of nowhere. For those unaware, Google actually confirmed that it was exploring a rewrite of Chrome’s top-level interface in either Rust or web components (HTML, CSS, and TypeScript). This announcement was buried in a rather long blog post on how the company was making Chrome more secure. “In addition to Rust, we are also exploring options like implementing the browser’s top-level user interface using HTML, CSS, and TypeScript,” Google noted at the time, as it wanted to rely less on traditional C++ frameworks. I previously found that Google was experimenting with a web-based toolbar and even an address bar in Chromium builds, but that never shipped in production. However, Google never really clarified whether it had decided on Rust, the web, or another framework for Chrome, and we’ve seen early signs the company is still investing in Rust. This week, I found two separate Rust prototypes ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Google Chrome",
+          "quote": "rebuilding Chrome's tabs, address bar and toolbar in Rust"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Rust memory-safe rewrite",
+          "quote": "the language is increasingly being used for memory-safe components"
+        }
+      ],
+      "headline": "Google is rebuilding Chrome's tabs and toolbar UI in Rust",
+      "takeaway": "Google is progressing on rewriting parts of Chrome's top-level interface in Rust for Windows and Mac, while still weighing a web-based UI. It is an early-stage engineering change with no admin action needed.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d57d668725660d5a",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "A modded PS5 Pro running Windows 11 beat the RTX 5060 Ti and matched the RTX 3070 Ti in a Geekbench GPU test",
+      "url": "https://www.windowslatest.com/2026/12/29/a-modded-ps5-pro-running-windows-11-beat-the-rtx-5060-ti-and-matched-the-rtx-3070-ti-in-a-geekbench-gpu-test/",
+      "published": "2026-12-28T18:39:16+00:00",
+      "excerpt": "Windows can run on any form factor, and the PlayStation is no exception. Now, some developers have put together a new open-source project called “PSWloader,” which lets you boot Windows 11 natively on the console, so there’s no virtual machine at play, and it literally runs the actual Windows kernel! Interestingly, Windows 11’s requirements , like Secure Boot and TPM 2.0, aren’t bypassed. I found that PSWloader also adds support for them. Now, since the project has been out in the wild for a while, we’re seeing some early benchmark results from developers and even common gamers who actually installed Windows 11 on their consoles. For example, one user posted a Geekbench Vulkan score of 139,409 for a PS5 Pro running Windows 11 and followed it up with 141,487! For those unaware, the NVIDIA RTX 3070 Ti desktop card averages 140,678 points, putting it right between the two. Although both scores were within 1% of that average, what surprised me more was that even the lower score beat the desktop RTX 5060 Ti average by 5.5%. I would not use these scores to guess the number of frames I would get in a game, as Geekbench’s cross-platform Vulkan test measures GPU compute performance. Both th",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "PSWloader",
+          "quote": "open-source project called \"PSWloader\""
+        },
+        {
+          "name": "Windows 11",
+          "quote": "lets you boot Windows 11 natively on the console"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "110e56d444fa42bb",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Windows Server EOL Dates: What IT Admins Need to Know and Do",
+      "url": "https://petri.com/windows-server-eol-dates-it-admins/",
+      "published": "2026-12-28T15:07:47+00:00",
+      "excerpt": "Microsoft establishes a Windows Server EOL (End of Life) date for every version of Windows Server that it releases. Although a Windows Server operating system that has exceeded its End of Life date will continue to function, the End of Life date effectively means that Microsoft no longer officially supports the operating system (although the company may offer an extended support phase). This may leave an organization vulnerable to security threats or compliance issues. Windows Server end of life dates Windows Server version Mainstream support ends Extended support ends (EOL) Windows Server 2025 November 13, 2029 November 14, 2034 Windows Server 2022 October 13, 2026 October 14, 2031 Windows Server 2019 January 9, 2024 January 9, 2029 Windows Server 2016 January 11, 2022 January 12, 2027 Windows Server 2012 R2 October 9, 2018 October 10, 2023 Windows Server 2012 October 9, 2018 October 10, 2023 Windows Server 2008 R2 January 13, 2015 January 14, 2020 Windows Server 2008 January 13, 2015 January 14, 2020 Windows Server end of life dates Windows Server 2016 Extended Update Support dates Windows Server 2016 reaches end of extended support on January 12, 2027. For IT teams still running",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "retirements",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Windows Server",
+          "quote": "Microsoft establishes a Windows Server EOL (End of Life) date"
+        },
+        {
+          "name": "Windows Server 2016",
+          "quote": "Windows Server 2016 January 11, 2022 January 12, 2027"
+        }
+      ],
+      "ideas": [],
+      "headline": "Windows Server end-of-life dates refresher: 2016 extended support ends January 2027",
+      "takeaway": "Petri's summary lists Windows Server 2016 extended support ending January 12, 2027, with Server 2019 following in January 2029. Plan upgrades for servers still on 2016.",
+      "position": 4,
+      "action": "deadline",
+      "due": "2027-01-12"
+    },
+    {
+      "id": "d29826a88db5acbe",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "published": "2026-12-28T14:39:18+00:00",
+      "excerpt": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "exchange",
+        "security",
+        "retirements"
+      ],
+      "products": [
+        {
+          "name": "Exchange Online",
+          "quote": "turning off SMTP basic authentication for Exchange Online by default"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Basic authentication deprecation",
+          "quote": "disable Exchange Online basic auth by default in January"
+        }
+      ],
+      "headline": "Microsoft to disable Exchange Online SMTP basic auth by default in January",
+      "takeaway": "Microsoft will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. Admins should identify devices and apps still relying on it and move them to modern authentication.",
+      "position": 3,
+      "action": "deadline",
+      "due": "2027-01-31"
+    },
+    {
+      "id": "ca7da5688bba4529",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Provides Mitigations for Unpatched SMB Signing Vulnerability",
+      "url": "https://petri.com/microsoft-windows-smb-flaw-mitigations/",
+      "published": "2026-12-28T14:13:35+00:00",
+      "excerpt": "Key Takeaways: Microsoft has published mitigations for CVE-2026-126983, an unpatched SMB 3.1.1 signing vulnerability. The flaw could allow attackers to forge SMB signatures when affected sessions use AES-GMAC signing, potentially exposing files to unauthorized access or modification. Administrators must evaluate mitigation compatibility, particularly in SMB over RDMA environments, where certain configuration changes could cause crashes or performance degradation. Microsoft has issued security guidance for an unpatched vulnerability in the Server Message Block (SMB) 3.1.1 protocol that could allow unauthenticated attackers to read, modify, or delete files accessible through compromised sessions. This security vulnerability, which is tracked as CVE-2026-126983 , carries a CVSS score of 7.4 and stems from a cryptographic nonce-reuse weakness affecting SMB signing. The flaw allows attackers who can intercept SMB traffic to forge valid signatures when a session negotiates the AES-GMAC signing algorithm. Successful exploitation requires a high-complexity man-in-the-middle attack, but attackers do not need an account on the targeted server. Microsoft shares temporary Windows SMB security ",
+      "coverage": "repeat",
+      "duplicate_of": "662b21fd7f2d6ad1",
+      "tags": [
+        "security",
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "SMB 3.1.1",
+          "quote": "unpatched vulnerability in the Server Message Block (SMB) 3.1.1 protocol"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "SMB signing",
+          "quote": "forge SMB signatures when affected sessions use AES-GMAC signing"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily Workplace Briefing. It's Tuesday, the twenty-ninth of December, twenty twenty-six, and I'm glad you're spending part of the holiday stretch with me. Today we cover a Citrix cloud breach that calls for credential rotation, a web filtering gap affecting iPhones, a basic authentication deadline in Exchange Online, a Windows Server end-of-support date that is only two weeks away, and a handful of product updates and troubleshooting notes worth your attention.\n\nFirst up, Citrix has disclosed a breach of its Endpoint Management cloud service. According to BleepingComputer, attackers got into the service on Christmas Eve and stole sensitive data, including credentials and API keys. Citrix is advising customers to rotate credentials. The timing matters, because many teams are running thin over the holidays, and an incident like this lands on whoever happens to be on call. If you use the cloud-hosted Endpoint Management service, treat this as a priority. Start with anything the service holds or uses to connect to other systems: service accounts, connector credentials, certificates and API keys. Rotate them, and make sure the old values are actually revoked rather than just replaced. Then review sign-in and audit logs on the systems those credentials touch, looking for activity you can't explain, especially from around Christmas Eve onward. The material published so far doesn't spell out the full scope of the stolen data, so keep watching for updated guidance from Citrix as the investigation continues.\n\nSecond, Microsoft has confirmed a problem with Defender for Endpoint web protection on Apple devices. Microsoft says iPhone users who updated to iOS twenty-seven can still open malicious websites that IT teams have blocked using Defender for Endpoint Web Protection. That is a quiet failure, because the policy exists, the device may report as onboarded, and the block simply doesn't happen. In practical terms, any iPhone on that release may have no web filtering from Defender until a fix ships. The sensible approach is to treat iOS twenty-seven devices as lacking that protection for now. Where your management tooling allows it, consider deferring the update on managed iPhones. Otherwise, lean on compensating controls such as DNS filtering, a secure web gateway, or conditional access rules that limit what those devices can reach. It's also worth telling your security operations team, because reporting built on Defender data may understate real exposure on mobile.\n\nThird, a firm date for a legacy mail setting. Microsoft has warned that it will start turning off SMTP basic authentication for Exchange Online by default in late January twenty twenty-seven. This is the client submission method that older multifunction printers, scanners, line-of-business applications and scripts have relied on for years to send mail with a simple username and password. When the default flips, anything still depending on it may quietly stop sending, and the first sign will be a user asking why scan-to-email stopped working. The window to prepare is short, so use it to find those senders now. Build an inventory of the devices and apps that submit mail, check your logs for SMTP client submission activity, and identify who owns each one. Then move them to modern authentication wherever the device or application supports it. For equipment that can't, you'll need to plan an alternative path for sending mail, and that conversation is easier to have in early January than in the middle of an outage.\n\nFourth, a reminder from Petri about Windows Server lifecycles. Windows Server twenty sixteen reaches the end of extended support on January twelfth, twenty twenty-seven, which is just two weeks from now. Microsoft sets an end-of-life date for every Windows Server release. After that date the operating system keeps running, but Microsoft no longer officially supports it, and that can leave an organization exposed to security threats or compliance problems. Next in line is Windows Server twenty nineteen, with extended support ending on January ninth, twenty twenty-nine. Windows Server twenty twenty-two passed the end of mainstream support in October, and its extended support runs until October of twenty thirty-one. Windows Server twenty twenty-five is in mainstream support until November of twenty twenty-nine, with extended support to November of twenty thirty-four. If you still have sixteen servers, finalize your upgrade or migration plan now, and record any that will miss the date, along with who has accepted that risk. The Petri piece also has a section on Extended Update Support dates for twenty sixteen, which is worth reading if you need more time.\n\nFifth, a useful troubleshooting story from Patch My PC. Win32 app installs stopped working on Intune-managed devices that had been stable for months, sometimes years, and had installed plenty of apps before. There were no policy changes, nothing that could explain it, and the Intune portal still looked healthy. On the device, though, the Intune Management Extension had already failed to get an AAD token. When authentication breaks at that level, nothing else in the install flow ever starts, which is why the Company Portal sat stuck on downloading. The author notes that this wasn't limited to freshly enrolled machines, and that waiting didn't help, and neither did reassigning apps. The lesson is to look at the device when the console looks fine. Check the Intune Management Extension logs for token acquisition errors, and then examine the device's identity and join state. When apps hang and nothing has changed, authentication is a good place to start, and the write-up is a handy reference for the next time it happens.\n\nSixth, Windows Latest reports that Microsoft says it is working on Windows 11 Search Indexer problems. The site's complaint isn't about the interface, which it says now looks better, takes less space and no longer pushes Bing. The worry is the indexer. Windows Latest described searching for a picture in File Explorer and still waiting eight minutes later, while taskbar search had found the same file in about a second, because the file had just been opened. Microsoft says it is improving the Search Indexer, which catalogs your files so Windows Search, File Explorer and other parts of the system can find them. It has also recently made taskbar search more reliable, even able to handle typos, and some of those changes are now making their way into File Explorer. No fix or timeline was given, so if users complain about slow file search, they aren't imagining it. Note the complaint in your help desk tracking so you can compare once improvements arrive.\n\nSeventh, an Outlook item from the Microsoft 365 roadmap, planned for general availability in January twenty twenty-seven. Users will be able to edit, duplicate, respond to and manage events directly from the calendar grid without opening the event details. The interaction is simple: long-press an event while viewing your calendar and pick an action from the context menu. It's a small change, but anything that alters how people handle meeting invitations tends to generate questions, particularly from users who've relied on the same click path for years. If you publish release notes or run a champions network, add this to the January list, and keep an eye on the roadmap in case the date moves.\n\nEighth, another Outlook change on the roadmap, also due in January twenty twenty-seven. When you receive a table in an email in Outlook on the web or the new Outlook for Windows, selecting content will get much better. Soon you'll be able to use your mouse to select the content in a single column, rather than only across a row or the whole table. Anyone who has tried to copy one column of figures from a table in an email will see the appeal. Like the calendar change, it needs no admin configuration according to the roadmap entry, but it's the sort of improvement worth a line in your communications so users know it's coming.\n\nFinally, Google is making steady progress rewriting parts of Chrome's top-level interface in Rust, according to Windows Latest. Chrome is primarily written in C++, though Rust is increasingly used for memory-safe components. Google previously said it was exploring a rewrite of the browser's top-level interface in either Rust or web technologies, meaning HTML, CSS and TypeScript, as part of making Chrome more secure. Windows Latest earlier found a web-based toolbar and address bar being tested in Chromium builds that never shipped. Google hasn't said which approach it has chosen, but this week the site found two separate Rust prototypes. This is early-stage engineering work, so there's no admin action needed. It's simply a sign of where Chrome's security effort is heading.\n\nThat's the briefing for today. Rotate those Citrix credentials, check your iPhones and your SMTP senders, and get those Server twenty sixteen plans moving. Thanks for listening, and see you tomorrow."
+}

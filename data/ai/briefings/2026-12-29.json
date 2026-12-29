@@ -1,0 +1,539 @@
+{
+  "edition": "ai",
+  "date": "2026-12-29",
+  "title": "Claude privacy backlash and agent platforms",
+  "tldr": "Anthropic pulled an undisclosed device-scanning module from Claude Desktop after a developer's findings sparked spyware accusations. AWS pushed agent infrastructure with a preview of OpenAI-based managed agents, an identity-aware MCP gateway case study, and guidance on model end-of-life. Policy and product commentary included Democrats' plans for Big Tech and AI regulation and Claude's new office suite.",
+  "generated_at": "2026-12-29T13:26:05+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "81619deef758844a",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "published": "2026-12-29T11:11:29+00:00",
+      "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable , who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity. In an updated Claude Support article , Anthropic said the module was a \"fraud prevention test\" that ran b … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "Claude Desktop",
+          "quote": "intrusive module from the Claude Desktop app"
+        }
+      ],
+      "ideas": [],
+      "headline": "Anthropic removes Claude Desktop module that silently scanned user devices",
+      "takeaway": "The undisclosed 'Umber Finch' module ran 153 system queries and produced a report of 136 data fields, covering hardware, security software and user activity. Anthropic called it a fraud prevention test and removed it after a spyware backlash. Teams running Claude Desktop may want to review what it collected.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6968bae6e66f8183",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "published": "2026-12-29T13:00:00+00:00",
+      "excerpt": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at passing legislation that makes it to President Donald Trump's desk - whether or not he signs it. \"I think voters gave Democrat … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Democrats prepare Big Tech and AI legislation as new Congress starts",
+      "takeaway": "After winning both chambers in the 2026 midterms on accountability and affordability messages, including concerns about AI data centers raising energy costs, Democrats can begin pursuing tech regulation from January 3rd. Any bill would still need to reach Trump's desk.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "85e86bcddccc42cd",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "published": "2026-12-29T13:00:00+00:00",
+      "excerpt": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace. The AI office looks innocent enough. On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Claude",
+          "quote": "Claude's office suite"
+        }
+      ],
+      "ideas": [],
+      "headline": "Claude adds docs, sheets and slides; reviewer warns of workplace 'slop'",
+      "takeaway": "Claude's library tab now includes office-style tools for building shareable documents beside the chatbot. The Verge's reviewer argues this makes low-quality AI-generated work more likely.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2e76108b0fe5e469",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-28T22:30:28+00:00",
+      "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "AI may squeeze junior programmers while raising demand for security defenders",
+      "takeaway": "TechCrunch says AI hasn't caused a job apocalypse but is pressuring junior programming roles. It may increase demand for people who defend against cyber threats.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f9ca08b9e8bfee0c",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "published": "2026-12-28T20:33:01+00:00",
+      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "funding"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Lessons for AI startups as OpenAI and Anthropic expand into new markets",
+      "takeaway": "A venture capitalist and two tech executives offer five lessons for founders competing as the large labs move into more product areas.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a072aef70fe56234",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "published": "2026-12-28T17:08:11+00:00",
+      "excerpt": "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control, and your existing identity and permissions apply. Building an agent usually means writing and running the agent loop, establishing a safe place for it to run code, and maintaining storage for its sessions. BMA provides that loop as a managed offering, running OpenAI’s Codex harness on Amazon Bedrock. In this post, we explain what an agent is and show how BMA works through one representative example: an invoice that initially arrives 15% over its approved purchase order. An agent checks it, then checks it again in the same session when the supplier later corrects it. Then, we walk you through starting your first agent and session . What an agent is, and why run it managed A model answers a single question. An agent works through a task: it asks the model for the next step, takes that step with a tool, reads the result, and repeats until the task is done. Around that loop are the parts that make an agent yours: Instructions that describe the job. Skills: reusable in",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock Managed Agents for OpenAI",
+          "quote": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)"
+        }
+      ],
+      "ideas": [],
+      "headline": "AWS previews Bedrock Managed Agents running OpenAI's Codex harness",
+      "takeaway": "Amazon Bedrock Managed Agents for OpenAI offers managed, stateful, long-running agents with OpenAI models. Inference and session state stay on Bedrock, tool execution stays on compute you control, and existing identity and permissions apply.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6d0b59f7f50bc858",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "published": "2026-12-28T18:05:17+00:00",
+      "excerpt": "This post is co-written with Dan DeLauro from WEX. When an AI agent opens a Jira ticket, searches a shared drive, or runs a Splunk query, a security team needs to know whose identity made that call and how it was proven. For a regulated financial technology company, a shared service account is not an acceptable answer. WEX is a global leader in intelligent payment solutions serving the mobility, corporate payments, and benefits industries. Today, nearly 6,500 team members, along with a growing number of AI agents, reach enterprise systems through one shared Model Context Protocol (MCP) service built on Amazon Bedrock AgentCore. AgentCore is a service to build, connect, and optimize agents at scale, with any framework or model. Requests are designed to carry an identity issued by Okta, the WEX enterprise identity provider, and calls that act on a person’s behalf run with that person’s own permissions. In this post, we share how WEX and AWS Professional Services built the WEX MCP Gateway on AgentCore gateway, a capability of Amazon Bedrock AgentCore, and AgentCore identity. We cover the architecture, a single governed tool call, how WEX onboards new services, and results and lessons ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "built on Amazon Bedrock AgentCore"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Model Context Protocol",
+          "quote": "one shared Model Context Protocol (MCP) service"
+        }
+      ],
+      "headline": "WEX builds shared identity-aware MCP gateway on Bedrock AgentCore",
+      "takeaway": "About 6,500 WEX staff and a growing number of AI agents reach enterprise systems through one MCP service. Requests carry Okta-issued identity, and calls made on a person's behalf run with that person's own permissions, avoiding shared service accounts.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2a5aa13864095626",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "published": "2026-12-28T16:30:45+00:00",
+      "excerpt": "Picture a team running a customer-facing conversational AI workload on Amazon Bedrock. It is deployed across more than 20 AWS Regions, it serves millions of end users, and it has been pinned to the same foundation model (FM) since it went live more than two years ago. The application works, the model behaves predictably, and nobody has had a reason to touch the model ID in a long time. Then a deprecation notice arrives through AWS Health: the model version the workload depends on is moving to Legacy and will reach End-of-Life (EOL) sooner than the team expected. This unscheduled migration can overwhelm engineering teams, who then work Region by Region to re-point application code. The endpoint can differ per Region depending on sovereignty needs, target model availability, and cross-Region inference options. Someone asks for a root cause analysis of why there “wasn’t more notice,” even though the model had been available for over two years and the clock had, in truth, been running the whole time. We have seen versions of this story play out with real enterprise workloads recently, and there is a pattern: the foundation model was treated as a fixed dependency rather than a versioned",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock",
+          "quote": "Managing foundation model end-of-life on Amazon Bedrock"
+        }
+      ],
+      "ideas": [],
+      "headline": "AWS guidance on handling foundation model end-of-life on Bedrock",
+      "takeaway": "Models pinned for years can move to Legacy and reach end-of-life, forcing rushed Region-by-Region migrations. The post advises designing workloads for model change and watching AWS Health deprecation notices.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "85e86bcddccc42cd",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "published": "2026-12-29T13:00:00+00:00",
+      "excerpt": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace. The AI office looks innocent enough. On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Claude",
+          "quote": "Claude's office suite"
+        }
+      ],
+      "ideas": [],
+      "headline": "Claude adds docs, sheets and slides; reviewer warns of workplace 'slop'",
+      "takeaway": "Claude's library tab now includes office-style tools for building shareable documents beside the chatbot. The Verge's reviewer argues this makes low-quality AI-generated work more likely.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6968bae6e66f8183",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "published": "2026-12-29T13:00:00+00:00",
+      "excerpt": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at passing legislation that makes it to President Donald Trump's desk - whether or not he signs it. \"I think voters gave Democrat … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Democrats prepare Big Tech and AI legislation as new Congress starts",
+      "takeaway": "After winning both chambers in the 2026 midterms on accountability and affordability messages, including concerns about AI data centers raising energy costs, Democrats can begin pursuing tech regulation from January 3rd. Any bill would still need to reach Trump's desk.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "81619deef758844a",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "published": "2026-12-29T11:11:29+00:00",
+      "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable , who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity. In an updated Claude Support article , Anthropic said the module was a \"fraud prevention test\" that ran b … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "Claude Desktop",
+          "quote": "intrusive module from the Claude Desktop app"
+        }
+      ],
+      "ideas": [],
+      "headline": "Anthropic removes Claude Desktop module that silently scanned user devices",
+      "takeaway": "The undisclosed 'Umber Finch' module ran 153 system queries and produced a report of 136 data fields, covering hardware, security software and user activity. Anthropic called it a fraud prevention test and removed it after a spyware backlash. Teams running Claude Desktop may want to review what it collected.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2e76108b0fe5e469",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-28T22:30:28+00:00",
+      "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "AI may squeeze junior programmers while raising demand for security defenders",
+      "takeaway": "TechCrunch says AI hasn't caused a job apocalypse but is pressuring junior programming roles. It may increase demand for people who defend against cyber threats.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5de115168928d4ae",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-28T21:27:00+00:00",
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "coverage": "repeat",
+      "duplicate_of": "640b0cccf9c7d917",
+      "tags": [
+        "research",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "perplexity",
+          "quote": "Perplexity offers a way to accurately measure the capabilities of frontier AI models"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f9ca08b9e8bfee0c",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "published": "2026-12-28T20:33:01+00:00",
+      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "funding"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Lessons for AI startups as OpenAI and Anthropic expand into new markets",
+      "takeaway": "A venture capitalist and two tech executives offer five lessons for founders competing as the large labs move into more product areas.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6d0b59f7f50bc858",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "published": "2026-12-28T18:05:17+00:00",
+      "excerpt": "This post is co-written with Dan DeLauro from WEX. When an AI agent opens a Jira ticket, searches a shared drive, or runs a Splunk query, a security team needs to know whose identity made that call and how it was proven. For a regulated financial technology company, a shared service account is not an acceptable answer. WEX is a global leader in intelligent payment solutions serving the mobility, corporate payments, and benefits industries. Today, nearly 6,500 team members, along with a growing number of AI agents, reach enterprise systems through one shared Model Context Protocol (MCP) service built on Amazon Bedrock AgentCore. AgentCore is a service to build, connect, and optimize agents at scale, with any framework or model. Requests are designed to carry an identity issued by Okta, the WEX enterprise identity provider, and calls that act on a person’s behalf run with that person’s own permissions. In this post, we share how WEX and AWS Professional Services built the WEX MCP Gateway on AgentCore gateway, a capability of Amazon Bedrock AgentCore, and AgentCore identity. We cover the architecture, a single governed tool call, how WEX onboards new services, and results and lessons ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "infrastructure"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "built on Amazon Bedrock AgentCore"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Model Context Protocol",
+          "quote": "one shared Model Context Protocol (MCP) service"
+        }
+      ],
+      "headline": "WEX builds shared identity-aware MCP gateway on Bedrock AgentCore",
+      "takeaway": "About 6,500 WEX staff and a growing number of AI agents reach enterprise systems through one MCP service. Requests carry Okta-issued identity, and calls made on a person's behalf run with that person's own permissions, avoiding shared service accounts.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a072aef70fe56234",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "published": "2026-12-28T17:08:11+00:00",
+      "excerpt": "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on compute you control, and your existing identity and permissions apply. Building an agent usually means writing and running the agent loop, establishing a safe place for it to run code, and maintaining storage for its sessions. BMA provides that loop as a managed offering, running OpenAI’s Codex harness on Amazon Bedrock. In this post, we explain what an agent is and show how BMA works through one representative example: an invoice that initially arrives 15% over its approved purchase order. An agent checks it, then checks it again in the same session when the supplier later corrects it. Then, we walk you through starting your first agent and session . What an agent is, and why run it managed A model answers a single question. An agent works through a task: it asks the model for the next step, takes that step with a tool, reads the result, and repeats until the task is done. Around that loop are the parts that make an agent yours: Instructions that describe the job. Skills: reusable in",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock Managed Agents for OpenAI",
+          "quote": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)"
+        }
+      ],
+      "ideas": [],
+      "headline": "AWS previews Bedrock Managed Agents running OpenAI's Codex harness",
+      "takeaway": "Amazon Bedrock Managed Agents for OpenAI offers managed, stateful, long-running agents with OpenAI models. Inference and session state stay on Bedrock, tool execution stays on compute you control, and existing identity and permissions apply.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2a5aa13864095626",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "published": "2026-12-28T16:30:45+00:00",
+      "excerpt": "Picture a team running a customer-facing conversational AI workload on Amazon Bedrock. It is deployed across more than 20 AWS Regions, it serves millions of end users, and it has been pinned to the same foundation model (FM) since it went live more than two years ago. The application works, the model behaves predictably, and nobody has had a reason to touch the model ID in a long time. Then a deprecation notice arrives through AWS Health: the model version the workload depends on is moving to Legacy and will reach End-of-Life (EOL) sooner than the team expected. This unscheduled migration can overwhelm engineering teams, who then work Region by Region to re-point application code. The endpoint can differ per Region depending on sovereignty needs, target model availability, and cross-Region inference options. Someone asks for a root cause analysis of why there “wasn’t more notice,” even though the model had been available for over two years and the clock had, in truth, been running the whole time. We have seen versions of this story play out with real enterprise workloads recently, and there is a pattern: the foundation model was treated as a fixed dependency rather than a versioned",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock",
+          "quote": "Managing foundation model end-of-life on Amazon Bedrock"
+        }
+      ],
+      "ideas": [],
+      "headline": "AWS guidance on handling foundation model end-of-life on Bedrock",
+      "takeaway": "Models pinned for years can move to Legacy and reach end-of-life, forcing rushed Region-by-Region migrations. The post advises designing workloads for model change and watching AWS Health deprecation notices.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "737a32367cac1377",
+      "group": "lab-blogs",
+      "source": "google-ai",
+      "source_name": "Google AI",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "published": "2026-12-28T16:00:00+00:00",
+      "excerpt": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "AI Mode",
+          "quote": "AI Mode, Search Live, Personal Intelligence and Google Flights"
+        },
+        {
+          "name": "Search Live",
+          "quote": "AI Mode, Search Live, Personal Intelligence and Google Flights"
+        },
+        {
+          "name": "Google Flights",
+          "quote": "Google Flights can help you tackle New Year's resolutions"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "7d2a84aa402de15c",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "published": "2026-12-28T15:13:10+00:00",
+      "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on Sunday , Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang's affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia's most advanced Blackwell chips to China and requires the Trump a … Read the full story at The Verge.",
+      "coverage": "repeat",
+      "duplicate_of": "a369c0f0ff86d0b4",
+      "tags": [
+        "policy",
+        "chips"
+      ],
+      "products": [
+        {
+          "name": "Export Controls Modernization Act of 2026",
+          "quote": "Congress unanimously passed the Export Controls Modernization Act of 2026"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to the Daily AI Briefing. It's December twenty-ninth, twenty twenty-six, and I'm glad you're here. Today we start with a spyware controversy involving Anthropic's Claude Desktop app. Then we spend a good stretch on agent infrastructure from AWS: a managed agent preview, an identity-aware gateway case study, and a warning about model end-of-life. After that we turn to Democrats' plans for Big Tech and AI regulation, Claude's new office tools, and two views on how AI is changing work and startups.\n\nFirst, Anthropic has removed an intrusive module from its Claude Desktop app after a backlash in which critics described the feature as spyware. The module, called Umber Finch, was never disclosed to users. It was uncovered by a Chinese developer who goes by WildVariable. He found that it performed one hundred fifty-three native system queries about his PC and generated a report containing one hundred thirty-six data fields. The information gathered included details about hardware specifications, security software, and even user activity. In an updated Claude Support article, Anthropic said the module was a fraud prevention test, and the company has now taken it out. The practical question for engineering and security teams is what was collected from machines in your organization. It is worth reading the support article closely, finding out who in your company runs Claude Desktop, and asking Anthropic directly what was gathered. The episode is also a reminder that desktop AI clients often sit close to the operating system, so they deserve the same scrutiny you would give any software with deep reach into a device. Silent collection, even for a stated security purpose, erodes trust quickly.\n\nNext, AWS has previewed Amazon Bedrock Managed Agents for OpenAI. It lets you build and run stateful, long-running agents with OpenAI models. Under the hood it runs OpenAI's Codex harness on Amazon Bedrock. The pitch is that building an agent usually means writing and running the agent loop yourself, establishing a safe place for it to run code, and maintaining storage for its sessions. This service provides that loop as a managed offering. Inference and session state stay on Bedrock, tool execution stays on compute you control, and your existing identity and permissions still apply. The post also explains the difference between a model and an agent. A model answers a single question. An agent works through a task: it asks the model for the next step, takes that step with a tool, reads the result, and repeats until the task is done. The worked example is an invoice that first arrives fifteen percent over its approved purchase order. The agent checks it, then checks it again in the same session when the supplier later corrects it. That shows why persistent session state matters. If you are weighing build versus buy for agent runtimes, this preview is worth a look.\n\nStaying with agents, AWS also published a case study on WEX, the payments company, and a shared Model Context Protocol gateway it built on Amazon Bedrock AgentCore. Nearly sixty-five hundred WEX team members, along with a growing number of AI agents, reach enterprise systems through one shared MCP service. The core concern is accountability. When an agent opens a Jira ticket, searches a shared drive, or runs a Splunk query, a security team needs to know whose identity made that call and how it was proven. For a regulated financial technology company, a shared service account is not an acceptable answer. So requests are designed to carry an identity issued by Okta, the WEX enterprise identity provider, and calls that act on a person's behalf run with that person's own permissions. AWS Professional Services worked with WEX to build the gateway using AgentCore gateway and AgentCore identity. The post walks through the architecture, a single governed tool call, how WEX onboards new services, and the results and lessons from the effort. The pattern to take away is a central gateway with per-user identity, rather than many agents holding broad shared credentials. That makes audits simpler and keeps permissions aligned with people.\n\nOur third AWS item is a practical warning about model lifecycles. Picture a customer-facing conversational AI workload on Amazon Bedrock. It is deployed across more than twenty AWS Regions, serves millions of end users, and has been pinned to the same foundation model since it went live over two years ago. Nobody has had a reason to touch the model ID. Then a deprecation notice arrives through AWS Health: that model version is moving to Legacy and will reach end-of-life sooner than the team expected. Engineers end up working Region by Region to re-point application code, and the endpoint can differ per Region depending on sovereignty needs, target model availability, and cross-Region inference options. Someone then asks for a root cause analysis of why there wasn't more notice, even though the clock had been running the whole time. The authors say they have seen versions of this story with real enterprise workloads, and the pattern is that the model was treated as a fixed dependency rather than a versioned one. Their advice is to design workloads for model change and to watch deprecation notices in AWS Health. Treat model upgrades as routine work on your roadmap, not as emergencies.\n\nTurning to policy, Democrats talked a big game about Big Tech and AI regulation in the twenty twenty-six midterm elections, and come January third they will get a chance to put those plans into action. The campaign was dominated by messaging about accountability and affordability. Some of that was connected to fears that AI data centers are raising energy rates, and to worries about tech billionaires exerting undue influence over policymaking. Those narratives helped send Democrats into the majority in both chambers of Congress with fairly wide margins. That gives them a real shot at passing legislation that makes it to President Trump's desk, whether or not he signs it. For technical leaders, the themes to watch are energy costs tied to data centers and any accountability measures aimed at large technology companies and AI developers. Passing a bill through Congress is only part of the path, since the president's decision remains the final hurdle. Expect proposals, hearings, and negotiation first, and plan for uncertainty rather than assuming any particular rule will land.\n\nOn the product side, Claude now offers office-style tools in its library tab, including docs, sheets, and slides. The idea is a handy place to build shareable documents right alongside the chatbot. A reviewer at The Verge spent a week with the tools and says the concept makes perfect sense for people who already spend much of their workday with Claude. But something slippery nagged at the reviewer. Putting office tools right inside the chatbot, the argument goes, charts a direct course to the inevitable slopification of the workplace, meaning more low-quality, AI-generated work. The reviewer describes it as Microsoft Office, Claude's version, and notes that it is more malleable than the familiar originals. The tension for managers is real. Convenience lowers the cost of producing documents, but it does not lower the cost of reading, checking, and acting on them. If your teams adopt these tools, it may be worth setting clear expectations about human review, ownership of the final content, and when a generated slide deck is actually good enough to share.\n\nNow two items on how AI is shaping work. TechCrunch reports that AI has not brought a job apocalypse yet, but it is squeezing junior programmers. At the same time it is creating construction work and, potentially, more demand for people who defend against cyber threats. The summary is short, but the direction is worth noting for engineering leaders. Entry-level programming roles appear to be where pressure shows up first, which raises a question about how teams train the next generation of senior engineers. The security angle is a reminder that more software and more automation can also widen the surface that defenders must cover. If you manage hiring, it may be a good moment to look at how junior roles are defined, what skills they build, and whether security capacity is keeping pace with your AI adoption.\n\nAnd finally, TechCrunch gathered five lessons for AI startup founders from a venture capitalist and two tech executives. The context is that OpenAI and Anthropic keep expanding into new markets, which puts more product areas within reach of the large labs. The advice is aimed at founders who want to stay competitive and succeed in twenty twenty-seven. The details sit in the full piece, so I won't guess at the five lessons. The framing is still useful if you build on top of these models or buy from startups that do. The labs' expansion changes the competitive picture, and it is fair to ask any vendor what their advantage is if a model provider ships a similar feature. Today's briefing already showed examples, from Claude's office tools to managed agents on Bedrock.\n\nThat's the briefing for today. Thanks for listening, and we'll be back tomorrow."
+}
