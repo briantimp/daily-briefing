@@ -1,0 +1,413 @@
+{
+  "edition": "euc",
+  "date": "2026-12-30",
+  "title": "Windows deprecations and Sentinel normalization preview",
+  "tldr": "Windows 11 deprecations headline the day, with a Windows Latest roundup covering PowerShell 5.1, legacy BIOS boot and the Family Safety app. Microsoft Sentinel adds ingest-time data normalization in public preview, and Edge is simplifying its downloads experience for January 2027.",
+  "generated_at": "2026-12-30T12:42:31+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "bd75ae82ce69bdd6",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 lost its local PC-to-PC transfer tool to OneDrive in 2026, and Microsoft deprecated 11 more features, from legacy BIOS boot to PowerShell 5.1",
+      "url": "https://www.windowslatest.com/2026/12/30/windows-11-lost-its-local-pc-to-pc-transfer-tool-to-onedrive-in-2026-and-microsoft-deprecated-11-more-features-from-legacy-bios-boot-to-powershell-5-1/",
+      "published": "2026-12-29T23:03:03+00:00",
+      "excerpt": "2026 was a great year for Windows 11, as after almost half a decade, Microsoft finally realized that Windows’ reputation was at an all-time low and that it needed to clean up the operating system . Microsoft says it’s removing several features and tools from Windows, and you won’t see some of them in 2027. The deprecated list has over 11 features or tools, including PowerShell 5.1, the Family Safety app, and support for booting Windows using a legacy BIOS. One of my personal favourites, PC-to-PC Migration , is already gone, and it’s not even on Microsoft’s list of deprecated features or its list of removed features . As we’ve pointed out in the past , “deprecated” just means Microsoft has stopped actively developing a feature, so it doesn’t necessarily mean a feature will be fully removed. 1. Windows 11 lost its PC-to-PC transfer tool just 15 months after Microsoft started testing it with Insiders I can bet that most of you were not even aware of Windows 11’s hidden PC-to-PC transfer tool , which was announced back in June 2025 . At that time, Microsoft told us that it was gradually rolling out the migration tool to everyone, but that never really happened. Fast forward to Septembe",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "retirements"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11 lost its local PC-to-PC transfer tool to OneDrive in 2026"
+        },
+        {
+          "name": "PowerShell 5.1",
+          "quote": "from legacy BIOS boot to PowerShell 5.1"
+        },
+        {
+          "name": "Family Safety",
+          "quote": "the Family Safety app"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft deprecates 11+ Windows features, including PowerShell 5.1 and legacy BIOS boot",
+      "takeaway": "Windows Latest reports Microsoft's deprecated list now includes PowerShell 5.1, the Family Safety app and legacy BIOS boot support, and some features will be gone in 2027. PC-to-PC Migration has already been removed in favor of OneDrive. Admins should check scripts, imaging and boot configurations for dependencies.",
+      "position": 1,
+      "action": "deadline",
+      "due": ""
+    },
+    {
+      "id": "6e8a360c7173541f",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Sentinel Adds Ingest-Time Data Normalization in Public Preview",
+      "url": "https://petri.com/microsoft-sentinel-ingest-time-data-normalization/",
+      "published": "2026-12-30T12:34:50+00:00",
+      "excerpt": "Key Takeaways: Microsoft Sentinel introduces ingest-time data normalization in public preview, allowing security teams to standardize supported telemetry before storage. A new Parser Management experience supports Microsoft-maintained ASIM parsers, reducing repeated transformations in security queries. Administrators can choose raw, normalized, or combined storage options, but must evaluate compatibility, retention, and potential cost implications. Microsoft has introduced ingest-time data normalization in Microsoft Sentinel, allowing organizations to standardize security telemetry before storing and querying it. This feature is currently available in public preview through a new Parser Management experience. Security teams typically collect logs from cloud services, identity platforms, network devices, and security tools, each using different formats and field names. These inconsistencies can complicate threat detection and require repeated data transformations during investigations. This new capability addresses this challenge by applying Microsoft-managed parsers during ingestion and storing normalized records in Advanced Security Information Model (ASIM) tables. Microsoft Senti",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Sentinel",
+          "quote": "Microsoft Sentinel introduces ingest-time data normalization in public preview"
+        },
+        {
+          "name": "Advanced Security Information Model (ASIM)",
+          "quote": "supports Microsoft-maintained ASIM parsers"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "ingest-time data normalization",
+          "quote": "standardize supported telemetry before storage"
+        }
+      ],
+      "headline": "Microsoft Sentinel adds ingest-time data normalization in public preview",
+      "takeaway": "A new Parser Management experience supports Microsoft-maintained ASIM parsers, so supported telemetry can be normalized before storage. Admins can store raw, normalized or combined data, but should evaluate compatibility, retention and cost.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2a61b507fd9d0366",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11’s Start menu still uses JavaScript in places, and Microsoft plans a faster rewrite in WinUI, but Windows 95 made it easier to find your apps",
+      "url": "https://www.windowslatest.com/2026/12/30/windows-11s-start-menu-still-uses-javascript-in-places-and-microsoft-plans-a-faster-rewrite-in-winui-but-windows-95-made-it-easier-to-find-your-apps/",
+      "published": "2026-12-30T00:00:08+00:00",
+      "excerpt": "The Windows 11 Start menu runs on JavaScript in places, and Microsoft wants to replace those parts with WinUI, its native framework for Windows. We understand that a fully native Start menu is planned for 2027, and the goal is to cut the obvious delay when you press the Windows key. I’d love a faster Start menu, but I barely open the one I have. My most used apps are pinned to the taskbar, and I click Search for everything else. I asked a few of my friends, and they all do it too. They’re regular Windows users, by the way, not people who open everything from Terminal or Run. If Microsoft is rewriting Start anyway, shouldn’t the company also give us a reason to open it? Paint was easy to find in Windows XP Start menu but it’s in Other in Windows 11 Start menu. Credit: Windows Latest React Native powers parts of the Windows 11 Start menu, and Microsoft wants WinUI to replace it At the Chain React conference in 2023, Microsoft developers showed a slide asking “Can you tell which parts are built with React Native?” The dashed boxes were around Start’s Recommended section (now called Recent), and the full page of recommendations. Pinned apps weren’t part of it. Microsoft developers expl",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 Start menu",
+          "quote": "The Windows 11 Start menu runs on JavaScript in places"
+        },
+        {
+          "name": "WinUI",
+          "quote": "Microsoft wants to replace those parts with WinUI"
+        },
+        {
+          "name": "React Native",
+          "quote": "React Native powers parts of the Windows 11 Start menu"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft plans native WinUI Start menu rewrite, reportedly for 2027",
+      "takeaway": "Parts of the Windows 11 Start menu still run on JavaScript (React Native), and Microsoft reportedly plans a fully native WinUI version in 2027 to reduce lag. This is based on what the outlet says it understands, not an official announcement.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5f68410de99b0ae4",
+      "group": "news",
+      "source": "computerworld",
+      "source_name": "Computerworld",
+      "title": "How to manage Windows 11 updates",
+      "url": "https://www.computerworld.com/article/1642121/how-to-handle-windows-10-and-11-updates.html",
+      "published": "2026-12-30T08:00:00+00:00",
+      "excerpt": "Confused about how updates work in Windows 11? Join the club. Over the years, Microsoft has made numerous changes to how Windows Update works, including how often major Windows updates are released and which users can delay updates. As a result, there have been lots of misperceptions about how Windows Update currently works and how to best use it. With this article, we hope to make things clearer for you. We’ve delved deep into Windows Update and come up with answers to users’ most pressing questions: whether you have to accept all updates, whether you can uninstall existing updates, and how to reduce the bandwidth some updates use. We’ve also included some extras, like how to stop all updates if you want. We’ve updated this article for Windows 11 version 26H2. Things may look or behave slightly differently if you have an older version of Windows. Checking for new updates in Windows 11. Preston Gralla / Foundry Microsoft issues major annual updates that it calls feature updates , like Windows 11 26H2, that contain new features, and smaller updates throughout the year called quality updates that fix security issues, squash bugs, and sometimes add new features to Windows. The annual ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Windows Update",
+          "quote": "how Windows Update currently works"
+        },
+        {
+          "name": "Windows 11 26H2",
+          "quote": "We’ve updated this article for Windows 11 version 26H2"
+        }
+      ],
+      "ideas": [],
+      "headline": "Computerworld guide explains Windows 11 update management, updated for 26H2",
+      "takeaway": "The explainer covers whether updates can be declined or uninstalled, how to reduce update bandwidth and how to pause updates. It is a general reference, useful for helpdesk and user guidance.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ddb8e981c1013fe1",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Edge: Simpler downloads with completion pop-ups, direct Save As, and Undo for download history removal",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582961",
+      "published": "2026-12-29T23:57:24+00:00",
+      "excerpt": "Microsoft Edge is updating the downloads experience on Windows and macOS. When \"Ask where to save each file before downloading\" is turned on, Edge will open the system Save As dialog directly, instead of first asking users whether to ‘Open', 'Save as', or 'Save’. Today, Edge can show a pop-up when a download starts, but it doesn’t show one when downloads finish. This update adds a pop-up that briefly opens the Downloads menu when downloads finish. The existing start pop-up remains available. In Settings > Downloads, users can turn either pop-up on or off independently. Users can now ‘undo' removing an item from the downloads list. Existing download policies continue to apply. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "Microsoft Edge is updating the downloads experience on Windows and macOS"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge simplifies downloads with completion pop-ups, direct Save As and undo",
+      "takeaway": "On Windows and macOS, Edge will open the system Save As dialog directly when 'Ask where to save each file' is on, and will show a pop-up when downloads finish. Users can undo removing items from download history, and existing download policies still apply. GA is planned for January 2027.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "6e8a360c7173541f",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Sentinel Adds Ingest-Time Data Normalization in Public Preview",
+      "url": "https://petri.com/microsoft-sentinel-ingest-time-data-normalization/",
+      "published": "2026-12-30T12:34:50+00:00",
+      "excerpt": "Key Takeaways: Microsoft Sentinel introduces ingest-time data normalization in public preview, allowing security teams to standardize supported telemetry before storage. A new Parser Management experience supports Microsoft-maintained ASIM parsers, reducing repeated transformations in security queries. Administrators can choose raw, normalized, or combined storage options, but must evaluate compatibility, retention, and potential cost implications. Microsoft has introduced ingest-time data normalization in Microsoft Sentinel, allowing organizations to standardize security telemetry before storing and querying it. This feature is currently available in public preview through a new Parser Management experience. Security teams typically collect logs from cloud services, identity platforms, network devices, and security tools, each using different formats and field names. These inconsistencies can complicate threat detection and require repeated data transformations during investigations. This new capability addresses this challenge by applying Microsoft-managed parsers during ingestion and storing normalized records in Advanced Security Information Model (ASIM) tables. Microsoft Senti",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Sentinel",
+          "quote": "Microsoft Sentinel introduces ingest-time data normalization in public preview"
+        },
+        {
+          "name": "Advanced Security Information Model (ASIM)",
+          "quote": "supports Microsoft-maintained ASIM parsers"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "ingest-time data normalization",
+          "quote": "standardize supported telemetry before storage"
+        }
+      ],
+      "headline": "Microsoft Sentinel adds ingest-time data normalization in public preview",
+      "takeaway": "A new Parser Management experience supports Microsoft-maintained ASIM parsers, so supported telemetry can be normalized before storage. Admins can store raw, normalized or combined data, but should evaluate compatibility, retention and cost.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5f68410de99b0ae4",
+      "group": "news",
+      "source": "computerworld",
+      "source_name": "Computerworld",
+      "title": "How to manage Windows 11 updates",
+      "url": "https://www.computerworld.com/article/1642121/how-to-handle-windows-10-and-11-updates.html",
+      "published": "2026-12-30T08:00:00+00:00",
+      "excerpt": "Confused about how updates work in Windows 11? Join the club. Over the years, Microsoft has made numerous changes to how Windows Update works, including how often major Windows updates are released and which users can delay updates. As a result, there have been lots of misperceptions about how Windows Update currently works and how to best use it. With this article, we hope to make things clearer for you. We’ve delved deep into Windows Update and come up with answers to users’ most pressing questions: whether you have to accept all updates, whether you can uninstall existing updates, and how to reduce the bandwidth some updates use. We’ve also included some extras, like how to stop all updates if you want. We’ve updated this article for Windows 11 version 26H2. Things may look or behave slightly differently if you have an older version of Windows. Checking for new updates in Windows 11. Preston Gralla / Foundry Microsoft issues major annual updates that it calls feature updates , like Windows 11 26H2, that contain new features, and smaller updates throughout the year called quality updates that fix security issues, squash bugs, and sometimes add new features to Windows. The annual ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "patching"
+      ],
+      "products": [
+        {
+          "name": "Windows Update",
+          "quote": "how Windows Update currently works"
+        },
+        {
+          "name": "Windows 11 26H2",
+          "quote": "We’ve updated this article for Windows 11 version 26H2"
+        }
+      ],
+      "ideas": [],
+      "headline": "Computerworld guide explains Windows 11 update management, updated for 26H2",
+      "takeaway": "The explainer covers whether updates can be declined or uninstalled, how to reduce update bandwidth and how to pause updates. It is a general reference, useful for helpdesk and user guidance.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2a61b507fd9d0366",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11’s Start menu still uses JavaScript in places, and Microsoft plans a faster rewrite in WinUI, but Windows 95 made it easier to find your apps",
+      "url": "https://www.windowslatest.com/2026/12/30/windows-11s-start-menu-still-uses-javascript-in-places-and-microsoft-plans-a-faster-rewrite-in-winui-but-windows-95-made-it-easier-to-find-your-apps/",
+      "published": "2026-12-30T00:00:08+00:00",
+      "excerpt": "The Windows 11 Start menu runs on JavaScript in places, and Microsoft wants to replace those parts with WinUI, its native framework for Windows. We understand that a fully native Start menu is planned for 2027, and the goal is to cut the obvious delay when you press the Windows key. I’d love a faster Start menu, but I barely open the one I have. My most used apps are pinned to the taskbar, and I click Search for everything else. I asked a few of my friends, and they all do it too. They’re regular Windows users, by the way, not people who open everything from Terminal or Run. If Microsoft is rewriting Start anyway, shouldn’t the company also give us a reason to open it? Paint was easy to find in Windows XP Start menu but it’s in Other in Windows 11 Start menu. Credit: Windows Latest React Native powers parts of the Windows 11 Start menu, and Microsoft wants WinUI to replace it At the Chain React conference in 2023, Microsoft developers showed a slide asking “Can you tell which parts are built with React Native?” The dashed boxes were around Start’s Recommended section (now called Recent), and the full page of recommendations. Pinned apps weren’t part of it. Microsoft developers expl",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 Start menu",
+          "quote": "The Windows 11 Start menu runs on JavaScript in places"
+        },
+        {
+          "name": "WinUI",
+          "quote": "Microsoft wants to replace those parts with WinUI"
+        },
+        {
+          "name": "React Native",
+          "quote": "React Native powers parts of the Windows 11 Start menu"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft plans native WinUI Start menu rewrite, reportedly for 2027",
+      "takeaway": "Parts of the Windows 11 Start menu still run on JavaScript (React Native), and Microsoft reportedly plans a fully native WinUI version in 2027 to reduce lag. This is based on what the outlet says it understands, not an official announcement.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ddb8e981c1013fe1",
+      "group": "microsoft",
+      "source": "m365-roadmap",
+      "source_name": "Microsoft 365 Roadmap",
+      "title": "Microsoft Edge: Simpler downloads with completion pop-ups, direct Save As, and Undo for download history removal",
+      "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582961",
+      "published": "2026-12-29T23:57:24+00:00",
+      "excerpt": "Microsoft Edge is updating the downloads experience on Windows and macOS. When \"Ask where to save each file before downloading\" is turned on, Edge will open the system Save As dialog directly, instead of first asking users whether to ‘Open', 'Save as', or 'Save’. Today, Edge can show a pop-up when a download starts, but it doesn’t show one when downloads finish. This update adds a pop-up that briefly opens the Downloads menu when downloads finish. The existing start pop-up remains available. In Settings > Downloads, users can turn either pop-up on or off independently. Users can now ‘undo' removing an item from the downloads list. Existing download policies continue to apply. GA date: January CY2027",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Edge",
+          "quote": "Microsoft Edge is updating the downloads experience on Windows and macOS"
+        }
+      ],
+      "ideas": [],
+      "headline": "Edge simplifies downloads with completion pop-ups, direct Save As and undo",
+      "takeaway": "On Windows and macOS, Edge will open the system Save As dialog directly when 'Ask where to save each file' is on, and will show a pop-up when downloads finish. Users can undo removing items from download history, and existing download policies still apply. GA is planned for January 2027.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "bd75ae82ce69bdd6",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 lost its local PC-to-PC transfer tool to OneDrive in 2026, and Microsoft deprecated 11 more features, from legacy BIOS boot to PowerShell 5.1",
+      "url": "https://www.windowslatest.com/2026/12/30/windows-11-lost-its-local-pc-to-pc-transfer-tool-to-onedrive-in-2026-and-microsoft-deprecated-11-more-features-from-legacy-bios-boot-to-powershell-5-1/",
+      "published": "2026-12-29T23:03:03+00:00",
+      "excerpt": "2026 was a great year for Windows 11, as after almost half a decade, Microsoft finally realized that Windows’ reputation was at an all-time low and that it needed to clean up the operating system . Microsoft says it’s removing several features and tools from Windows, and you won’t see some of them in 2027. The deprecated list has over 11 features or tools, including PowerShell 5.1, the Family Safety app, and support for booting Windows using a legacy BIOS. One of my personal favourites, PC-to-PC Migration , is already gone, and it’s not even on Microsoft’s list of deprecated features or its list of removed features . As we’ve pointed out in the past , “deprecated” just means Microsoft has stopped actively developing a feature, so it doesn’t necessarily mean a feature will be fully removed. 1. Windows 11 lost its PC-to-PC transfer tool just 15 months after Microsoft started testing it with Insiders I can bet that most of you were not even aware of Windows 11’s hidden PC-to-PC transfer tool , which was announced back in June 2025 . At that time, Microsoft told us that it was gradually rolling out the migration tool to everyone, but that never really happened. Fast forward to Septembe",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "retirements"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Windows 11 lost its local PC-to-PC transfer tool to OneDrive in 2026"
+        },
+        {
+          "name": "PowerShell 5.1",
+          "quote": "from legacy BIOS boot to PowerShell 5.1"
+        },
+        {
+          "name": "Family Safety",
+          "quote": "the Family Safety app"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft deprecates 11+ Windows features, including PowerShell 5.1 and legacy BIOS boot",
+      "takeaway": "Windows Latest reports Microsoft's deprecated list now includes PowerShell 5.1, the Family Safety app and legacy BIOS boot support, and some features will be gone in 2027. PC-to-PC Migration has already been removed in favor of OneDrive. Admins should check scripts, imaging and boot configurations for dependencies.",
+      "position": 1,
+      "action": "deadline",
+      "due": ""
+    },
+    {
+      "id": "de8a171e40705f54",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft explains why ghost icons of closed apps stayed in Windows until you hovered over them, and it goes back to Windows 95’s 4MB of RAM",
+      "url": "https://www.windowslatest.com/2026/12/29/microsoft-explains-why-ghost-icons-of-closed-apps-stayed-in-windows-until-you-hovered-over-them-and-it-goes-back-to-windows-95s-4mb-of-ram/",
+      "published": "2026-12-29T17:57:15+00:00",
+      "excerpt": "As a lifelong gamer, I can’t tell you the endless number of times I wanted to close Steam or Discord quickly but still saw the app’s icon hanging around near the Windows clock. Sometimes, it would go away by hovering, or other times I had to use Task Manager to find out it was still running. Well, part of the reason an icon could stick around goes all the way back to Windows 95, according to Microsoft veteran engineer Raymond Chen. Windows 95 had to run on just 4MB of RAM, and giving separate threads to monitor every tray icon would’ve been wasteful. However, was it the same on Windows 11? My own tests on my Windows 11 Lenovo Legion 5 Pro showed that when I used the Task Manager’s End Task option, Steam’s icon went away all three times without a single hover of my mouse. But why exactly does hovering over an icon make it disappear? Some apps display their icons two different ways at once. For example, when I open Steam, I see its taskbar button and another smaller system tray icon which is next to the clock or in the Windows hidden icons menu . Notice how Steam appears twice on my Windows 11 taskbar For active applications, Windows usually creates a taskbar button for an open windo",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "was it the same on Windows 11?"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ef90a737776a6825",
+      "group": "news",
+      "source": "computerworld",
+      "source_name": "Computerworld",
+      "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
+      "url": "https://www.computerworld.com/article/4265527/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-4.html",
+      "published": "2026-12-29T15:08:52+00:00",
+      "excerpt": "Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging customers to rotate credentials to mitigate risks. The intrusion occurred on December 24 and exploited CVE-2026-90436 , a vulnerability in Apache Axis 1.4 that allows unauthenticated attackers to compromise vulnerable systems, the company said in a statement. Citrix disclosed the incident on Monday, saying the attackers initially gained control of one cloud server before accessing service credentials, customer databases and backup data. The company said only some customers were affected but recommended credential rotation across its entire cloud customer base, including organizations that had not received breach notifications. “We are treating every credential and key stored in the service for an affected customer as exposed, including values that were encrypted,” Citrix said in a blog post . Known vulnerability opens the door The attackers exploited CVE-2026-90436, a critical deserialization vulnerability affecting Apache Axis 1.4, an older framework used for Java-based web services. Th",
+      "coverage": "repeat",
+      "duplicate_of": "01814a6738ec87bb",
+      "tags": [
+        "security",
+        "intune"
+      ],
+      "products": [
+        {
+          "name": "Citrix Endpoint Management",
+          "quote": "breached production environment of Citrix Endpoint Management cloud service"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "credential rotation",
+          "quote": "Citrix is now urging customers to rotate credentials"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily Workplace Briefing. It's the thirtieth of December, twenty twenty-six, and we're closing out the year with a long list of Windows deprecations, a new data normalization feature in Microsoft Sentinel, a tidier downloads experience in Edge, a reported rewrite of the Start menu, and a reference guide to how Windows Update works. Let's get into it.\n\nFirst, the headline story. Windows Latest reports that Microsoft's list of deprecated Windows features now runs to more than eleven items. Among them are PowerShell five point one, the Family Safety app, and support for booting Windows using legacy BIOS. According to the report, Microsoft says it is removing several features and tools from Windows, and you won't see some of them in twenty twenty-seven. The article frames this as part of a wider cleanup, arguing that Microsoft finally realized the reputation of Windows was at an all-time low and that the operating system needed tidying. The piece also notes that PC-to-PC Migration, a transfer tool announced in June twenty twenty-five and tested with Insiders, is already gone, just fifteen months after testing began. Oddly, it appears on neither the deprecated list nor the removed list, and Microsoft's direction is toward OneDrive instead. The author says the tool was announced as gradually rolling out to everyone, but that never really happened. One useful reminder from the article is that deprecated simply means Microsoft has stopped actively developing a feature. It does not necessarily mean the feature will be fully removed, although the timing here suggests that some of these items will go. For administrators, the practical work is a dependency check. PowerShell five point one is the Windows PowerShell that ships in the box, and a great deal of older automation, login scripts, packaging wrappers and third-party tools still target it. Inventory where those scripts run, and test them against PowerShell seven, which is a separate install with its own module compatibility considerations. Legacy BIOS boot matters for older hardware, for imaging task sequences that still build in legacy mode, and for virtual machine templates created years ago. Look for devices that are not using UEFI, and plan their replacement or conversion before the support disappears. If you rely on Family Safety in any education or home-adjacent scenario, start planning an alternative now. And keep watching Microsoft's official deprecated and removed feature pages, because those lists are the authoritative source, and news coverage is only as precise as they are. The lesson of the PC-to-PC tool is that features can vanish without appearing on either list, so do not assume a quiet feature is a safe one.\n\nNext, security. Microsoft has introduced ingest-time data normalization in Microsoft Sentinel, available now in public preview. Security teams typically collect logs from cloud services, identity platforms, network devices and security tools, and each source uses its own formats and field names. Those inconsistencies complicate threat detection and force analysts to repeat the same data transformations during investigations. The new capability addresses this by applying Microsoft-managed parsers while data is being ingested, and storing the normalized records in tables based on the Advanced Security Information Model, known as ASIM. It arrives through a new Parser Management experience, which supports Microsoft-maintained ASIM parsers. The practical benefit is that analysts and detection authors no longer need to embed the same transformation logic in every query, which should reduce repeated work and make queries simpler to write and maintain. Administrators also get a choice of storage options: raw data, normalized data, or a combination of both. That flexibility comes with trade-offs, and Microsoft's own framing stresses that you must evaluate compatibility, retention and potential cost. Before enabling it, check that your data sources are actually supported, decide how long you need to keep each form of the data, and model the cost, because storing both raw and normalized copies can increase what you pay. Since this is a preview, start with a limited set of sources, compare your existing analytics rules and workbooks against the normalized tables, and confirm that nothing you depend on changes behavior. This matters to endpoint and identity teams too, because sign-in logs and device telemetry often feed these same investigations. If your modern workplace team supplies data to the security operations team, it is worth asking whether normalized tables will change the fields they expect to see.\n\nMoving to the browser. The Microsoft three sixty-five Roadmap lists an update to the downloads experience in Microsoft Edge on Windows and macOS. When the setting called Ask where to save each file before downloading is turned on, Edge will open the system Save As dialog directly. Today it first asks the user whether to open, save as, or save, which adds an extra step. Edge can already show a pop-up when a download starts, but it does not show one when downloads finish. The update adds a pop-up that briefly opens the Downloads menu when downloads complete. The existing start pop-up remains available, and in Settings under Downloads, users can turn either pop-up on or off independently. Users will also be able to undo the removal of an item from the downloads list, which helps recover from accidental clicks. Importantly, the roadmap says existing download policies continue to apply, so your managed restrictions, locations and prompts should not be bypassed by the new behavior. General availability is planned for January twenty twenty-seven. This is a small change, but small changes generate helpdesk tickets, because users may report new pop-ups or a changed dialog flow and assume something is wrong. If you document Edge settings for your organization, update your guidance and screenshots. It is also worth testing the new behavior in any locked-down or kiosk-style environment, to confirm that the completion pop-up and the direct Save As dialog suit the way those devices are used.\n\nNow, a story about the Start menu. Windows Latest reports that parts of the Windows 11 Start menu still run on JavaScript, using React Native, and that Microsoft wants to replace those pieces with WinUI, its native framework for Windows. The outlet says it understands that a fully native Start menu is planned for twenty twenty-seven, with the goal of cutting the obvious delay when you press the Windows key. To be clear, this is based on what the outlet says it understands, not an official announcement, so treat it as a report. The article recalls a talk at the Chain React conference in twenty twenty-three, where Microsoft developers showed a slide asking whether you could tell which parts were built with React Native. The dashed boxes were around the Recommended section, now called Recent, and the full page of recommendations. Pinned apps were not part of it. The author adds a personal view: they would love a faster Start menu, but they barely open it, relying instead on pinned taskbar apps and Search, as do the friends they asked. The argument is that if Microsoft is rewriting Start anyway, it should also give people a reason to open it, and the article points to Paint, which was easy to find in the Windows XP Start menu but now sits under Other. For administrators, there is nothing to act on yet. Still, Start layout policies, pinned app configuration and any user experience baselines are worth tracking, because a rebuilt surface can change how those settings behave. Watch for Insider builds and official confirmation before planning anything.\n\nFinally, a reference item. Computerworld has published a guide to how Windows Update works in Windows 11, updated for version twenty-six H two. The author opens by acknowledging that many people are confused, since Microsoft has repeatedly changed how often major Windows updates are released and which users can delay them. As a result, there are lots of misperceptions about how Windows Update currently works and how best to use it. The guide answers the questions users ask most: whether you have to accept every update, whether you can uninstall existing updates, and how to reduce the bandwidth some updates use. It also covers extras, including how to pause updates and even how to stop them entirely if you want. It explains the difference between feature updates, the major annual releases such as twenty-six H two, and quality updates, the smaller releases through the year that fix security issues, squash bugs and sometimes add new features. The article warns that things may look or behave slightly differently on older versions of Windows. It is aimed at general users, but it makes a handy link for helpdesk teams and for staff who manage their own devices. Remember that managed devices follow your Intune or other policy settings, so consumer advice about pausing or stopping updates may not apply to them, and it is worth saying so when you share the guide.\n\nThat's the briefing for today. Thanks for listening, have a safe and happy new year, and we'll see you next time."
+}

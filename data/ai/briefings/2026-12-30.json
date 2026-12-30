@@ -1,0 +1,693 @@
+{
+  "edition": "ai",
+  "date": "2026-12-30",
+  "title": "Pixel AI cutbacks and AI data privacy",
+  "tldr": "Google is removing another hyped Pixel AI feature, Camera Coach, while Sony's updated privacy policy lets it train AI on PlayStation account data. Elsewhere, AWS details governed model access for coding agents, and investors forecast cheaper AI use but costlier building in 2027.",
+  "generated_at": "2026-12-30T12:41:16+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "e5828b63f232bb1d",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "published": "2026-12-29T13:57:14+00:00",
+      "excerpt": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026. Here's the full notification that was emailed out to PlayStation users: We want to let you know that we are updating our user Privacy Policy, e … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "business"
+      ],
+      "products": [
+        {
+          "name": "PlayStation",
+          "quote": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems"
+        }
+      ],
+      "ideas": [],
+      "headline": "Sony may have trained AI on PlayStation user data since September",
+      "takeaway": "Sony's updated privacy policy lets it use personal data from PlayStation accounts to train AI and machine learning models, effective September 29th, 2026. Users were only notified around December 26th, raising consent and transparency concerns.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e970e1f8006227e8",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "published": "2026-12-30T11:00:48+00:00",
+      "excerpt": "After making its debut on the Pixel 10 last year , Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year , which recommended online content and compiled information around daily weather and your calendar events. While Google withdrew Daily Hub to \"enhance its performance,\" it makes no mention in its email as to why Cam … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Camera Coach",
+          "quote": "Google is now scrapping the Camera Coach feature that's designed to help you take better photos"
+        },
+        {
+          "name": "Pixel 10",
+          "quote": "automatically removed from the Camera app on Pixel 10 and Pixel 11 devices"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google to remove Pixel Camera Coach feature in January",
+      "takeaway": "Google will automatically remove the AI Camera Coach from the Camera app on Pixel 10 and Pixel 11 on January 31st, 2027. It is the second AI launch feature pulled from the Pixel 10, after Daily Hub, and Google gave no reason.",
+      "position": 2,
+      "action": "deadline",
+      "due": "2027-01-31"
+    },
+    {
+      "id": "70b1a8700531c9e7",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "2026-12-30T00:02:26+00:00",
+      "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Meta's chief AI officer privately painted a bleaker AI picture",
+      "takeaway": "TechCrunch reports that Alexandr Wang's private remarks on AI differed from Meta's upbeat public messaging. The excerpt gives few details, but it points to a gap between Meta's public and internal views.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f138d1215c37a431",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published": "2026-12-29T15:45:00+00:00",
+      "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "funding"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Investors expect cheaper AI use but pricier AI building in 2027",
+      "takeaway": "AI investors and founders predict cheaper intelligence, infrastructure consolidation and pressure on frontier labs' pricing power. They expect this to change how AI companies compete and where investors put money.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b60725aa258936e7",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-29T20:15:00+00:00",
+      "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "robotics",
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "XPeng CEO expects humanoid robots to out-earn its cars",
+      "takeaway": "CEO He Xiaopeng told TechCrunch he expects the humanoid robotics business to generate more profit than automotive within three to four years.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3a38e34afeeeded7",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-29T16:05:00+00:00",
+      "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "funding",
+        "chips"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Nvidia has invested in more than 100 AI startups",
+      "takeaway": "TechCrunch lists Nvidia's largest startup bets since 2023, spanning AI labs to robotics, showing how it uses its growing fortunes to shape the ecosystem.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "7caa7d349964b921",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "published": "2026-12-30T01:28:11+00:00",
+      "excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "OpenAI Skydive",
+          "quote": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac"
+        },
+        {
+          "name": "Bambu Studio",
+          "quote": "voice control Bambu Studio on my Mac"
+        }
+      ],
+      "ideas": [],
+      "headline": "Simon Willison voice-controls 3D printing with OpenAI's Skydive",
+      "takeaway": "Willison describes using OpenAI's Skydive to voice control Bambu Studio on a Mac, modelling an object and sending it to the printer. He calls it the most Jarvis-like experience he has had.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a81372bf74121570",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "published": "2026-12-29T16:50:05+00:00",
+      "excerpt": "Coding agents have moved beyond the developer’s laptop. Today they also run unattended in remote environments: inside autonomous agentic software factories, in continuous integration (CI) pipelines, or in response to a ticket or a failing test. The related post Hosting coding agents on Amazon Bedrock AgentCore shows how to give these agents a safe place to run. This post covers the other half: how they get governed access to the models that power them through Amazon Bedrock AgentCore gateway inference targets . Large enterprises often route model traffic through a central large language model (LLM) gateway that authenticates every caller against the enterprise identity provider (IdP). This includes model calls from coding agents. Among other things, this gives the operations team one place to observe and control usage, for example cost control, access control, or auditing. When an agent runs unattended, for example in a CI pipeline that applies the fix from a newly published security advisory, or in a workflow that processes incoming data records, it needs its own machine identity, separate from the identity of any human who might invoke it. Nothing in the flow and in the connectio",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "infrastructure",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "governed model access with Amazon Bedrock AgentCore"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "LLM gateway",
+          "quote": "route model traffic through a central large language model (LLM) gateway"
+        }
+      ],
+      "headline": "Amazon Bedrock AgentCore adds governed model access for unattended coding agents",
+      "takeaway": "AgentCore gateway inference targets let coding agents running in CI pipelines or autonomous factories reach models through an enterprise LLM gateway that authenticates against the corporate identity provider. This gives ops teams central cost control, access control and auditing.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e5261753d800222f",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "published": "2026-12-29T16:52:04+00:00",
+      "excerpt": "Forward-deployed AI engineering embeds engineers and AI agents directly with customers to ship production systems in days. The appeal is straightforward: knowledge compounds across teams, and each engagement should make the next one faster for every engineer, not only the one who did the work. In practice, when engineers rotate off, most of what they learned leaves with them. The next team rebuilds a frontend, authentication, an API layer, an agent runtime, memory, observability, and a security review before writing a single line of business logic. Not because a reusable starting point didn’t exist, but because they couldn’t find it, verify it was security-reviewed, or confirm it fit their use case. AI coding agents didn’t help either. They generate code without security review or cross-project consistency. In a recent post, Accelerating generative AI delivery with reusable assets , we introduced a catalog of 23 open source building blocks that have helped companies like DoorDash and Ricoh compress delivery timelines from months to weeks. This post lays out the architecture we built, the AWS services we chose and why, and lessons learned so you can build a Reuse Layer for your own ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "coding"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "forward-deployed AI engineering",
+          "quote": "Forward-deployed AI engineering embeds engineers and AI agents directly with customers"
+        }
+      ],
+      "headline": "AWS: reusable assets keep forward-deployed AI engineering knowledge from walking out",
+      "takeaway": "AWS argues that when engineers rotate off, teams rebuild common components such as authentication, agent runtimes and observability because reusable assets are hard to find or verify as security-reviewed. It proposes a reuse layer to address this.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "716c6b27b3c0fd82",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "published": "2026-12-30T12:00:00+00:00",
+      "excerpt": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model that found vulnerabilities in \"every major operating system and web browser,\" only to see it fall into the hands of unauthorized users, then - a couple of months later - get briefly pulled offline due to national security concerns. Immediately after, … Read the full story at The Verge.",
+      "coverage": "repeat",
+      "duplicate_of": "0b197a857e2bc281",
+      "tags": [
+        "safety",
+        "models"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e970e1f8006227e8",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "published": "2026-12-30T11:00:48+00:00",
+      "excerpt": "After making its debut on the Pixel 10 last year , Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year , which recommended online content and compiled information around daily weather and your calendar events. While Google withdrew Daily Hub to \"enhance its performance,\" it makes no mention in its email as to why Cam … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Camera Coach",
+          "quote": "Google is now scrapping the Camera Coach feature that's designed to help you take better photos"
+        },
+        {
+          "name": "Pixel 10",
+          "quote": "automatically removed from the Camera app on Pixel 10 and Pixel 11 devices"
+        }
+      ],
+      "ideas": [],
+      "headline": "Google to remove Pixel Camera Coach feature in January",
+      "takeaway": "Google will automatically remove the AI Camera Coach from the Camera app on Pixel 10 and Pixel 11 on January 31st, 2027. It is the second AI launch feature pulled from the Pixel 10, after Daily Hub, and Google gave no reason.",
+      "position": 2,
+      "action": "deadline",
+      "due": "2027-01-31"
+    },
+    {
+      "id": "7caa7d349964b921",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "published": "2026-12-30T01:28:11+00:00",
+      "excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "OpenAI Skydive",
+          "quote": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac"
+        },
+        {
+          "name": "Bambu Studio",
+          "quote": "voice control Bambu Studio on my Mac"
+        }
+      ],
+      "ideas": [],
+      "headline": "Simon Willison voice-controls 3D printing with OpenAI's Skydive",
+      "takeaway": "Willison describes using OpenAI's Skydive to voice control Bambu Studio on a Mac, modelling an object and sending it to the printer. He calls it the most Jarvis-like experience he has had.",
+      "position": 9,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f71c166917a124d7",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "published": "2026-12-30T01:19:23+00:00",
+      "excerpt": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI-assisted programming",
+          "quote": "I've graduated to a new level of agency"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "70b1a8700531c9e7",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "2026-12-30T00:02:26+00:00",
+      "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Meta's chief AI officer privately painted a bleaker AI picture",
+      "takeaway": "TechCrunch reports that Alexandr Wang's private remarks on AI differed from Meta's upbeat public messaging. The excerpt gives few details, but it points to a gap between Meta's public and internal views.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "fddc3d62cbe8d97c",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published": "2026-12-29T23:23:56+00:00",
+      "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "bdce16de6ccc7037",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "published": "2026-12-29T22:44:41+00:00",
+      "excerpt": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\" The quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently, Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that \"everyone will have powerful … Read the full story at The Verge.",
+      "coverage": "syndicated",
+      "duplicate_of": "70b1a8700531c9e7",
+      "tags": [
+        "business",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "934647c29804c41f",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "published": "2026-12-29T20:24:35+00:00",
+      "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette's documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you've built and video demos are an excellent platform that we had mostly ignored. The second was more personal: I still drag my heels at the thought of releasing a video, and I'd like to be a lot more proactive in producing this kind of content. Forcing myself to make one per day felt like a great way to get some reps in, build up m",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Datasette",
+          "quote": "features that we added to the Datasette ecosystem of tools over the course of 2026"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "coding agents",
+          "quote": "Using coding agents to edit video"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "b60725aa258936e7",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-29T20:15:00+00:00",
+      "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "robotics",
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "XPeng CEO expects humanoid robots to out-earn its cars",
+      "takeaway": "CEO He Xiaopeng told TechCrunch he expects the humanoid robotics business to generate more profit than automotive within three to four years.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e5261753d800222f",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "published": "2026-12-29T16:52:04+00:00",
+      "excerpt": "Forward-deployed AI engineering embeds engineers and AI agents directly with customers to ship production systems in days. The appeal is straightforward: knowledge compounds across teams, and each engagement should make the next one faster for every engineer, not only the one who did the work. In practice, when engineers rotate off, most of what they learned leaves with them. The next team rebuilds a frontend, authentication, an API layer, an agent runtime, memory, observability, and a security review before writing a single line of business logic. Not because a reusable starting point didn’t exist, but because they couldn’t find it, verify it was security-reviewed, or confirm it fit their use case. AI coding agents didn’t help either. They generate code without security review or cross-project consistency. In a recent post, Accelerating generative AI delivery with reusable assets , we introduced a catalog of 23 open source building blocks that have helped companies like DoorDash and Ricoh compress delivery timelines from months to weeks. This post lays out the architecture we built, the AWS services we chose and why, and lessons learned so you can build a Reuse Layer for your own ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise",
+        "coding"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "forward-deployed AI engineering",
+          "quote": "Forward-deployed AI engineering embeds engineers and AI agents directly with customers"
+        }
+      ],
+      "headline": "AWS: reusable assets keep forward-deployed AI engineering knowledge from walking out",
+      "takeaway": "AWS argues that when engineers rotate off, teams rebuild common components such as authentication, agent runtimes and observability because reusable assets are hard to find or verify as security-reviewed. It proposes a reuse layer to address this.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "a81372bf74121570",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "published": "2026-12-29T16:50:05+00:00",
+      "excerpt": "Coding agents have moved beyond the developer’s laptop. Today they also run unattended in remote environments: inside autonomous agentic software factories, in continuous integration (CI) pipelines, or in response to a ticket or a failing test. The related post Hosting coding agents on Amazon Bedrock AgentCore shows how to give these agents a safe place to run. This post covers the other half: how they get governed access to the models that power them through Amazon Bedrock AgentCore gateway inference targets . Large enterprises often route model traffic through a central large language model (LLM) gateway that authenticates every caller against the enterprise identity provider (IdP). This includes model calls from coding agents. Among other things, this gives the operations team one place to observe and control usage, for example cost control, access control, or auditing. When an agent runs unattended, for example in a CI pipeline that applies the fix from a newly published security advisory, or in a workflow that processes incoming data records, it needs its own machine identity, separate from the identity of any human who might invoke it. Nothing in the flow and in the connectio",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "infrastructure",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "governed model access with Amazon Bedrock AgentCore"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "LLM gateway",
+          "quote": "route model traffic through a central large language model (LLM) gateway"
+        }
+      ],
+      "headline": "Amazon Bedrock AgentCore adds governed model access for unattended coding agents",
+      "takeaway": "AgentCore gateway inference targets let coding agents running in CI pipelines or autonomous factories reach models through an enterprise LLM gateway that authenticates against the corporate identity provider. This gives ops teams central cost control, access control and auditing.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3a38e34afeeeded7",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-29T16:05:00+00:00",
+      "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "funding",
+        "chips"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Nvidia has invested in more than 100 AI startups",
+      "takeaway": "TechCrunch lists Nvidia's largest startup bets since 2023, spanning AI labs to robotics, showing how it uses its growing fortunes to shape the ecosystem.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f138d1215c37a431",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published": "2026-12-29T15:45:00+00:00",
+      "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "funding"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Investors expect cheaper AI use but pricier AI building in 2027",
+      "takeaway": "AI investors and founders predict cheaper intelligence, infrastructure consolidation and pressure on frontier labs' pricing power. They expect this to change how AI companies compete and where investors put money.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ccba761a2ad2f800",
+      "group": "lab-blogs",
+      "source": "google-ai",
+      "source_name": "Google AI",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "published": "2026-12-29T15:00:00+00:00",
+      "excerpt": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Gemini 4",
+          "quote": "including Gemini 4, Gemini Omni, Pixel 11"
+        },
+        {
+          "name": "Gemini Omni",
+          "quote": "including Gemini 4, Gemini Omni, Pixel 11"
+        },
+        {
+          "name": "Pixel 11",
+          "quote": "including Gemini 4, Gemini Omni, Pixel 11"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2e0a7eb13acbb59d",
+      "group": "lab-blogs",
+      "source": "google-ai",
+      "source_name": "Google AI",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published": "2026-12-29T15:00:00+00:00",
+      "excerpt": "Here are Google’s latest AI updates from December 2026",
+      "coverage": "syndicated",
+      "duplicate_of": "ccba761a2ad2f800",
+      "tags": [
+        "products",
+        "models"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "e5828b63f232bb1d",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "published": "2026-12-29T13:57:14+00:00",
+      "excerpt": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artificial intelligence and machine learning models,\" with the changes effective from September 29th, 2026. Here's the full notification that was emailed out to PlayStation users: We want to let you know that we are updating our user Privacy Policy, e … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "business"
+      ],
+      "products": [
+        {
+          "name": "PlayStation",
+          "quote": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems"
+        }
+      ],
+      "ideas": [],
+      "headline": "Sony may have trained AI on PlayStation user data since September",
+      "takeaway": "Sony's updated privacy policy lets it use personal data from PlayStation accounts to train AI and machine learning models, effective September 29th, 2026. Users were only notified around December 26th, raising consent and transparency concerns.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to the Daily AI Briefing. It's December thirtieth, twenty twenty-six, and today we cover consumer privacy, a retired Pixel feature, governance for coding agents, investor forecasts, and a few stories about robots, chips and a very Hollywood-style demo. We begin with Sony and its AI training policy, then move to Google, Meta, and a run of stories from AWS, TechCrunch and Simon Willison. Let's get into it.\n\nFirst, Sony. The Verge reports that Sony may have been using personal data automatically collected from PlayStation accounts to train its AI systems for the last few months, even though it told users only last week. A notification emailed to PlayStation owners, including Verge editor Tom Warren, says that as of December twenty-sixth, the updated privacy policy allows Sony to use personal information to develop and train artificial intelligence and machine learning models. The detail that matters most is the effective date of September twenty-ninth, twenty twenty-six. That means the policy applies to a period before anyone was told about it. For engineers and technical leaders, this is a useful case study in consent and transparency. Notice that arrives after the fact leaves users little chance to object in time. It also raises practical questions about which data was used, how it was collected, and whether anything can be removed from models that have already been trained. Watch for reactions from regulators, especially in regions with strict data protection rules, and for any clarification from Sony about the scope of the data involved.\n\nNext, Google is removing another AI feature from its Pixel phones. According to an email sent to Pixel users, Camera Coach, which was designed to help people take better photos, will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January thirty-first, twenty twenty-seven. It debuted on the Pixel 10 last year. It is the second AI-powered launch feature from that phone to be pulled, after Daily Hub, which recommended online content and compiled information such as the weather and your calendar events. Google withdrew Daily Hub in September last year, saying it wanted to enhance its performance. In this case, the email makes no mention of why Camera Coach is going. The pattern is worth noticing. Features that headline a launch event may not survive a single product cycle, and anyone building products around similar AI features should plan for retirement from the start. It also hints at how hard it is to turn a clever demo into something people use daily. Watch whether Google offers an explanation, or a replacement that folds the idea into another part of the camera experience.\n\nThird, a story about Meta that comes with very little detail. TechCrunch reports on private remarks from Alexandr Wang, Meta's chief AI officer, which painted a bleaker picture of AI than the company's upbeat public messaging. The excerpt we have is just a single wry line, suggesting that if you think anything is private anymore, you should ask Wang how his day is going. So we cannot say what he said, to whom, or how it became public. What the framing does suggest is a gap between how Meta talks about AI in public and how its own leadership may view the technology internally. That gap matters to technical leaders, because public roadmaps and executive optimism are often what customers and partners plan around. It is also a reminder that candid conversations at senior levels can travel further than intended. Treat this as a signal to watch rather than a settled account, and look for fuller reporting that shows exactly what was said and whether Meta responds.\n\nOn the enterprise side, AWS has published a post on how coding agents get governed access to models. Coding agents no longer run only on a developer's laptop. They also run unattended in remote environments, such as autonomous agentic software factories, continuous integration pipelines, or in response to a ticket or a failing test. The post covers Amazon Bedrock AgentCore gateway inference targets, which let those agents reach models through a central large language model gateway. Large enterprises often route model traffic this way, authenticating every caller against the corporate identity provider. That gives operations teams one place to observe and control usage, including cost control, access control and auditing. A key point is that an unattended agent needs its own machine identity, separate from the identity of any human who might invoke it. Imagine a pipeline that applies the fix from a newly published security advisory, or a workflow that processes incoming data records, with nobody watching. The post is a companion to an earlier one on hosting coding agents on AgentCore, which covered where they run safely. If you are scaling agents in CI, identity and central control are the pieces to design early.\n\nNow to forecasting. TechCrunch reports that AI investors and founders expect cheaper intelligence, infrastructure consolidation, and pressure on the pricing power of frontier labs in twenty twenty-seven. In their view, those shifts will reshape how AI companies compete and where investors place their next bets. Put simply, using AI gets cheaper, which benefits buyers and application builders, while building it, with the infrastructure and capital that requires, stays expensive and concentrates among fewer players. The excerpt is short, so the specifics are limited, but the direction is clear enough for technical leaders. If model prices fall and the labs that sell them face pricing pressure, then long-term contracts and deep vendor lock-in deserve a second look. Consolidation in infrastructure could also change which suppliers are available, and on what terms. It is worth remembering that these are predictions from people with money at stake. They may be right, but treat them as informed opinion rather than settled fact, and test them against your own usage and spending.\n\nStaying with TechCrunch, XPeng founder and chief executive He Xiaopeng told the publication that he expects the company's humanoid robotics business to generate more profit than its automotive business within three to four years. That is a bold claim for a company best known for cars, and it signals how seriously some automakers are treating humanoid robots as a possible second core business. It is a forecast from the person running the company, so it deserves some skepticism, and a timeline of three to four years is long enough to shift. Still, it shows how a carmaker might see its experience with complex hardware, supply chains and manufacturing carrying over to robotics. For engineers, the interesting question is whether robots can reach the volume and margins that cars have. Watch for product launches, pricing, and any early customer deployments that would give the projection some evidence behind it, as well as how XPeng splits its investment between the two businesses.\n\nAnother TechCrunch item looks at Nvidia, which has used its ballooning fortunes to invest in more than one hundred AI startups over the last few years. The piece lists the semiconductor giant's largest investments since twenty twenty-three, ranging from AI labs to robotics companies. The takeaway is that Nvidia is not only selling the hardware the industry runs on, but also helping shape who gets to build on it. For anyone choosing platforms or partners, that web of investments is worth understanding. Capital from a supplier can influence which startups grow fastest, which ones gain access to scarce compute, and which technical approaches attract attention. It also means some of your vendors and some of Nvidia's customers may be financially tied together in ways that are not obvious from a product page. When you evaluate a startup's roadmap or its dependence on one hardware provider, it is reasonable to check whether Nvidia appears on its list of backers.\n\nBack to AWS for a post on a familiar engineering problem. Forward-deployed AI engineering embeds engineers and AI agents directly with customers to ship production systems in days. The appeal is that knowledge compounds across teams, so each engagement should make the next one faster. In practice, when engineers rotate off, most of what they learned leaves with them. The next team rebuilds a frontend, authentication, an API layer, an agent runtime, memory, observability, and a security review before writing a single line of business logic. AWS says the reason is not that reusable starting points don't exist, but that people can't find them, verify they were security-reviewed, or confirm they fit the use case. AI coding agents don't help, because they generate code without security review or cross-project consistency. AWS points to an earlier catalog of twenty-three open source building blocks that helped companies like DoorDash and Ricoh compress delivery timelines from months to weeks. This post lays out the architecture, the services chosen and the lessons learned, so you can build a reuse layer for your own teams.\n\nLast, a lighter one. Simon Willison describes using OpenAI's Skydive to voice control Bambu Studio on his Mac. He described a simple three-D object out loud, and the tool modelled it and sent it to the printer. He calls it the most Tony Stark Jarvis experience he has ever had. It is a short note, but it shows something worth paying attention to: a voice-driven agent operating ordinary desktop software and producing a physical result, without custom integration built for that one application. For engineers, the open questions are reliability and oversight, since a mistaken command ends with real plastic and real machine time rather than just a bad chat reply.\n\nThat's the briefing for today. Thanks for listening, and we'll be back tomorrow."
+}
