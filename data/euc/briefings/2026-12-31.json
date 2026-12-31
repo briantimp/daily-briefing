@@ -1,0 +1,675 @@
+{
+  "edition": "euc",
+  "date": "2026-12-31",
+  "title": "Quiet year-end: Vim flaw, Teams roundup, Windows time",
+  "tldr": "A slow end-of-year day with few actionable items. The main threads are a new Vim command-execution flaw affecting Linux and macOS, research showing weak timekeeping in Windows and other platforms, and the Teams Q4 feature roundup. AI in Office and Intune admin tooling round out the commentary.",
+  "generated_at": "2026-12-31T12:59:22+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "4174d8b6ac545d5f",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "published": "2026-12-31T08:15:23+00:00",
+      "excerpt": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Vim",
+          "quote": "terminal-based Vim text editor for Linux and other Unix-like systems"
+        }
+      ],
+      "ideas": [],
+      "headline": "New Vim flaw allows command execution when opening crafted files",
+      "takeaway": "A vulnerability in the Vim editor on Linux and other Unix-like systems, including macOS, lets attackers run OS commands when a user opens a specially crafted text file. Check for fixed versions and update on affected developer and admin machines.",
+      "position": 1,
+      "action": "patch",
+      "due": ""
+    },
+    {
+      "id": "5ec003ed5055e151",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Microsoft Windows woefully behind the times at keeping time",
+      "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+      "published": "2026-12-31T11:33:00+00:00",
+      "excerpt": "Does anybody really know what time it is? Not Microsoft Windows, apparently. In a new paper from the Proceedings of the ACM on Networking, eight European researchers examined how Microsoft, Apple, Google, Ubuntu, Amazon Web Services, Cloudflare and Meta maintain time on behalf of their users. Microsoft, Apple, and Google alone are the official timekeepers for at least 6.6 billion active devices, yet all have deficiencies in timekeeping, the researchers note. Windows admin lore has long included references about the dangers of falsetickers , or inaccurate NTP times coming from Windows upstream servers. Now they have some science to confirm their suspicions. “These problems are easy to fix,” the boffins collectively wrote. Timely work The internet runs on precise time, for financial transactions, data caches, network routing and, well, pretty much everything else. In July, Australian telecom giant Telstra suffered a 12-hour mobile outage, including emergency calls, when a single NTP server in its network set its clock back to 2006. The change propagated downstream, causing multiple servers to reject certificates. France’s International Bureau of Weights and Measures (BIPM) maintains ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Windows",
+          "quote": "Microsoft Windows woefully behind the times at keeping time"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "NTP time synchronization",
+          "quote": "inaccurate NTP times coming from Windows upstream servers"
+        }
+      ],
+      "headline": "Research finds Windows timekeeping deficient, confirming NTP falseticker concerns",
+      "takeaway": "An ACM Networking paper examined how Microsoft, Apple, Google and others maintain time and found deficiencies in all, including Windows. The authors say the problems are easy to fix; admins should review their NTP configuration and upstream sources.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2a8f74febf8fa31b",
+      "group": "news",
+      "source": "msendpointmgr",
+      "source_name": "MSEndpointMgr",
+      "title": "Intune and MCP, Part 2: What can an AI agent read and change?",
+      "url": "https://msendpointmgr.com/2026/12/30/intune-and-mcp-part-2-what-can-an-ai-agent-read-and-change/",
+      "published": "2026-12-30T17:48:05+00:00",
+      "excerpt": "In part one I looked at where John’s device data goes when he asks an AI assistant about Intune. I also said I’m OK with letting an agent read, but I’m not ready to let it write (it can’t in Intune, but it can in Entra), and a few of you had opinions about that (thank you!). So this time I want to know what it can do once it’s connected, and who gets to stop it. If you’re joining us here, we’re connecting the GitHub Copilot desktop app, not Microsoft 365 Copilot, to Microsoft MCP Server for IT Admins . Some of the answers came from Luca Spolidoro , who leads the server at Microsoft, on Merill Fernando’s Entra.Chat podcast . It’s well worth an hour of your time! Somebody also pointed out after part one that Microsoft owning GitHub doesn’t mean you get the same protection, and GitHub says the Microsoft DPA doesn’t apply to its online services . It has a data protection agreement of its own, so that’s the one to read. Part 1: Where does my data go? Part 2: What can an AI agent read and change? (you are here) Part 3: Ask Intune a question, with least privilege Part 4: What else can Copilot see? Table of Contents Whose permissions does it use? Which account should John use? Read-only do",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "identity",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Intune",
+          "quote": "Intune and MCP, Part 2"
+        },
+        {
+          "name": "Microsoft MCP Server for IT Admins",
+          "quote": "Microsoft MCP Server for IT Admins"
+        },
+        {
+          "name": "GitHub Copilot",
+          "quote": "connecting the GitHub Copilot desktop app"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Model Context Protocol",
+          "quote": "Intune and MCP, Part 2: What can an AI agent read and change?"
+        }
+      ],
+      "headline": "Intune and MCP part 2: what an AI agent can read and change",
+      "takeaway": "The series examines what an AI assistant can do once connected to the Microsoft MCP Server for IT Admins. The author notes it can read but not write in Intune, while it can write in Entra, and raises data protection questions around GitHub Copilot.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "bb904b27a06bc629",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft support activated a genuine Windows 11 Pro copy with a piracy script, a user alleges",
+      "url": "https://www.windowslatest.com/2026/12/31/microsoft-support-activated-a-genuine-windows-11-pro-copy-with-a-piracy-script-a-user-alleges/",
+      "published": "2026-12-30T19:09:41+00:00",
+      "excerpt": "A Windows 11 Pro user couldn’t reactivate their genuine copy of Windows after a BIOS update, so they contacted Microsoft Support, who literally used a Windows activation script from GitHub. The technician couldn’t fix the issue over chat, so the user granted them remote access, which is often requested by Microsoft support. After a few more checks, the technician reportedly opened PowerShell and ran a command that included a web address. “Windows was activated, but after checking that URL I discovered that it’s an activation crack published by Massgrave group,” Reddit user u/Chrysis_Manspider wrote on December 28. The user says they’ve since raised a complaint with Microsoft. The user’s complaint about Microsoft Support. The user was referring to Microsoft Activation Scripts (MAS) by the Massgrave group. As the user also mentioned , this command tells PowerShell to download and run what the website sends back. And interestingly, this exact command has appeared in a year-old video from another Windows user. Microsoft publicly said this would be against its policy in 2023 While we couldn’t independently verify what happened in the user’s case, their post does link to a very similar i",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 Pro",
+          "quote": "A Windows 11 Pro user couldn't reactivate their genuine copy of Windows"
+        },
+        {
+          "name": "Microsoft Activation Scripts",
+          "quote": "Microsoft Activation Scripts (MAS) by the Massgrave group"
+        }
+      ],
+      "ideas": [],
+      "headline": "User alleges Microsoft support used a piracy activation script on Windows 11",
+      "takeaway": "A Reddit user says a support technician with remote access ran a Massgrave activation script from a URL to reactivate Windows after a BIOS update. This is an unverified allegation, but it is a reminder to scrutinise remote support sessions and activation issues after firmware changes.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "30293122e17b27cc",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft’s Office boss calls AI-native rivals “toys” as Claude and ChatGPT come for Word and Excel, and says Office apps “don’t go anywhere”",
+      "url": "https://www.windowslatest.com/2026/12/31/microsofts-office-boss-calls-ai-native-rivals-toys-as-claude-and-chatgpt-come-for-word-and-excel-and-says-office-apps-dont-go-anywhere/",
+      "published": "2026-12-30T23:15:19+00:00",
+      "excerpt": "I know you’ve been hearing that AI will kill Word, Excel, and PowerPoint, but the person who leads them at Microsoft says otherwise. Sumit Chauhan , who runs the Office Product Group, told GeekWire’s Mary Jo Foley that there’s no plan to phase out the apps, even with Claude Sheets, ChatGPT Pages, and Amazon’s Quick Docs trying to take their job. Her team is adding AI to Office, and Office to AI. I completely agree with her on Excel. I mean, it’s a terrible joke that the entire world’s finances rest on Excel sheets. We can’t give that control away to AI, yet. But “toys”, I must say, is a brave word from a company that pays one of those toymakers to help with your PowerPoint slides. Claude and ChatGPT are building AI-native rivals to Office apps. Image: Windows Latest Microsoft’s Office boss says rivals bring work into AI, while Microsoft brings AI into work Chauhan said this in the GeekWire interview for all the new AI-native productivity tools, and she thinks they have it backwards. “The competition is trying to bring work into AI and we are singularly focused on bringing AI into work.” I read it twice, and yes, it’s a good line. In case you haven’t played with the toys yet, Claude",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Office",
+          "quote": "Office apps \"don't go anywhere\""
+        },
+        {
+          "name": "Claude Sheets",
+          "quote": "Claude Sheets, ChatGPT Pages, and Amazon's Quick Docs"
+        },
+        {
+          "name": "ChatGPT Pages",
+          "quote": "ChatGPT Pages"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft Office chief says Office apps stay despite AI-native rivals",
+      "takeaway": "Sumit Chauhan said there is no plan to phase out Word, Excel or PowerPoint, and that Microsoft is adding AI to Office and Office to AI. It signals continued investment in Office apps amid competition from Claude and ChatGPT.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cf9fb772f4938cff",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“I’ll frankly admit the product was not great”: A top Microsoft exec says Copilot in Excel struggled at first, as businesses paid $30 a month for it",
+      "url": "https://www.windowslatest.com/2026/12/31/ill-frankly-admit-the-product-was-not-great-a-top-microsoft-exec-says-copilot-in-excel-struggled-at-first-as-businesses-paid-30-a-month-for-it/",
+      "published": "2026-12-31T12:45:13+00:00",
+      "excerpt": "If you tried Copilot in Excel in its early days and gave up on it, the person who runs Excel at Microsoft won’t argue with you. Sumit Chauhan , the Office boss who called Microsoft’s AI rivals “toys” last week, told podcaster Aakash Gupta that the AI models of the time couldn’t do the work she wanted Copilot to do. I respect her for saying it out loud. But businesses were paying $30 a month per person for Microsoft 365 Copilot back then, and I don’t remember seeing “not great” in the advertisements. Microsoft’s Office boss blames early AI models for Copilot’s bad start in Excel “When we first rolled it out, I’ll frankly admit the product was not great.” Agent Mode in Excel. Image: Microsoft Don’t mistake Chauhan for a typical boss who doesn’t know the technical side of what they’re managing. She started out at Microsoft as a Principal Software Developer and wrote some of Excel’s PivotTable features herself, so she knows a bad spreadsheet tool when she sees one. Her plan in 2023 was for AI to “completely do what humans can do in these apps,” but the first chat models “were not capable of performing those kind of deep reasoning tasks.” Copilot could talk about your spreadsheet all da",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365 Copilot",
+          "quote": "businesses were paying $30 a month per person for Microsoft 365 Copilot"
+        },
+        {
+          "name": "Copilot in Excel",
+          "quote": "Copilot in Excel struggled at first"
+        },
+        {
+          "name": "Agent Mode in Excel",
+          "quote": "Agent Mode in Excel"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft exec admits early Copilot in Excel was 'not great'",
+      "takeaway": "The head of Excel attributed the weak start to the AI models of the time. Relevant for admins re-evaluating Copilot in Excel, including Agent Mode, for a $30-per-user-per-month licence.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4405bbd180906e97",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“If you could improve only one thing, what would you pick?” Microsoft asks Windows 11 users, after bringing back the movable taskbar",
+      "url": "https://www.windowslatest.com/2026/12/31/if-you-could-improve-only-one-thing-what-would-you-pick-microsoft-asks-windows-11-users-after-bringing-back-the-movable-taskbar/",
+      "published": "2026-12-31T00:00:24+00:00",
+      "excerpt": "What’s the one thing you’d like Microsoft to change on Windows 11? Is it the Start menu, taskbar, inbox apps, Settings, performance, or something else? Microsoft says it’d like to know how Windows 11 should improve in the new year and is now reaching out to users via Feedback Hub. I am not sure how many of you open Feedback Hub, but I do it occasionally on my production PC and almost every day on PCs in the Windows Insider Program . I noticed a new quest in Feedback Hub, and even Microsoft says, “This is a bit of an unusual quest.” “Based on your feedback, we’ve been making many improvements to Windows – from performance and reliability improvements, to more taskbar and Start menu customization, to a quieter widgets experience, and enhanced search, and more. What would you like to see next?” Microsoft asks. If you’ve ever tried one of the quests in Feedback Hub , you’ll know that Microsoft usually gives you a series of steps to test a feature. This time, Microsoft just wants you think about how you use Windows for a moment, and share something you’d like to see next. “Take a moment to think about your day to day use of Windows.” “Rather than a series of steps, instead just think ab",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "What's the one thing you'd like Microsoft to change on Windows 11?"
+        },
+        {
+          "name": "Feedback Hub",
+          "quote": "reaching out to users via Feedback Hub"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft asks Windows 11 users for top improvement via Feedback Hub",
+      "takeaway": "A new Feedback Hub quest asks what Windows 11 should improve next, after recent taskbar and Start menu customisation work. Admins can feed back on priorities.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "0bcd475556fadd71",
+      "group": "microsoft",
+      "source": "teams-blog",
+      "source_name": "Microsoft Teams Blog",
+      "title": "What's New in Microsoft Teams | October - December 2026",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
+      "published": "2026-12-30T18:38:12+00:00",
+      "excerpt": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a transcript, bring bilingual meetings together with consecutive interpretation, and bring agents into chats, channels, and meetings as digital teammates. Facilitator now takes notes from your phone and in Teams Rooms, and private side chats and channel meetings make meetings easier to run. Teams Phone joins in too, with intelligent call delegation, voice agents (including certified third-party options), and a Queues app that now works on mobile. Everyday collaboration is simpler, with message reminders, finer channel notification controls, a single view of activity across your other accounts and organizations, and file uploads that run in the background so you can keep working. Event teams get a private chat, OneDrive video sharing, an NDI Switchboard, and reactions and raised hands for up to 100,000 attendees. Developers and makers get new ways to build agents and make their responses more useful, and Workflows can ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "teams",
+        "copilot",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Teams",
+          "quote": "What's New in Microsoft Teams | October - December 2026"
+        },
+        {
+          "name": "Teams Phone",
+          "quote": "Teams Phone joins in too"
+        },
+        {
+          "name": "Facilitator",
+          "quote": "Facilitator now takes notes from your phone and in Teams Rooms"
+        },
+        {
+          "name": "Microsoft Teams Rooms",
+          "quote": "in Teams Rooms"
+        }
+      ],
+      "ideas": [],
+      "headline": "Teams October–December 2026 roundup: agents, Facilitator, Teams Phone updates",
+      "takeaway": "Microsoft summarises the quarter's Teams changes, including agents as teammates in chats and meetings, Facilitator notes on mobile and in Teams Rooms, and Teams Phone call delegation and voice agents. Useful for planning adoption and updating training and policy.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "cf9fb772f4938cff",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“I’ll frankly admit the product was not great”: A top Microsoft exec says Copilot in Excel struggled at first, as businesses paid $30 a month for it",
+      "url": "https://www.windowslatest.com/2026/12/31/ill-frankly-admit-the-product-was-not-great-a-top-microsoft-exec-says-copilot-in-excel-struggled-at-first-as-businesses-paid-30-a-month-for-it/",
+      "published": "2026-12-31T12:45:13+00:00",
+      "excerpt": "If you tried Copilot in Excel in its early days and gave up on it, the person who runs Excel at Microsoft won’t argue with you. Sumit Chauhan , the Office boss who called Microsoft’s AI rivals “toys” last week, told podcaster Aakash Gupta that the AI models of the time couldn’t do the work she wanted Copilot to do. I respect her for saying it out loud. But businesses were paying $30 a month per person for Microsoft 365 Copilot back then, and I don’t remember seeing “not great” in the advertisements. Microsoft’s Office boss blames early AI models for Copilot’s bad start in Excel “When we first rolled it out, I’ll frankly admit the product was not great.” Agent Mode in Excel. Image: Microsoft Don’t mistake Chauhan for a typical boss who doesn’t know the technical side of what they’re managing. She started out at Microsoft as a Principal Software Developer and wrote some of Excel’s PivotTable features herself, so she knows a bad spreadsheet tool when she sees one. Her plan in 2023 was for AI to “completely do what humans can do in these apps,” but the first chat models “were not capable of performing those kind of deep reasoning tasks.” Copilot could talk about your spreadsheet all da",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot",
+        "microsoft-365",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Microsoft 365 Copilot",
+          "quote": "businesses were paying $30 a month per person for Microsoft 365 Copilot"
+        },
+        {
+          "name": "Copilot in Excel",
+          "quote": "Copilot in Excel struggled at first"
+        },
+        {
+          "name": "Agent Mode in Excel",
+          "quote": "Agent Mode in Excel"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft exec admits early Copilot in Excel was 'not great'",
+      "takeaway": "The head of Excel attributed the weak start to the AI models of the time. Relevant for admins re-evaluating Copilot in Excel, including Agent Mode, for a $30-per-user-per-month licence.",
+      "position": 7,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "99d067d7a5161750",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Defender Fails to Block Malicious Websites on Some iPhones",
+      "url": "https://petri.com/microsoft-defender-malicious-sites-iphones/",
+      "published": "2026-12-31T12:04:05+00:00",
+      "excerpt": "Key Takeaways: Microsoft has confirmed a Defender for Endpoint web protection issue affecting some iPhones running iOS 27 or later. Apple’s Connectivity Assist can allow blocked websites to load, even when Defender reports that access was prevented. Microsoft recommends disabling Connectivity Assist while keeping Defender Web Protection enabled until a permanent fix becomes available. Microsoft has warned that a compatibility issue between Microsoft Defender for Endpoint and Apple’s iOS 27 can allow users to access malicious or organization-blocked websites despite having web protection enabled. This issue affects iPhones running iOS 27 or later and is linked to Apple’s new Connectivity Assist feature. According to the Microsoft 365 Message Center, this problem occurs when both Wi-Fi and cellular data are enabled alongside Defender Web Protection and Connectivity Assist. Under these conditions, websites blocked by an organization’s security policies may still open in the browser, even when Microsoft Defender reports that access has been blocked. Apple’s Connectivity Assist causes web protection bypass Connectivity Assist is designed to maintain internet access by automatically swit",
+      "coverage": "repeat",
+      "duplicate_of": "7e17d8fdb8fd5d64",
+      "tags": [
+        "security",
+        "apple"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Defender for Endpoint",
+          "quote": "Defender for Endpoint web protection issue affecting some iPhones"
+        },
+        {
+          "name": "iOS 27",
+          "quote": "iPhones running iOS 27 or later"
+        },
+        {
+          "name": "Apple Connectivity Assist",
+          "quote": "Apple's Connectivity Assist can allow blocked websites to load"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5ec003ed5055e151",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Microsoft Windows woefully behind the times at keeping time",
+      "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+      "published": "2026-12-31T11:33:00+00:00",
+      "excerpt": "Does anybody really know what time it is? Not Microsoft Windows, apparently. In a new paper from the Proceedings of the ACM on Networking, eight European researchers examined how Microsoft, Apple, Google, Ubuntu, Amazon Web Services, Cloudflare and Meta maintain time on behalf of their users. Microsoft, Apple, and Google alone are the official timekeepers for at least 6.6 billion active devices, yet all have deficiencies in timekeeping, the researchers note. Windows admin lore has long included references about the dangers of falsetickers , or inaccurate NTP times coming from Windows upstream servers. Now they have some science to confirm their suspicions. “These problems are easy to fix,” the boffins collectively wrote. Timely work The internet runs on precise time, for financial transactions, data caches, network routing and, well, pretty much everything else. In July, Australian telecom giant Telstra suffered a 12-hour mobile outage, including emergency calls, when a single NTP server in its network set its clock back to 2006. The change propagated downstream, causing multiple servers to reject certificates. France’s International Bureau of Weights and Measures (BIPM) maintains ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Windows",
+          "quote": "Microsoft Windows woefully behind the times at keeping time"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "NTP time synchronization",
+          "quote": "inaccurate NTP times coming from Windows upstream servers"
+        }
+      ],
+      "headline": "Research finds Windows timekeeping deficient, confirming NTP falseticker concerns",
+      "takeaway": "An ACM Networking paper examined how Microsoft, Apple, Google and others maintain time and found deficiencies in all, including Windows. The authors say the problems are easy to fix; admins should review their NTP configuration and upstream sources.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4174d8b6ac545d5f",
+      "group": "news",
+      "source": "bleeping",
+      "source_name": "BleepingComputer",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "published": "2026-12-31T08:15:23+00:00",
+      "excerpt": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [
+        {
+          "name": "Vim",
+          "quote": "terminal-based Vim text editor for Linux and other Unix-like systems"
+        }
+      ],
+      "ideas": [],
+      "headline": "New Vim flaw allows command execution when opening crafted files",
+      "takeaway": "A vulnerability in the Vim editor on Linux and other Unix-like systems, including macOS, lets attackers run OS commands when a user opens a specially crafted text file. Check for fixed versions and update on affected developer and admin machines.",
+      "position": 1,
+      "action": "patch",
+      "due": ""
+    },
+    {
+      "id": "4405bbd180906e97",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“If you could improve only one thing, what would you pick?” Microsoft asks Windows 11 users, after bringing back the movable taskbar",
+      "url": "https://www.windowslatest.com/2026/12/31/if-you-could-improve-only-one-thing-what-would-you-pick-microsoft-asks-windows-11-users-after-bringing-back-the-movable-taskbar/",
+      "published": "2026-12-31T00:00:24+00:00",
+      "excerpt": "What’s the one thing you’d like Microsoft to change on Windows 11? Is it the Start menu, taskbar, inbox apps, Settings, performance, or something else? Microsoft says it’d like to know how Windows 11 should improve in the new year and is now reaching out to users via Feedback Hub. I am not sure how many of you open Feedback Hub, but I do it occasionally on my production PC and almost every day on PCs in the Windows Insider Program . I noticed a new quest in Feedback Hub, and even Microsoft says, “This is a bit of an unusual quest.” “Based on your feedback, we’ve been making many improvements to Windows – from performance and reliability improvements, to more taskbar and Start menu customization, to a quieter widgets experience, and enhanced search, and more. What would you like to see next?” Microsoft asks. If you’ve ever tried one of the quests in Feedback Hub , you’ll know that Microsoft usually gives you a series of steps to test a feature. This time, Microsoft just wants you think about how you use Windows for a moment, and share something you’d like to see next. “Take a moment to think about your day to day use of Windows.” “Rather than a series of steps, instead just think ab",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "What's the one thing you'd like Microsoft to change on Windows 11?"
+        },
+        {
+          "name": "Feedback Hub",
+          "quote": "reaching out to users via Feedback Hub"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft asks Windows 11 users for top improvement via Feedback Hub",
+      "takeaway": "A new Feedback Hub quest asks what Windows 11 should improve next, after recent taskbar and Start menu customisation work. Admins can feed back on priorities.",
+      "position": 8,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "30293122e17b27cc",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft’s Office boss calls AI-native rivals “toys” as Claude and ChatGPT come for Word and Excel, and says Office apps “don’t go anywhere”",
+      "url": "https://www.windowslatest.com/2026/12/31/microsofts-office-boss-calls-ai-native-rivals-toys-as-claude-and-chatgpt-come-for-word-and-excel-and-says-office-apps-dont-go-anywhere/",
+      "published": "2026-12-30T23:15:19+00:00",
+      "excerpt": "I know you’ve been hearing that AI will kill Word, Excel, and PowerPoint, but the person who leads them at Microsoft says otherwise. Sumit Chauhan , who runs the Office Product Group, told GeekWire’s Mary Jo Foley that there’s no plan to phase out the apps, even with Claude Sheets, ChatGPT Pages, and Amazon’s Quick Docs trying to take their job. Her team is adding AI to Office, and Office to AI. I completely agree with her on Excel. I mean, it’s a terrible joke that the entire world’s finances rest on Excel sheets. We can’t give that control away to AI, yet. But “toys”, I must say, is a brave word from a company that pays one of those toymakers to help with your PowerPoint slides. Claude and ChatGPT are building AI-native rivals to Office apps. Image: Windows Latest Microsoft’s Office boss says rivals bring work into AI, while Microsoft brings AI into work Chauhan said this in the GeekWire interview for all the new AI-native productivity tools, and she thinks they have it backwards. “The competition is trying to bring work into AI and we are singularly focused on bringing AI into work.” I read it twice, and yes, it’s a good line. In case you haven’t played with the toys yet, Claude",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Office",
+          "quote": "Office apps \"don't go anywhere\""
+        },
+        {
+          "name": "Claude Sheets",
+          "quote": "Claude Sheets, ChatGPT Pages, and Amazon's Quick Docs"
+        },
+        {
+          "name": "ChatGPT Pages",
+          "quote": "ChatGPT Pages"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft Office chief says Office apps stay despite AI-native rivals",
+      "takeaway": "Sumit Chauhan said there is no plan to phase out Word, Excel or PowerPoint, and that Microsoft is adding AI to Office and Office to AI. It signals continued investment in Office apps amid competition from Claude and ChatGPT.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "bb904b27a06bc629",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft support activated a genuine Windows 11 Pro copy with a piracy script, a user alleges",
+      "url": "https://www.windowslatest.com/2026/12/31/microsoft-support-activated-a-genuine-windows-11-pro-copy-with-a-piracy-script-a-user-alleges/",
+      "published": "2026-12-30T19:09:41+00:00",
+      "excerpt": "A Windows 11 Pro user couldn’t reactivate their genuine copy of Windows after a BIOS update, so they contacted Microsoft Support, who literally used a Windows activation script from GitHub. The technician couldn’t fix the issue over chat, so the user granted them remote access, which is often requested by Microsoft support. After a few more checks, the technician reportedly opened PowerShell and ran a command that included a web address. “Windows was activated, but after checking that URL I discovered that it’s an activation crack published by Massgrave group,” Reddit user u/Chrysis_Manspider wrote on December 28. The user says they’ve since raised a complaint with Microsoft. The user’s complaint about Microsoft Support. The user was referring to Microsoft Activation Scripts (MAS) by the Massgrave group. As the user also mentioned , this command tells PowerShell to download and run what the website sends back. And interestingly, this exact command has appeared in a year-old video from another Windows user. Microsoft publicly said this would be against its policy in 2023 While we couldn’t independently verify what happened in the user’s case, their post does link to a very similar i",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "licensing"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 Pro",
+          "quote": "A Windows 11 Pro user couldn't reactivate their genuine copy of Windows"
+        },
+        {
+          "name": "Microsoft Activation Scripts",
+          "quote": "Microsoft Activation Scripts (MAS) by the Massgrave group"
+        }
+      ],
+      "ideas": [],
+      "headline": "User alleges Microsoft support used a piracy activation script on Windows 11",
+      "takeaway": "A Reddit user says a support technician with remote access ran a Massgrave activation script from a URL to reactivate Windows after a BIOS update. This is an unverified allegation, but it is a reminder to scrutinise remote support sessions and activation issues after firmware changes.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "0bcd475556fadd71",
+      "group": "microsoft",
+      "source": "teams-blog",
+      "source_name": "Microsoft Teams Blog",
+      "title": "What's New in Microsoft Teams | October - December 2026",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650",
+      "published": "2026-12-30T18:38:12+00:00",
+      "excerpt": "Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile, get AI-generated meeting recaps without saving a transcript, bring bilingual meetings together with consecutive interpretation, and bring agents into chats, channels, and meetings as digital teammates. Facilitator now takes notes from your phone and in Teams Rooms, and private side chats and channel meetings make meetings easier to run. Teams Phone joins in too, with intelligent call delegation, voice agents (including certified third-party options), and a Queues app that now works on mobile. Everyday collaboration is simpler, with message reminders, finer channel notification controls, a single view of activity across your other accounts and organizations, and file uploads that run in the background so you can keep working. Event teams get a private chat, OneDrive video sharing, an NDI Switchboard, and reactions and raised hands for up to 100,000 attendees. Developers and makers get new ways to build agents and make their responses more useful, and Workflows can ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "teams",
+        "copilot",
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Teams",
+          "quote": "What's New in Microsoft Teams | October - December 2026"
+        },
+        {
+          "name": "Teams Phone",
+          "quote": "Teams Phone joins in too"
+        },
+        {
+          "name": "Facilitator",
+          "quote": "Facilitator now takes notes from your phone and in Teams Rooms"
+        },
+        {
+          "name": "Microsoft Teams Rooms",
+          "quote": "in Teams Rooms"
+        }
+      ],
+      "ideas": [],
+      "headline": "Teams October–December 2026 roundup: agents, Facilitator, Teams Phone updates",
+      "takeaway": "Microsoft summarises the quarter's Teams changes, including agents as teammates in chats and meetings, Facilitator notes on mobile and in Teams Rooms, and Teams Phone call delegation and voice agents. Useful for planning adoption and updating training and policy.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2a8f74febf8fa31b",
+      "group": "news",
+      "source": "msendpointmgr",
+      "source_name": "MSEndpointMgr",
+      "title": "Intune and MCP, Part 2: What can an AI agent read and change?",
+      "url": "https://msendpointmgr.com/2026/12/30/intune-and-mcp-part-2-what-can-an-ai-agent-read-and-change/",
+      "published": "2026-12-30T17:48:05+00:00",
+      "excerpt": "In part one I looked at where John’s device data goes when he asks an AI assistant about Intune. I also said I’m OK with letting an agent read, but I’m not ready to let it write (it can’t in Intune, but it can in Entra), and a few of you had opinions about that (thank you!). So this time I want to know what it can do once it’s connected, and who gets to stop it. If you’re joining us here, we’re connecting the GitHub Copilot desktop app, not Microsoft 365 Copilot, to Microsoft MCP Server for IT Admins . Some of the answers came from Luca Spolidoro , who leads the server at Microsoft, on Merill Fernando’s Entra.Chat podcast . It’s well worth an hour of your time! Somebody also pointed out after part one that Microsoft owning GitHub doesn’t mean you get the same protection, and GitHub says the Microsoft DPA doesn’t apply to its online services . It has a data protection agreement of its own, so that’s the one to read. Part 1: Where does my data go? Part 2: What can an AI agent read and change? (you are here) Part 3: Ask Intune a question, with least privilege Part 4: What else can Copilot see? Table of Contents Whose permissions does it use? Which account should John use? Read-only do",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "intune",
+        "identity",
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Intune",
+          "quote": "Intune and MCP, Part 2"
+        },
+        {
+          "name": "Microsoft MCP Server for IT Admins",
+          "quote": "Microsoft MCP Server for IT Admins"
+        },
+        {
+          "name": "GitHub Copilot",
+          "quote": "connecting the GitHub Copilot desktop app"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Model Context Protocol",
+          "quote": "Intune and MCP, Part 2: What can an AI agent read and change?"
+        }
+      ],
+      "headline": "Intune and MCP part 2: what an AI agent can read and change",
+      "takeaway": "The series examines what an AI assistant can do once connected to the Microsoft MCP Server for IT Admins. The author notes it can read but not write in Intune, while it can write in Entra, and raises data protection questions around GitHub Copilot.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "830abf1bad7c5e09",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Microsoft Fabric Migration: How to Avoid Common Mistakes",
+      "url": "https://petri.com/microsoft-fabric-migration-how-to-avoid-common-mistakes/",
+      "published": "2026-12-30T17:24:06+00:00",
+      "excerpt": "Your company’s data is scattered everywhere. In every possible tool you can think of. Some are in an Oracle database, some in cloud storage, while the remaining 33% of data is in business applications. Now your CTO decides, “Let’s plan a Microsoft Fabric Migration” because a competitor just announced ‘big benefits’ from the same. But even after the migration, data is disorganized and security teams are now handling data leakage issues. Again! One step you definitely missed here: No, not the vendor. But your understanding of ‘how exactly to do a Microsoft Fabric Migration and what the implementation steps are’. This guide helps you understand the exact migration process and how to implement it so that your company gets the most out of Microsoft Fabric . The article explains: why the migration is necessary for businesses that have ‘siloed data’ problems and focuses on its ‘big impact’ part – practical guidance on implementing Microsoft Fabric to manage data wisely, secure information following rules, and integrate it properly with your current systems for high performance. Why Microsoft Fabric migrations go wrong A lot depends on how you plan your Microsoft Fabric migration and how y",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Fabric",
+          "quote": "Microsoft Fabric Migration: How to Avoid Common Mistakes"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "c4ad868484acee20",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“Go back to Win32”: An ex-Microsoft exec says C# “really killed” Windows app development, and in the age of AI coding agents, the old API can do it all",
+      "url": "https://www.windowslatest.com/2026/12/30/go-back-to-win32-an-ex-microsoft-exec-says-c-really-killed-windows-app-development-and-in-the-age-of-ai-coding-agents-the-old-api-can-do-it-all/",
+      "published": "2026-12-30T15:36:30+00:00",
+      "excerpt": "David Sobeski , a former Microsoft general manager who worked on Windows, Internet Explorer, and Visual Basic, thinks the company went the wrong direction when it moved away from Win32 , the 1990s foundation that Windows still uses. He says it can do everything a “modern” app can. He posted his opinions after seeing our report on Windows 11’s AI-built Photos app , which Microsoft acted as if they made huge strides in, but is mostly a web app. I love WinUI, so my first instinct was to disagree with him. Then I literally spent 3 hours researching every framework Microsoft has asked developers to use since the 90s, and my brain hurts trying to remember everything. I write about Windows every day! If I can’t keep track, what chance does a 22-year-old developer have? I understand AI exists, but one should know which framework to choose. No wonder they open a web project and call it a day. Windows 11’s redesigned Run dialog is built with C#, WinUI 3, and .NET Native AOT. Credit: Windows Latest An ex-Microsoft exec blames C# and Microsoft’s developer team for the framework mess Sobeski says DevDiv, the Developer Division that makes Visual Studio, turned into a profitable business and didn",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Win32",
+          "quote": "Go back to Win32"
+        },
+        {
+          "name": "WinUI",
+          "quote": "I love WinUI"
+        },
+        {
+          "name": "Windows 11 Photos app",
+          "quote": "Windows 11's AI-built Photos app"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to the Daily Workplace Briefing. It's the thirty-first of December, twenty twenty-six, the last day of the year, and it's a quiet one for actionable items. We have a new Vim flaw that affects Linux and macOS, research showing weak timekeeping in Windows and other platforms, and the Teams quarterly roundup. Then a run of commentary on AI in Office and on Intune admin tooling rounds out the day.\n\nFirst up, a vulnerability in the terminal-based Vim text editor. It affects Linux and other Unix-like systems, and that includes macOS. According to BleepingComputer, an attacker can execute arbitrary operating system commands when a user opens a specially crafted text file. That matters because Vim is installed on a huge number of developer workstations, jump boxes, servers and admin machines, and people open files in it without much thought. A text file feels harmless, which is exactly why this kind of flaw is attractive. The files might arrive as downloads, attachments, ticket contents, shared archives or repository contents. The practical step is to check which fixed version your distribution or package manager offers, and update the machines where engineers and administrators do their work. Mac fleets deserve a look too, particularly if you manage developer devices with Homebrew or similar tools, because those copies often sit outside normal patch cycles. I'd also inventory where Vim runs on privileged systems, since commands would execute with the rights of whoever opens the file. Until patched, be cautious about opening text files from untrusted sources in an unpatched copy of Vim, and watch for vendor advisories.\n\nNext, Microsoft has published its Teams roundup for October through December. The theme is Teams moving from a place where people and agents talk about work to one where they get work done together. Agents can now join chats, channels and meetings as digital teammates, and developers and makers get new ways to build agents and make their responses more useful. On the meeting side, Facilitator now takes notes from your phone and in Teams Rooms, you can get AI meeting recaps without saving a transcript, and consecutive interpretation supports bilingual meetings. Private side chats and channel meetings make meetings easier to run. Teams Phone gets intelligent call delegation, voice agents including certified third-party options, and a Queues app that now works on mobile. There are smaller quality-of-life changes too: message reminders, finer channel notification controls, a single view of activity across your other accounts and organizations, and file uploads that run in the background. Event teams get a private chat, OneDrive video sharing, an NDI Switchboard, and reactions and raised hands for up to one hundred thousand attendees. For admins, this is mostly a planning document. Review which agent, recap and transcript features need policy decisions, think about how agents as teammates fit your governance and permissions model, and update your training material before users find the features themselves.\n\nThird, a paper in the Proceedings of the ACM on Networking has put some science behind an old piece of Windows admin lore. Eight European researchers examined how Microsoft, Apple, Google, Ubuntu, Amazon Web Services, Cloudflare and Meta keep time on behalf of their users. Microsoft, Apple and Google alone are the official timekeepers for at least six point six billion active devices, and the researchers found deficiencies in all of them, Windows included. Windows admins have long warned about falsetickers, meaning inaccurate NTP times coming from Windows upstream servers, and this work now gives those suspicions some evidence. The encouraging part is that the authors say these problems are easy to fix. The Register adds a sobering example. In July, Australian telecom giant Telstra suffered a twelve-hour mobile outage, including emergency calls, when a single NTP server in its network set its clock back to two thousand six. The change propagated downstream, and multiple servers rejected certificates. The internet runs on precise time, for financial transactions, data caches and network routing. In our world, time drift breaks Kerberos, certificate validation and log correlation. So review your NTP configuration, check which upstream sources your domain controllers and devices actually use, and consider whether more than one trusted source is configured.\n\nFourth, MSEndpointMgr continues its series on Intune and the Microsoft MCP Server for IT Admins. Part two asks what an AI agent can read and change once it's connected, and who gets to stop it. The author is connecting the GitHub Copilot desktop app, not Microsoft 365 Copilot, to the server. In part one the author said they're fine with letting an agent read, but not ready to let it write. In Intune it can't write, though in Entra it can, and readers had opinions about that. Some of the answers came from Luca Spolidoro, who leads the server at Microsoft, on Merill Fernando's Entra dot Chat podcast, which the author calls well worth an hour. One important correction came after part one. Microsoft owning GitHub doesn't mean you get the same protection, and GitHub says the Microsoft data protection agreement doesn't apply to its online services. It has its own agreement, so that's the one to read. The upcoming sections cover whose permissions the agent uses, which account to use, least privilege, and what else Copilot can see. If your team is experimenting with agents against tenant data, the Entra write capability and the contract question are the two things to settle first.\n\nFifth, a Reddit user alleges that Microsoft Support used a piracy activation script. According to Windows Latest, the user couldn't reactivate a genuine copy of Windows 11 Pro after a BIOS update, and the technician couldn't fix it over chat. The user then granted remote access, which Microsoft support often requests. After a few more checks, the technician reportedly opened PowerShell and ran a command that included a web address. The user, posting on December twenty-eighth, says they later discovered the address led to an activation crack from the Massgrave group, known as Microsoft Activation Scripts. That kind of command tells PowerShell to download and run whatever the website sends back. Windows Latest notes that the same command appeared in a year-old video from another user, and that Microsoft said publicly in twenty twenty-three that such use would be against its policy. Windows Latest couldn't independently verify what happened, and the user says they've raised a complaint with Microsoft. So treat it as an allegation. Still, it's a reminder to watch what happens during remote support sessions, to ask what is being run, and to expect activation problems after firmware changes.\n\nSixth, Sumit Chauhan, who runs the Office Product Group, told GeekWire's Mary Jo Foley that there is no plan to phase out Word, Excel or PowerPoint. That's despite AI-native rivals such as Claude Sheets, ChatGPT Pages and Amazon's Quick Docs. Her team is adding AI to Office, and Office to AI. Her line was that the competition is trying to bring work into AI, while Microsoft is singularly focused on bringing AI into work. The Windows Latest writer agrees on Excel, noting that the world's finances resting on spreadsheets is a reason not to hand control to AI yet, though he finds the word toys a brave choice from a company that pays one of those toymakers to help with PowerPoint slides. For admins, the signal is continued investment in the Office apps, so expect more AI features arriving in the apps your users already have.\n\nSeventh, in a podcast with Aakash Gupta, Chauhan also admitted that early Copilot in Excel was, in her words, not great. She blamed the AI models of the time. Her plan in twenty twenty-three was for AI to completely do what humans can do in these apps, but the first chat models weren't capable of that kind of deep reasoning. Windows Latest points out that businesses were paying thirty dollars per person per month for Microsoft 365 Copilot back then. Chauhan isn't a boss detached from the technology; she started as a principal software developer and wrote some of Excel's PivotTable features herself. For admins, the takeaway is practical. If you dropped Copilot in Excel early, Agent Mode may deserve a fresh pilot, measured against that licence cost.\n\nFinally, Microsoft has added a Feedback Hub quest asking what Windows 11 should improve next. Microsoft itself calls it an unusual quest, because there are no test steps. You simply think about your day-to-day use of Windows and share something you'd like to see next. Microsoft points to recent work on performance and reliability, more taskbar and Start menu customization, a quieter widgets experience and enhanced search. It's a cheap way to put admin priorities in front of Microsoft, so consider encouraging your pilot users to respond too.\n\nThat's the briefing for today. Thanks for listening, happy New Year, and see you in twenty twenty-seven."
+}

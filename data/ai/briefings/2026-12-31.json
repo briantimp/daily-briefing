@@ -1,0 +1,477 @@
+{
+  "edition": "ai",
+  "date": "2026-12-31",
+  "title": "Gemini code breach and AI infrastructure strain",
+  "tldr": "The FBI is investigating a cyberattack that let hackers steal code from two recent Gemini models, though what was taken is unconfirmed. AI's physical footprint dominated the infrastructure stories: Meta's Louisiana data center and Nvidia-backed neoclouds facing a rocky 2027. AWS posts covered inference tuning on HyperPod and agent deployments at Senpex and Dropbox.",
+  "generated_at": "2026-12-31T12:58:10+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "3b9e6caa97bb195d",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published": "2026-12-30T14:28:47+00:00",
+      "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Gemini 4 Hydrogen",
+          "quote": "stolen from the Gemini 4 Hydrogen and Carbon models"
+        },
+        {
+          "name": "Gemini 4 Carbon",
+          "quote": "Gemini 4 Hydrogen and Carbon models"
+        }
+      ],
+      "ideas": [],
+      "headline": "FBI investigates hack that stole Google Gemini model code",
+      "takeaway": "Hackers stole code from two recently released Gemini models (Gemini 4 Hydrogen and Carbon), and Google is working with the FBI. The extent of the theft is unconfirmed, and speculation about stolen model weights remains unverified.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d8eddc8fe334ed32",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "published": "2026-12-30T13:00:00+00:00",
+      "excerpt": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry : Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing . … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "chips",
+        "infrastructure",
+        "funding"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "neoclouds",
+          "quote": "Neoclouds, the companies that buy Nvidia chips and rent the compute"
+        }
+      ],
+      "headline": "Nvidia-backed neoclouds face a turbulent 2027 as support may fade",
+      "takeaway": "Neoclouds such as CoreWeave, Crusoe, Lambda and Nebius were built with heavy Nvidia investment and customer support. Nvidia may now pull back, which puts these GPU rental providers at risk and matters for anyone relying on their compute.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9c932e059f4651af",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "published": "2026-12-31T12:00:00+00:00",
+      "excerpt": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations. \"We're very nervous,\" one nearby resident told The Verge in February . \"We can't imagine the changes that are coming.\" They spoke too soon … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Meta's Louisiana AI data center drives local power concerns",
+      "takeaway": "Meta's $27 billion data center was expected to use triple the annual electricity of New Orleans, with Entergy planning three new gas plants. It highlights the energy and electricity-bill costs of AI buildouts.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2e195e492e88a1d2",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "published": "2026-12-30T16:32:47+00:00",
+      "excerpt": "Dropbox, a file sharing and collaboration company serving over 700 million registered users, used AWS Quick to transform the product launch process for its product teams. Content for each launch spanned more than 20 systems, including JIRA, Confluence, Figma, internal wikis, Google Suite, Dropbox Paper, Slack threads, and API documentation. Creating release notes, FAQs, support guides, and training materials from these sources involved hours of collective effort per release. With frequent releases, teams across product, engineering, QA, support, and marketing shared this work. In this post, we show how Dropbox used AWS Quick, an AI companion built for work, to build the Launch Readiness Content Orchestration Platform (LRCOP). LRCOP turns a multi-day manual process into an automated pipeline that generates launch readiness collateral in minutes, ready for editorial review and approval. With AWS Quick Flows, enterprises can build multi-step AI workflows that combine knowledge retrieval with generative content creation. With AWS Quick, business users can make better decisions faster and act on them by unifying AI agents for research, business insights, and automation into a single exp",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "enterprise",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "AWS Quick",
+          "quote": "Dropbox transforms product launch process with AWS Quick"
+        }
+      ],
+      "ideas": [],
+      "headline": "Dropbox uses AWS Quick to automate product launch content",
+      "takeaway": "Dropbox built a pipeline that pulls from more than 20 systems and generates release notes, FAQs and support guides in minutes, replacing a multi-day manual process. Outputs still go through editorial review and approval.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "dcc498817ca75033",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "published": "2026-12-30T23:30:18+00:00",
+      "excerpt": "You can now find the best way to serve a large language model (LLM) on your own HyperPod cluster, measured against your own traffic, with automated deployment and load testing. When you serve LLMs on an Amazon SageMaker HyperPod cluster, you pay for every instance whether or not your serving setup uses its full capacity. Throughput and response speed depend on five settings you choose per model: the serving container, the number of GPUs one model copy spans (tensor parallelism), whether to use speculative decoding, the number of model copies per instance, and the number of requests each copy takes at once. The best combination changes with the model, instance type, traffic shape and serving software version, so teams that tune by hand find it by trial and error: deploy, load test, change one setting, redeploy. Each round of that loop takes time, even for a small model. In our runs with Llama-3.2-3B-Instruct, a new ml.g7.12xlarge node took 12 minutes before it received its first test request, and load testing three configurations on it took another 58 minutes. A team that tunes by hand waits through rounds like these for every setting it changes, and load tests are also error-prone.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Amazon SageMaker HyperPod",
+          "quote": "on your Amazon SageMaker HyperPod clusters"
+        },
+        {
+          "name": "Amazon SageMaker Optimized Generative AI inference recommendations",
+          "quote": "Amazon SageMaker Optimized Generative AI inference recommendations are now available"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "speculative decoding",
+          "quote": "whether to use speculative decoding"
+        },
+        {
+          "name": "tensor parallelism",
+          "quote": "the number of GPUs one model copy spans (tensor parallelism)"
+        }
+      ],
+      "headline": "SageMaker HyperPod adds automated LLM inference recommendations",
+      "takeaway": "HyperPod users can now automatically find the best serving configuration, including container, tensor parallelism, speculative decoding and concurrency, measured against their own traffic. This replaces slow manual deploy-and-load-test tuning loops.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6defddefffc389af",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "published": "2026-12-30T19:26:23+00:00",
+      "excerpt": "Senpex, a last-mile delivery platform operating across the United States and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Its dispatchers now get answers from live operational data in plain language, often in under 60 seconds. Senpex manages hundreds of active drivers and thousands of daily orders. At that scale, knowing which orders are at risk of breaching their service-level agreement (SLA) can decide whether a delivery arrives on time. Before this project, getting that answer meant waiting for a developer to write a database query. Senpex’s dispatch and operations teams had no way to query operational data without SQL knowledge or developer support, and driver performance tracking was manual. In this post, we describe what New Math Data, an AWS Premier Tier Services Partner, built for Senpex: a Model Context Protocol (MCP) server on Amazon Bedrock AgentCore. AgentCore is the platform to build, connect, and optimize agents at scale, with any framework or model. We share the high-level architecture, how Senpex uses each AgentCore capability, and the outcomes Senpex has seen in production. Background Senpex’s business depends on meeting delivery SLAs. De",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "built a logistics MCP server on Amazon Bedrock AgentCore"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Model Context Protocol",
+          "quote": "a Model Context Protocol (MCP) server"
+        }
+      ],
+      "headline": "Senpex builds logistics MCP server on Bedrock AgentCore",
+      "takeaway": "Senpex dispatchers can now query live operational data in plain language, often getting answers in under 60 seconds, without waiting for developers to write SQL. It is a concrete example of an MCP server running on AgentCore.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "9c932e059f4651af",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "published": "2026-12-31T12:00:00+00:00",
+      "excerpt": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations. \"We're very nervous,\" one nearby resident told The Verge in February . \"We can't imagine the changes that are coming.\" They spoke too soon … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "business"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "Meta's Louisiana AI data center drives local power concerns",
+      "takeaway": "Meta's $27 billion data center was expected to use triple the annual electricity of New Orleans, with Entergy planning three new gas plants. It highlights the energy and electricity-bill costs of AI buildouts.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "dcc498817ca75033",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "published": "2026-12-30T23:30:18+00:00",
+      "excerpt": "You can now find the best way to serve a large language model (LLM) on your own HyperPod cluster, measured against your own traffic, with automated deployment and load testing. When you serve LLMs on an Amazon SageMaker HyperPod cluster, you pay for every instance whether or not your serving setup uses its full capacity. Throughput and response speed depend on five settings you choose per model: the serving container, the number of GPUs one model copy spans (tensor parallelism), whether to use speculative decoding, the number of model copies per instance, and the number of requests each copy takes at once. The best combination changes with the model, instance type, traffic shape and serving software version, so teams that tune by hand find it by trial and error: deploy, load test, change one setting, redeploy. Each round of that loop takes time, even for a small model. In our runs with Llama-3.2-3B-Instruct, a new ml.g7.12xlarge node took 12 minutes before it received its first test request, and load testing three configurations on it took another 58 minutes. A team that tunes by hand waits through rounds like these for every setting it changes, and load tests are also error-prone.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Amazon SageMaker HyperPod",
+          "quote": "on your Amazon SageMaker HyperPod clusters"
+        },
+        {
+          "name": "Amazon SageMaker Optimized Generative AI inference recommendations",
+          "quote": "Amazon SageMaker Optimized Generative AI inference recommendations are now available"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "speculative decoding",
+          "quote": "whether to use speculative decoding"
+        },
+        {
+          "name": "tensor parallelism",
+          "quote": "the number of GPUs one model copy spans (tensor parallelism)"
+        }
+      ],
+      "headline": "SageMaker HyperPod adds automated LLM inference recommendations",
+      "takeaway": "HyperPod users can now automatically find the best serving configuration, including container, tensor parallelism, speculative decoding and concurrency, measured against their own traffic. This replaces slow manual deploy-and-load-test tuning loops.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "6defddefffc389af",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "published": "2026-12-30T19:26:23+00:00",
+      "excerpt": "Senpex, a last-mile delivery platform operating across the United States and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Its dispatchers now get answers from live operational data in plain language, often in under 60 seconds. Senpex manages hundreds of active drivers and thousands of daily orders. At that scale, knowing which orders are at risk of breaching their service-level agreement (SLA) can decide whether a delivery arrives on time. Before this project, getting that answer meant waiting for a developer to write a database query. Senpex’s dispatch and operations teams had no way to query operational data without SQL knowledge or developer support, and driver performance tracking was manual. In this post, we describe what New Math Data, an AWS Premier Tier Services Partner, built for Senpex: a Model Context Protocol (MCP) server on Amazon Bedrock AgentCore. AgentCore is the platform to build, connect, and optimize agents at scale, with any framework or model. We share the high-level architecture, how Senpex uses each AgentCore capability, and the outcomes Senpex has seen in production. Background Senpex’s business depends on meeting delivery SLAs. De",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "agents",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock AgentCore",
+          "quote": "built a logistics MCP server on Amazon Bedrock AgentCore"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Model Context Protocol",
+          "quote": "a Model Context Protocol (MCP) server"
+        }
+      ],
+      "headline": "Senpex builds logistics MCP server on Bedrock AgentCore",
+      "takeaway": "Senpex dispatchers can now query live operational data in plain language, often getting answers in under 60 seconds, without waiting for developers to write SQL. It is a concrete example of an MCP server running on AgentCore.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2e195e492e88a1d2",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "published": "2026-12-30T16:32:47+00:00",
+      "excerpt": "Dropbox, a file sharing and collaboration company serving over 700 million registered users, used AWS Quick to transform the product launch process for its product teams. Content for each launch spanned more than 20 systems, including JIRA, Confluence, Figma, internal wikis, Google Suite, Dropbox Paper, Slack threads, and API documentation. Creating release notes, FAQs, support guides, and training materials from these sources involved hours of collective effort per release. With frequent releases, teams across product, engineering, QA, support, and marketing shared this work. In this post, we show how Dropbox used AWS Quick, an AI companion built for work, to build the Launch Readiness Content Orchestration Platform (LRCOP). LRCOP turns a multi-day manual process into an automated pipeline that generates launch readiness collateral in minutes, ready for editorial review and approval. With AWS Quick Flows, enterprises can build multi-step AI workflows that combine knowledge retrieval with generative content creation. With AWS Quick, business users can make better decisions faster and act on them by unifying AI agents for research, business insights, and automation into a single exp",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "enterprise",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "AWS Quick",
+          "quote": "Dropbox transforms product launch process with AWS Quick"
+        }
+      ],
+      "ideas": [],
+      "headline": "Dropbox uses AWS Quick to automate product launch content",
+      "takeaway": "Dropbox built a pipeline that pulls from more than 20 systems and generates release notes, FAQs and support guides in minutes, replacing a multi-day manual process. Outputs still go through editorial review and approval.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f60b52a875c62e3a",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "published": "2026-12-30T16:30:52+00:00",
+      "excerpt": "Figure 1: Welcome to the first-ever AWS Quick User Group in India. Taurus-1, Bengaluru, October 13, 2026. The AWS Quick User Group – Bengaluru is a local community of AWS Quick users who meet in person to learn from each other, share what they’re building, and get hands-on with the product. Like the other AWS Quick User Groups , it’s a place to: Learn and share – Trade real-world insights on building custom agents, running research, analyzing data, and automating work with Quick. Network – Meet professionals across the region who are solving similar problems. Problem-solve – Work through challenges together and explore use cases you hadn’t thought of. Stay updated – Hear about new features and best practices directly from peers and AWS experts. Build community – Create a local support network you can lean on between meetups. On October 13, 2026, Bengaluru hosted the first AWS Quick User Group meetup in India and the Asia-Pacific (APAC) AWS Region. Ninety-nine people joined in person, most of them seeing agentic AI in action for the first time, and everyone left with something they’d built. AWS Quick is an AI-powered service that brings agents, research, data analysis, apps, and aut",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "AWS Quick",
+          "quote": "AWS Quick User Group – Bengaluru"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3754e8a054fe31f1",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published": "2026-12-30T15:27:00+00:00",
+      "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Gemini",
+          "quote": "\"write with Gemini\" pop-ups"
+        },
+        {
+          "name": "Google Docs",
+          "quote": "AI pop-ups in your Google Docs"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "3b9e6caa97bb195d",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published": "2026-12-30T14:28:47+00:00",
+      "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "safety",
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Gemini 4 Hydrogen",
+          "quote": "stolen from the Gemini 4 Hydrogen and Carbon models"
+        },
+        {
+          "name": "Gemini 4 Carbon",
+          "quote": "Gemini 4 Hydrogen and Carbon models"
+        }
+      ],
+      "ideas": [],
+      "headline": "FBI investigates hack that stole Google Gemini model code",
+      "takeaway": "Hackers stole code from two recently released Gemini models (Gemini 4 Hydrogen and Carbon), and Google is working with the FBI. The extent of the theft is unconfirmed, and speculation about stolen model weights remains unverified.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d8eddc8fe334ed32",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "published": "2026-12-30T13:00:00+00:00",
+      "excerpt": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry : Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing . … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "chips",
+        "infrastructure",
+        "funding"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "neoclouds",
+          "quote": "Neoclouds, the companies that buy Nvidia chips and rent the compute"
+        }
+      ],
+      "headline": "Nvidia-backed neoclouds face a turbulent 2027 as support may fade",
+      "takeaway": "Neoclouds such as CoreWeave, Crusoe, Lambda and Nebius were built with heavy Nvidia investment and customer support. Nvidia may now pull back, which puts these GPU rental providers at risk and matters for anyone relying on their compute.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "21fa64044112c347",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "published": "2026-12-30T12:44:22+00:00",
+      "excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+      "coverage": "syndicated",
+      "duplicate_of": "3b9e6caa97bb195d",
+      "tags": [
+        "safety",
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Gemini",
+          "quote": "Google's model weights were not stolen"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily AI Briefing. It's December thirty-first, twenty twenty-six, the last day of the year, and we have a mix of security, infrastructure and practical engineering stories to close it out. We start with a reported breach at Google, then look at the financial footing of the GPU rental business, then move through three stories from Amazon Web Services on inference tuning and agents, and we finish in rural Louisiana with Meta's data center and the power it needs.\n\nFirst, the security story. The Verge reports that the FBI is investigating a cyberattack against Google that let hackers steal code from two recently released Gemini models, called Gemini four Hydrogen and Gemini four Carbon. The report leans on the Financial Times, which in turn cites a person familiar with the matter, so this is secondhand sourcing and worth treating carefully. According to that account, Google is working with the agency to resolve the incident. The key point is that the extent of what was stolen remains unconfirmed. In the absence of detailed information, speculation has spread on X and Reddit that the hack could be as serious as the theft of model weights. Weights are the numerical parameters that determine how a model arrives at its outputs, and they are widely seen as the most valuable artifact a lab holds. But that is speculation, not a confirmed finding. Stolen code could mean many things, from training or serving tooling to something far narrower, and each of those carries a very different risk. For engineers and security leaders, the lesson is to separate what is reported from what is rumored, and to resist drawing conclusions before the facts arrive. Watch for an official statement from Google describing the scope of the theft, for any guidance to customers who build on Gemini, and for whether regulators or other labs respond. It is also a useful prompt to ask how well protected your own model code and internal tooling are, because the same attack paths apply well beyond one company.\n\nNext, to the business of renting compute. The Verge says neoclouds are poised for a tumultuous twenty twenty-seven. Neoclouds are the companies that buy Nvidia chips and rent that compute to firms developing and running AI models. The industry was built with a great deal of support from Nvidia. According to Pitchbook data, the chipmaker has invested in CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta and IREN, among others. The circular nature of this arrangement is the heart of the story: these companies buy Nvidia chips, and Nvidia props them up. CoreWeave is the poster child. Nvidia was an investor, was also CoreWeave's fourth biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing. That tells you how closely the fortunes of the supplier and its customers are tied together. The concern now is that this support may fade, and if it does, providers that depended on it could face a much harder year. For technical leaders, the practical question is counterparty risk. If your training or inference capacity sits with a neocloud, ask about contract terms, capacity guarantees, and what happens if the provider's financing tightens. Consider how quickly you could move workloads elsewhere. Keeping a portable deployment setup and a second source of capacity is cheap insurance compared with a disrupted roadmap, and it is worth reviewing before the year gets going.\n\nStaying with infrastructure, but at the software layer, Amazon has announced automated LLM inference recommendations for SageMaker HyperPod. The problem it targets is familiar to anyone serving models. On a HyperPod cluster you pay for every instance whether or not your serving setup uses its full capacity, so idle headroom is money wasted. Throughput and response speed depend on five settings you choose per model: the serving container, the number of GPUs one model copy spans, which is tensor parallelism, whether to use speculative decoding, the number of model copies per instance, and the number of requests each copy takes at once. The best combination shifts with the model, the instance type, the shape of your traffic and the version of the serving software, so teams that tune by hand end up finding it through trial and error: deploy, load test, change one setting, redeploy. Amazon gives a sense of the cost of that loop. In its runs with Llama three point two, three B Instruct, a new ml dot g seven dot twelve xlarge node took twelve minutes before it received its first test request, and load testing three configurations on it took another fifty-eight minutes. And that was a small model. A team tuning by hand waits through rounds like that for every setting it changes, and manual load tests are also error-prone. The new capability automates deployment and load testing, measured against your own traffic, so the recommendation reflects your workload rather than a generic benchmark. If you run self-managed serving on HyperPod, it is worth comparing its suggestions against your current hand-tuned settings.\n\nOn the agent side, Amazon also describes how Senpex, a last-mile delivery platform operating across the United States and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Senpex manages hundreds of active drivers and thousands of daily orders, and at that scale, knowing which orders are at risk of breaching a service-level agreement can decide whether a delivery arrives on time. Before this project, getting that answer meant waiting for a developer to write a database query. Dispatch and operations teams had no way to query operational data without SQL knowledge or developer support, and driver performance tracking was manual. The partner New Math Data, an AWS Premier Tier Services Partner, built a Model Context Protocol server on AgentCore. AgentCore is Amazon's platform to build, connect and optimize agents at scale, with any framework or model. Dispatchers now ask questions in plain language and often get answers from live operational data in under sixty seconds. The post walks through the high-level architecture, how Senpex uses each AgentCore capability, and the outcomes seen in production. It is a concrete pattern for teams with similar bottlenecks: expose operational data through an MCP server, and let non-developers query it directly, freeing engineers from a steady stream of one-off requests.\n\nThe third Amazon story is about Dropbox, which serves over seven hundred million registered users. It used AWS Quick, an AI companion built for work, to change how its product teams handle launches. Content for each launch spans more than twenty systems, including Jira, Confluence, Figma, internal wikis, Google Suite, Dropbox Paper, Slack threads and API documentation. Producing release notes, FAQs, support guides and training materials from those scattered sources took hours of collective effort per release, and with frequent releases, that work was shared across product, engineering, QA, support and marketing. Dropbox built the Launch Readiness Content Orchestration Platform, using Quick Flows, which let enterprises build multi-step AI workflows that combine knowledge retrieval with generative content creation. The result turns a multi-day manual process into an automated pipeline that generates launch collateral in minutes. Importantly, the output is ready for editorial review and approval, so people stay in the loop and remain accountable for what ships. That is a sensible model for any team automating documentation: let the system gather and draft across many sources, and keep human judgment at the final gate.\n\nFinally, back to the physical cost of AI. The Verge revisits Meta's new AI data center in rural Louisiana. At the start of the year it was expected to consume triple the amount of electricity annually that the City of New Orleans uses. The local utility, Entergy, intended to build three new gas plants to meet the demand from the twenty-seven billion dollar project. Those plans were enough to trigger fears about how additional demand might raise electricity bills, on top of worries about construction interrupting the quiet lives of families who had lived and farmed there for generations. One nearby resident told The Verge in February, \"We're very nervous. We can't imagine the changes that are coming.\" The article suggests that events have moved on since then, though the excerpt we have doesn't say how, so we won't guess. The broader point stands. Power supply, local politics and ratepayer costs have become core constraints on AI growth, and they will shape where capacity gets built and how fast. For anyone planning around large-scale compute, energy is no longer a background detail.\n\nThat's the briefing for today. Thanks for listening, and happy New Year. We'll be back soon with more."
+}
