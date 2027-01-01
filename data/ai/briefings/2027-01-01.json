@@ -1,0 +1,449 @@
+{
+  "edition": "ai",
+  "date": "2027-01-01",
+  "title": "New AI laws take effect; Grok 5 ships",
+  "tldr": "New state tech laws took effect January 1, covering kids' social media feeds, AI chatbot limits and frontier model transparency. Year-end model releases continued with Grok 5, while physical AI saw major 2026 deployments amid signs of a slowdown.",
+  "generated_at": "2027-01-01T13:30:25+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "dd395ae0b6913076",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "published": "2027-01-01T13:00:00+00:00",
+      "excerpt": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York's new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states - and across the nation, they'll provide data points for evaluating their effects. Ca … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "frontier AI model transparency",
+          "quote": "demands for transparency for frontier AI model companies"
+        },
+        {
+          "name": "AI chatbot child safety restrictions",
+          "quote": "restrictions on how AI chatbots can interact with kids"
+        }
+      ],
+      "headline": "New state tech and AI laws take effect in 2027",
+      "takeaway": "Many states now restrict algorithmic social media feeds for kids, require transparency from frontier AI companies, and limit how chatbots interact with minors. New York's algorithmic feed rules start January 25. Teams serving these users or building such models should check compliance.",
+      "position": 1,
+      "action": "deadline",
+      "due": "2027-01-25"
+    },
+    {
+      "id": "11c5f12e5fb9281e",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "published": "2026-12-31T23:33:36+00:00",
+      "excerpt": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rac",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Grok 5",
+          "quote": "just announced Grok 5"
+        },
+        {
+          "name": "River-1-Base",
+          "quote": "Grok 5 and River-1-Base"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "looped transformer",
+          "quote": "1.8 trillion parameter looped transformer model"
+        }
+      ],
+      "headline": "SpaceX Super Intelligence releases Grok 5 as year-end model launch",
+      "takeaway": "The lab describes Grok 5 as a 1.8 trillion parameter looped transformer trained on 100 trillion tokens on 220,000 NVIDIA GPUs in 11 days. Artificial Analysis scores it 60, equal to Gemini 4 Neon and just behind OpenAI and Anthropic's best.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "ff354b9b3c27db3e",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "published": "2027-01-01T12:00:59+00:00",
+      "excerpt": "From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through unprecedented deployments in 2026—and that does not even account for the relentless hype surrounding the small numbers of humanoid robots joining more time-tested robots in warehouses and factories. Many of these robots and drones have become increasingly autonomous, relying on AI models to sense and respond to real-world conditions while handling a growing array of tasks on land, sea, and air. Such physical AI systems can take the form of robotic arms on factory floors, wheeled robots navigating crowded warehouses or sidewalks, self-driving robotaxis and trucks on the roads, and delivery drones hovering over neighborhoods. Physical AI has also taken the form of drone boats or submersibles traversing the world’s oceans and shipping chokepoints, wheeled or tracked robots trundling across war-scarred battlefields, quadcopters doing surveillance and attack missions on the frontlines, and fixed-wing drones flying hundreds or thousands of miles to strike supply lines and cities. Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "robotics",
+        "research",
+        "business"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "physical AI",
+          "quote": "Physical AI’s big year came with warning signs of a possible slowdown"
+        }
+      ],
+      "headline": "Physical AI saw big 2026 deployments but shows slowdown warning signs",
+      "takeaway": "Robots and drones became far more common in 2026, from wartime missions to package delivery, increasingly relying on AI models. The piece notes warning signs that growth could slow.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9784e7e447467eb6",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "published": "2026-12-31T23:47:39+00:00",
+      "excerpt": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c ' import unkernel_rs print(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)' I get this output: Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durabl",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "infrastructure",
+        "coding"
+      ],
+      "products": [
+        {
+          "name": "unkernel",
+          "quote": "a real Linux kernel, compiled to WebAssembly"
+        },
+        {
+          "name": "unkernel-rs",
+          "quote": "unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "WebAssembly sandboxing",
+          "quote": "robust sandbox for server-side code"
+        }
+      ],
+      "headline": "unkernel compiles a real Linux kernel to WebAssembly",
+      "takeaway": "The project handles syscalls directly in a WASM-run kernel, which is smaller and faster than full-machine emulation. A Rust and Python package runs Linux micro-VMs on Wasmtime, suggesting a possible server-side sandbox.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "da8633cdf6d748dc",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "2026-12-31T19:27:58+00:00",
+      "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI-generated mathematics",
+          "quote": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+        }
+      ],
+      "headline": "AI is generating math that experts find strange",
+      "takeaway": "AI systems may now be producing ideas of their own, including an unfamiliar kind of mathematics.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4cb0c82c3a7a3e7d",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "published": "2026-12-31T17:56:15+00:00",
+      "excerpt": "When enterprises migrate to AWS, their block storage volumes typically arrive at the size they were provisioned on-premises. On-premises, teams size a volume for the capacity a workload will need over its full lifecycle and provision that up front. Much of that capacity then sits empty while waiting for growth. For example, a volume provisioned at 1,000 GiB might hold only 300 GiB of data. On-premises, the array is already paid for, so unused capacity costs nothing extra. On AWS, most Amazon Elastic Block Store (Amazon EBS) volume types, including gp3 and io2, bill on provisioned capacity. If you migrate that on-premises volume as it is, you pay for all 1,000 GiB every month, even though only 300 GiB holds data. Across hundreds or thousands of volumes, that adds up to a large, avoidable cost. AWS addresses this in two ways. Amazon EBS Adaptive Volumes, gp3a and io2a , are SSD-backed volumes that bill storage on the data you store, not on the full provisioned volume size. That means you can keep your on-premises disk sizes without right-sizing first. AWS Transform recommends the right EBS volume type for each workload during a migration assessment, then carries that recommendation i",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon EBS Adaptive Volumes",
+          "quote": "Amazon EBS Adaptive Volumes, gp3a and io2a"
+        },
+        {
+          "name": "AWS Transform",
+          "quote": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform"
+        }
+      ],
+      "ideas": [],
+      "headline": "EBS Adaptive Volumes and AWS Transform aim to cut migrated storage costs",
+      "takeaway": "Most EBS volume types bill on provisioned capacity, so migrated on-premises volumes waste money. Adaptive Volumes (gp3a, io2a) and AWS Transform address this.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "dd395ae0b6913076",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "published": "2027-01-01T13:00:00+00:00",
+      "excerpt": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York's new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states - and across the nation, they'll provide data points for evaluating their effects. Ca … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "policy",
+        "safety"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "frontier AI model transparency",
+          "quote": "demands for transparency for frontier AI model companies"
+        },
+        {
+          "name": "AI chatbot child safety restrictions",
+          "quote": "restrictions on how AI chatbots can interact with kids"
+        }
+      ],
+      "headline": "New state tech and AI laws take effect in 2027",
+      "takeaway": "Many states now restrict algorithmic social media feeds for kids, require transparency from frontier AI companies, and limit how chatbots interact with minors. New York's algorithmic feed rules start January 25. Teams serving these users or building such models should check compliance.",
+      "position": 1,
+      "action": "deadline",
+      "due": "2027-01-25"
+    },
+    {
+      "id": "ff354b9b3c27db3e",
+      "group": "ai-news",
+      "source": "ars-ai",
+      "source_name": "Ars Technica",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "published": "2027-01-01T12:00:59+00:00",
+      "excerpt": "From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through unprecedented deployments in 2026—and that does not even account for the relentless hype surrounding the small numbers of humanoid robots joining more time-tested robots in warehouses and factories. Many of these robots and drones have become increasingly autonomous, relying on AI models to sense and respond to real-world conditions while handling a growing array of tasks on land, sea, and air. Such physical AI systems can take the form of robotic arms on factory floors, wheeled robots navigating crowded warehouses or sidewalks, self-driving robotaxis and trucks on the roads, and delivery drones hovering over neighborhoods. Physical AI has also taken the form of drone boats or submersibles traversing the world’s oceans and shipping chokepoints, wheeled or tracked robots trundling across war-scarred battlefields, quadcopters doing surveillance and attack missions on the frontlines, and fixed-wing drones flying hundreds or thousands of miles to strike supply lines and cities. Read full article Comments",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "robotics",
+        "research",
+        "business"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "physical AI",
+          "quote": "Physical AI’s big year came with warning signs of a possible slowdown"
+        }
+      ],
+      "headline": "Physical AI saw big 2026 deployments but shows slowdown warning signs",
+      "takeaway": "Robots and drones became far more common in 2026, from wartime missions to package delivery, increasingly relying on AI models. The piece notes warning signs that growth could slow.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "782b99ab2cb4ee39",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "published": "2027-01-01T01:39:12+00:00",
+      "excerpt": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. — Ben Collins Tags: ben-collins",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "9784e7e447467eb6",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "published": "2026-12-31T23:47:39+00:00",
+      "excerpt": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c ' import unkernel_rs print(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)' I get this output: Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durabl",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "open-source",
+        "infrastructure",
+        "coding"
+      ],
+      "products": [
+        {
+          "name": "unkernel",
+          "quote": "a real Linux kernel, compiled to WebAssembly"
+        },
+        {
+          "name": "unkernel-rs",
+          "quote": "unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "WebAssembly sandboxing",
+          "quote": "robust sandbox for server-side code"
+        }
+      ],
+      "headline": "unkernel compiles a real Linux kernel to WebAssembly",
+      "takeaway": "The project handles syscalls directly in a WASM-run kernel, which is smaller and faster than full-machine emulation. A Rust and Python package runs Linux micro-VMs on Wasmtime, suggesting a possible server-side sandbox.",
+      "position": 4,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "11c5f12e5fb9281e",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "published": "2026-12-31T23:33:36+00:00",
+      "excerpt": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rac",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models"
+      ],
+      "products": [
+        {
+          "name": "Grok 5",
+          "quote": "just announced Grok 5"
+        },
+        {
+          "name": "River-1-Base",
+          "quote": "Grok 5 and River-1-Base"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "looped transformer",
+          "quote": "1.8 trillion parameter looped transformer model"
+        }
+      ],
+      "headline": "SpaceX Super Intelligence releases Grok 5 as year-end model launch",
+      "takeaway": "The lab describes Grok 5 as a 1.8 trillion parameter looped transformer trained on 100 trillion tokens on 220,000 NVIDIA GPUs in 11 days. Artificial Analysis scores it 60, equal to Gemini 4 Neon and just behind OpenAI and Anthropic's best.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "da8633cdf6d748dc",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "2026-12-31T19:27:58+00:00",
+      "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "research"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI-generated mathematics",
+          "quote": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+        }
+      ],
+      "headline": "AI is generating math that experts find strange",
+      "takeaway": "AI systems may now be producing ideas of their own, including an unfamiliar kind of mathematics.",
+      "position": 5,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "5a6cc0f2e0bddd31",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published": "2026-12-31T18:30:00+00:00",
+      "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "business",
+        "products"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4cb0c82c3a7a3e7d",
+      "group": "lab-blogs",
+      "source": "aws-ml",
+      "source_name": "AWS Machine Learning",
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "published": "2026-12-31T17:56:15+00:00",
+      "excerpt": "When enterprises migrate to AWS, their block storage volumes typically arrive at the size they were provisioned on-premises. On-premises, teams size a volume for the capacity a workload will need over its full lifecycle and provision that up front. Much of that capacity then sits empty while waiting for growth. For example, a volume provisioned at 1,000 GiB might hold only 300 GiB of data. On-premises, the array is already paid for, so unused capacity costs nothing extra. On AWS, most Amazon Elastic Block Store (Amazon EBS) volume types, including gp3 and io2, bill on provisioned capacity. If you migrate that on-premises volume as it is, you pay for all 1,000 GiB every month, even though only 300 GiB holds data. Across hundreds or thousands of volumes, that adds up to a large, avoidable cost. AWS addresses this in two ways. Amazon EBS Adaptive Volumes, gp3a and io2a , are SSD-backed volumes that bill storage on the data you store, not on the full provisioned volume size. That means you can keep your on-premises disk sizes without right-sizing first. AWS Transform recommends the right EBS volume type for each workload during a migration assessment, then carries that recommendation i",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "infrastructure",
+        "enterprise"
+      ],
+      "products": [
+        {
+          "name": "Amazon EBS Adaptive Volumes",
+          "quote": "Amazon EBS Adaptive Volumes, gp3a and io2a"
+        },
+        {
+          "name": "AWS Transform",
+          "quote": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform"
+        }
+      ],
+      "ideas": [],
+      "headline": "EBS Adaptive Volumes and AWS Transform aim to cut migrated storage costs",
+      "takeaway": "Most EBS volume types bill on provisioned capacity, so migrated on-premises volumes waste money. Adaptive Volumes (gp3a, io2a) and AWS Transform address this.",
+      "position": 6,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to the Daily AI Briefing. It's January first, twenty twenty-seven, and happy New Year to everyone listening. Today we cover a wave of new state technology laws that took effect this morning, a year-end frontier model from SpaceX Super Intelligence, a look back at physical AI in twenty twenty-six, a Linux kernel compiled to WebAssembly, a curious report on AI-generated mathematics, and a storage cost fix for teams migrating to AWS.\n\nFirst up, new state technology and AI laws. The Verge reports that as of today, users of AI and social media in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, transparency demands for frontier AI model companies, and restrictions on how AI chatbots can interact with children. Most of these took effect January first. The exception is New York, where the new rules for algorithmic feeds kick in on January twenty-fifth, so that deadline is still ahead of us. The piece makes a useful point: these rules change how the internet works in some states, and across the nation they will provide data points for evaluating their effects. That matters because a patchwork of state rules becomes a real-world experiment, and the results will likely inform what other states and federal lawmakers do next. For engineers and technical leaders, the practical step is a compliance review. If you serve minors, run recommendation feeds, or ship a chatbot that young people might use, work out which states apply to you and how age handling and feed design are affected. If you build frontier models, read the new transparency requirements closely and ask what documentation you would need to produce. Also note the energy cost angle, since it suggests lawmakers are starting to tie AI infrastructure to household bills. Watch for enforcement actions and early data.\n\nNext, a year-end model launch. Simon Willison reports that on the last day of twenty twenty-six, two separate labs were rushing out one last model, and one of them was SpaceX Super Intelligence, which announced Grok 5. The lab renamed itself from SpaceXSI earlier this year, and its terms of service switched names on October twelfth. It says its internal benchmarks rank the model highly, claiming Grok 5 exceeds all publicly available models on real-world SpaceX and Tesla engineering benchmarks. Independent scoring is more measured. Artificial Analysis gives it a score of sixty, equal to Gemini 4 Neon and just behind the best models from OpenAI and Anthropic. That is twenty-five points higher than the lab's previous strongest model, Grok 4.7, which is a large generational jump. What stands out is the level of detail. Willison notes the announcement offers more than we usually get from a closed frontier lab. Grok 5 is described as a one-point-eight trillion parameter looped transformer, trained on one hundred trillion tokens. It is the first model built on the lab's new C plus plus stack, and it was trained on two hundred twenty thousand NVIDIA GPUs in eleven days. The lab also discussed power use during training, saying each GB three hundred N V L seventy-two rack is rated for one hundred thirty-six kilowatts, and that the goal was to run the hardware as close to that rated maximum as possible. That focus on utilization shows how much frontier training is now an exercise in power and efficiency. Watch for independent evaluations beyond the lab's own benchmarks, and for whether others publish similar detail.\n\nMoving from models to machines, Ars Technica looks at physical AI in twenty twenty-six. Robots and drones became far more commonplace through unprecedented deployments, from carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods. That does not even account for the relentless hype around the small number of humanoid robots joining more time-tested robots in warehouses and factories. Many of these machines have become increasingly autonomous, relying on AI models to sense and respond to real-world conditions while handling a growing array of tasks on land, sea, and air. The category is broad. It includes robotic arms on factory floors, wheeled robots navigating crowded warehouses or sidewalks, self-driving robotaxis and trucks on the roads, and delivery drones hovering over neighborhoods. It also includes drone boats and submersibles traversing the world's oceans and shipping chokepoints, wheeled or tracked robots crossing war-scarred battlefields, quadcopters flying surveillance and attack missions on the frontlines, and fixed-wing drones flying hundreds or thousands of miles to strike supply lines and cities. The article also points to warning signs that this growth could slow, though the excerpt we have does not spell them out, so the full piece is worth your time. The takeaway for practitioners is that autonomy in the physical world is no longer a demo. It is deployed at scale, across civilian and military settings alike, and that raises the bar for reliability, safety engineering, and oversight. If you build or buy these systems, expect the scrutiny to grow along with the deployments.\n\nOn the developer tooling side, Simon Willison highlights unkernel, which describes itself as a real Linux kernel compiled to WebAssembly. It comes from Pooya Parsa, who has serious open source credentials as maintainer and creator of Nitro, H3, and UnJS. Willison has previously experimented with v86, which runs Linux in WebAssembly by emulating an entire computer. Unkernel offers a smaller and faster mechanism, where syscalls are handled directly by the kernel running as native WASM. The project launched in November and is already attracting a flurry of activity. It works great in a browser, but Willison is especially excited about its potential as a robust sandbox for server-side code. A package called unkernel dash R S offers Rust and Python bindings for running Linux seven-series micro-VMs, using Wasmtime as the WebAssembly engine. Willison shows a one-line command using uv that starts a virtual machine and runs the uname command. His output reported a Linux kernel seven point three point four, built on November thirtieth, twenty twenty-six, on aarch sixty-four. He came across unkernel while digging into a project called computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines on Cloudflare; the excerpt cuts off before the details. The appeal for engineers is clear. If you run untrusted code, including code written by AI agents, a full Linux environment with a small footprint and a WebAssembly isolation boundary is attractive. It is early, but worth watching.\n\nNow a short but intriguing item. TechCrunch reports that AI may be coming up with ideas of its own now, including a strange new kind of math. The excerpt is only a single sentence, so we don't know which systems are involved, what the mathematics looks like, or how researchers have checked it. What we can say is the framing: AI may be generating ideas rather than only recombining existing ones, and the mathematics it produces is unfamiliar enough that experts find it strange. That raises an important question for technical leaders. If machines begin producing results that humans struggle to interpret, then verification and understanding become the central challenges. Mathematics is a useful test case, because proofs can in principle be checked, which makes it a domain where novel machine output can be evaluated more rigorously than in many others. Watch for follow-up reporting, for named examples, and for whether working mathematicians can independently confirm and explain the results. Also watch how careful the claims are, since words like strange and ideas of its own deserve scrutiny until the details are public.\n\nFinally, a cost story for anyone migrating to the cloud, from the AWS Machine Learning blog. When enterprises migrate to AWS, their block storage volumes typically arrive at the size they were provisioned on premises. There, teams size a volume for the capacity a workload will need over its full lifecycle and provision it up front, so much of that capacity sits empty waiting for growth. A volume provisioned at one thousand gibibytes might hold only three hundred. On premises the array is already paid for, so unused space costs nothing extra. On AWS, most Amazon Elastic Block Store volume types, including G P three and I O two, bill on provisioned capacity. Migrate that volume as it is and you pay for all one thousand gibibytes every month. Across hundreds or thousands of volumes, that adds up to a large, avoidable cost. AWS offers two answers. Amazon EBS Adaptive Volumes, named G P three A and I O two A, are SSD-backed volumes that bill storage on the data you store rather than the full provisioned size. That means you can keep your on-premises disk sizes without right-sizing first. AWS Transform recommends the right volume type for each workload during a migration assessment, then carries that recommendation forward. If you have a migration planned, model your current volumes against both options.\n\nThat's the briefing for today. Thanks for listening, and best wishes for the year ahead. We'll be back tomorrow with more."
+}

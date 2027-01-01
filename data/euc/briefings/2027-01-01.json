@@ -1,0 +1,255 @@
+{
+  "edition": "euc",
+  "date": "2027-01-01",
+  "title": "MMC modernization and a glibc root flaw",
+  "tldr": "Quiet New Year's Day: the one security item is a 26-year-old glibc flaw that gives local root on major Linux distributions, with a fix already released. Microsoft is also planning to modernize MMC snap-ins such as Device Manager and Event Viewer, and the Ladybird browser has reached Windows as an alpha.",
+  "generated_at": "2027-01-01T13:31:31+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "51d5f1d55e50b046",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Researchers Discover 26-Year-Old glibc Flaw Allowing Root Access on Linux",
+      "url": "https://petri.com/glibc-flaw-root-access-linux/",
+      "published": "2026-12-31T13:25:32+00:00",
+      "excerpt": "Key Takeaways: Researchers discovered CVE-2026-136270, a 26-year-old glibc vulnerability that could allow unprivileged local users to gain root access. This flaw affects several major Linux distributions, including Debian, Ubuntu, RHEL, Fedora, Amazon Linux, and Arch Linux. The glibc project released a security fix on December 8, 2026. Security researchers have disclosed a 26-year-old vulnerability in the GNU C Library (glibc) that allows unprivileged local users to gain root access on affected Linux systems without entering an administrator password. This high-severity vulnerability, which is tracked as CVE-2026-136270 and nicknamed glib*hit, affects several major Linux distributions, including Debian, Ubuntu , Red Hat Enterprise Linux (RHEL), Fedora, Amazon Linux, and Arch Linux. Researchers at Wakefield discovered the flaw using AI agents to investigate character encoding behavior in glibc. They successfully demonstrated privilege escalation on default installations of several affected distributions. How does the glibc vulnerability work? This vulnerability stems from improper handling of the OUTPUT_CHARSET environment variable, which controls character encoding for translated e",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [
+        {
+          "name": "glibc",
+          "quote": "26-year-old vulnerability in the GNU C Library (glibc)"
+        }
+      ],
+      "ideas": [],
+      "headline": "26-year-old glibc flaw gives local root on major Linux distributions",
+      "takeaway": "CVE-2026-136270 lets unprivileged local users gain root on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch Linux. The glibc project released a fix on December 8, 2026, so check Linux endpoints and servers for updates.",
+      "position": 1,
+      "action": "patch",
+      "due": ""
+    },
+    {
+      "id": "2aa3c6be4426b7a5",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 could get a new look as Microsoft prepares to modernize the console behind Device Manager and Disk Management, but WinUI needs work first",
+      "url": "https://www.windowslatest.com/2027/01/01/windows-11-could-get-a-new-look-as-microsoft-prepares-to-modernize-the-console-behind-device-manager-and-disk-management-but-winui-needs-work-first/",
+      "published": "2026-12-31T21:38:14+00:00",
+      "excerpt": "I wouldn’t say Windows 11 will look different if Microsoft only changes the Start menu, the Widgets board, or File Explorer . Those areas have already been redesigned a few times over the past five years, as Microsoft can’t figure out the best approach, but now some of Windows 11’s legacy tools could finally get a modern WinUI design! Microsoft says it’s working on modernizing the Microsoft Management Console, aka MMC, which has several snap-ins, including: Task Scheduler (taskschd.msc) Disk Management (diskmgmt.msc) Event Viewer (eventvwr.msc) Device Manager While Disk Management is more or less a part of Windows Settings already (so the “modern” counterpart already exists), you can’t say the same about Device Manager, Task Scheduler, or Event Viewer. These MMC snap-ins still use legacy code based on the Win32 API, and that could change soon. Device Manager, Disk Management and Event Viewer, all in one window | Image courtesy of Windows Latest On December 16, Marcus Ash, who heads design and research for Windows and Devices at Microsoft, shared a video on X of the new Run dialog , which has been rewritten in WinUI. As Windows Latest reported at the time , a Windows user named Scot",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Management Console",
+          "quote": "Microsoft says it’s working on modernizing the Microsoft Management Console, aka MMC"
+        },
+        {
+          "name": "Device Manager",
+          "quote": "the console behind Device Manager and Disk Management"
+        },
+        {
+          "name": "WinUI",
+          "quote": "but WinUI needs work first"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft plans to modernize MMC snap-ins like Device Manager and Event Viewer",
+      "takeaway": "Microsoft says it is working on modernizing the Microsoft Management Console, whose snap-ins (Device Manager, Task Scheduler, Event Viewer) still use legacy Win32 code. WinUI needs work first, so no timeline is given.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8e48f4d08cbfd655",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Ladybird browser flies onto Windows",
+      "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+      "published": "2026-12-31T14:09:47+00:00",
+      "excerpt": "The independent Ladybird web browser has hit Windows devices, with an alpha version for the operating system to go alongside the macOS and Linux incarnations released in November. The alpha label is important to note. While we found it pretty stable on Windows 11, the maker warned: \"We make no promises about security.\" So, it's unlikely to be something you'd want anywhere near production for the time being. However, warnings aside, it is a stable browser and handled whatever we threw at it. It's also a welcome alternative to the likes of Google's Blink, which lurks beneath the dominant Chrome browser. It's also only for x64 PCs, according to Ladybird, although we found it perfectly acceptable on an Arm64-based device under Windows 11. A native version would be nice. While the browser uses the same engine as on macOS and Linux (a slightly \"younger\" version, so the maker warned that users should \"expect some bugs that macOS and Linux don't have\") there is plenty of native functionality behind the scenes: pages are drawn with Direct3D, the GPU is used to decode video and, according to Ladybird, web content is run in a sandbox. Integration with Windows services such as spell checking i",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Ladybird",
+          "quote": "The independent Ladybird web browser has hit Windows devices"
+        }
+      ],
+      "ideas": [],
+      "headline": "Ladybird browser releases alpha for Windows",
+      "takeaway": "The independent browser now has an x64 Windows alpha, alongside macOS and Linux builds. Its maker makes no security promises, so it is not suitable for production.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "4f8b6db38a400e64",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows XP’s Bliss remix for Windows 11 is going viral, and many users still think AI made it",
+      "url": "https://www.windowslatest.com/2027/01/01/windows-xps-bliss-remix-for-windows-11-is-going-viral-and-many-users-still-think-ai-made-it/",
+      "published": "2027-01-01T04:30:13+00:00",
+      "excerpt": "Microsoft’s new take on the Windows XP wallpaper has almost 5 million views on a single X post, and the most-liked reply I found there, with more than 11,000 likes, just says “Insane aura loss.” Others keep asking if it was made with AI, and Microsoft has already told them it wasn’t. I like it, and I know I’m in the minority here. It’s funny, because people on the internet can’t stop missing the Windows 7 wallpaper, and when I look at these glossy green waves, Windows 7 is the first thing I think of, and only then comes Bliss. Windows XP’s Bliss wallpaper next to the 2026 Insider’s wallpaper. Image: Windows Latest Windows XP’s Bliss remix lost its grass, and people on X are roasting it Microsoft made the Bliss remix as a year-end thank you to Windows Insiders, the people who test Windows for free. Then a few days ago, DiscussingFilm, a pop culture account, posted it comparing the original , and now people who have no idea what an Insider is are very angry about a wallpaper. “Bro wtf happened to the grass” “They took the most peaceful grassy hill on earth and turned it into a green tooth paste commercial.” I laughed at the toothpaste one, and unfortunately, I can’t unsee it now. The",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Windows 11",
+          "quote": "Windows XP’s Bliss remix for Windows 11 is going viral"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "976691c47032ccdc",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“Engineering skills in general are largely useless now”: A Microsoft developer advocate says AI can build any tool he needs, so he doesn’t need yours",
+      "url": "https://www.windowslatest.com/2027/01/01/engineering-skills-in-general-are-largely-useless-now-a-microsoft-developer-advocate-says-ai-can-build-any-tool-he-needs-so-he-doesnt-need-yours/",
+      "published": "2026-12-31T22:00:46+00:00",
+      "excerpt": "Burke Holland , who works with the GitHub Copilot team at Microsoft, doesn’t want to install your app. If he needs a tool, he asks Claude Opus to make one, and he might not open it again after that. You’d think a developer who can build anything he wants would be happy about it, but he’s sad. I’m used to AI CEOs telling us coding is dead, because they’re under pressure to sell a subscription. But Holland’s job is to get developers excited about Microsoft’s tools. I read some of his old blog posts, and just a year ago, he couldn’t stop building things with AI. Microsoft developer says AI took the wonder out of building software “Now everything is awesome and nobody is impressed.” Holland, a Principal Developer Advocate, wrote it this week in a post titled I’m done with software. He misses the days when people would show what they made, and he’d wonder how they did it. Now he knows how. They asked for it, and he can ask too. A dashboard made by Copilot. Image: Microsoft He doesn’t post his work anymore. Actually, he made the tool in which he wrote the blog post he wrote, and he believes we don’t care. I find it impressive, though. “Nobody loses their mind when I cut my grass all to t",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "copilot"
+      ],
+      "products": [
+        {
+          "name": "GitHub Copilot",
+          "quote": "works with the GitHub Copilot team at Microsoft"
+        },
+        {
+          "name": "Claude Opus",
+          "quote": "he asks Claude Opus to make one"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "2aa3c6be4426b7a5",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 could get a new look as Microsoft prepares to modernize the console behind Device Manager and Disk Management, but WinUI needs work first",
+      "url": "https://www.windowslatest.com/2027/01/01/windows-11-could-get-a-new-look-as-microsoft-prepares-to-modernize-the-console-behind-device-manager-and-disk-management-but-winui-needs-work-first/",
+      "published": "2026-12-31T21:38:14+00:00",
+      "excerpt": "I wouldn’t say Windows 11 will look different if Microsoft only changes the Start menu, the Widgets board, or File Explorer . Those areas have already been redesigned a few times over the past five years, as Microsoft can’t figure out the best approach, but now some of Windows 11’s legacy tools could finally get a modern WinUI design! Microsoft says it’s working on modernizing the Microsoft Management Console, aka MMC, which has several snap-ins, including: Task Scheduler (taskschd.msc) Disk Management (diskmgmt.msc) Event Viewer (eventvwr.msc) Device Manager While Disk Management is more or less a part of Windows Settings already (so the “modern” counterpart already exists), you can’t say the same about Device Manager, Task Scheduler, or Event Viewer. These MMC snap-ins still use legacy code based on the Win32 API, and that could change soon. Device Manager, Disk Management and Event Viewer, all in one window | Image courtesy of Windows Latest On December 16, Marcus Ash, who heads design and research for Windows and Devices at Microsoft, shared a video on X of the new Run dialog , which has been rewritten in WinUI. As Windows Latest reported at the time , a Windows user named Scot",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Management Console",
+          "quote": "Microsoft says it’s working on modernizing the Microsoft Management Console, aka MMC"
+        },
+        {
+          "name": "Device Manager",
+          "quote": "the console behind Device Manager and Disk Management"
+        },
+        {
+          "name": "WinUI",
+          "quote": "but WinUI needs work first"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft plans to modernize MMC snap-ins like Device Manager and Event Viewer",
+      "takeaway": "Microsoft says it is working on modernizing the Microsoft Management Console, whose snap-ins (Device Manager, Task Scheduler, Event Viewer) still use legacy Win32 code. WinUI needs work first, so no timeline is given.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "8e48f4d08cbfd655",
+      "group": "news",
+      "source": "theregister",
+      "source_name": "The Register",
+      "title": "Ladybird browser flies onto Windows",
+      "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+      "published": "2026-12-31T14:09:47+00:00",
+      "excerpt": "The independent Ladybird web browser has hit Windows devices, with an alpha version for the operating system to go alongside the macOS and Linux incarnations released in November. The alpha label is important to note. While we found it pretty stable on Windows 11, the maker warned: \"We make no promises about security.\" So, it's unlikely to be something you'd want anywhere near production for the time being. However, warnings aside, it is a stable browser and handled whatever we threw at it. It's also a welcome alternative to the likes of Google's Blink, which lurks beneath the dominant Chrome browser. It's also only for x64 PCs, according to Ladybird, although we found it perfectly acceptable on an Arm64-based device under Windows 11. A native version would be nice. While the browser uses the same engine as on macOS and Linux (a slightly \"younger\" version, so the maker warned that users should \"expect some bugs that macOS and Linux don't have\") there is plenty of native functionality behind the scenes: pages are drawn with Direct3D, the GPU is used to decode video and, according to Ladybird, web content is run in a sandbox. Integration with Windows services such as spell checking i",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "Ladybird",
+          "quote": "The independent Ladybird web browser has hit Windows devices"
+        }
+      ],
+      "ideas": [],
+      "headline": "Ladybird browser releases alpha for Windows",
+      "takeaway": "The independent browser now has an x64 Windows alpha, alongside macOS and Linux builds. Its maker makes no security promises, so it is not suitable for production.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "51d5f1d55e50b046",
+      "group": "news",
+      "source": "petri",
+      "source_name": "Petri",
+      "title": "Researchers Discover 26-Year-Old glibc Flaw Allowing Root Access on Linux",
+      "url": "https://petri.com/glibc-flaw-root-access-linux/",
+      "published": "2026-12-31T13:25:32+00:00",
+      "excerpt": "Key Takeaways: Researchers discovered CVE-2026-136270, a 26-year-old glibc vulnerability that could allow unprivileged local users to gain root access. This flaw affects several major Linux distributions, including Debian, Ubuntu, RHEL, Fedora, Amazon Linux, and Arch Linux. The glibc project released a security fix on December 8, 2026. Security researchers have disclosed a 26-year-old vulnerability in the GNU C Library (glibc) that allows unprivileged local users to gain root access on affected Linux systems without entering an administrator password. This high-severity vulnerability, which is tracked as CVE-2026-136270 and nicknamed glib*hit, affects several major Linux distributions, including Debian, Ubuntu , Red Hat Enterprise Linux (RHEL), Fedora, Amazon Linux, and Arch Linux. Researchers at Wakefield discovered the flaw using AI agents to investigate character encoding behavior in glibc. They successfully demonstrated privilege escalation on default installations of several affected distributions. How does the glibc vulnerability work? This vulnerability stems from improper handling of the OUTPUT_CHARSET environment variable, which controls character encoding for translated e",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "security"
+      ],
+      "products": [
+        {
+          "name": "glibc",
+          "quote": "26-year-old vulnerability in the GNU C Library (glibc)"
+        }
+      ],
+      "ideas": [],
+      "headline": "26-year-old glibc flaw gives local root on major Linux distributions",
+      "takeaway": "CVE-2026-136270 lets unprivileged local users gain root on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch Linux. The glibc project released a fix on December 8, 2026, so check Linux endpoints and servers for updates.",
+      "position": 1,
+      "action": "patch",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to the Daily Workplace Briefing. It's Friday, the first of January, twenty twenty-seven, and happy New Year to you. It's a quiet start to the year, with one security item that deserves your attention today, a look at Microsoft's plans for some very old Windows administration tools, and a new browser alpha that has just arrived on Windows. Let's get into it.\n\nFirst, a security story that reaches well beyond Windows. Researchers have disclosed a twenty-six-year-old vulnerability in the GNU C Library, known as glibc, which is tracked as CVE twenty twenty-six, one three six two seven zero. It lets an unprivileged local user gain root access on affected Linux systems without entering an administrator password. It is rated high severity and has been nicknamed glib-star-hit in the coverage. The affected distributions include Debian, Ubuntu, Red Hat Enterprise Linux, Fedora, Amazon Linux and Arch Linux, which covers a very large share of the Linux estate that most organizations run, whether on servers, in cloud images or on developer laptops. According to the report, researchers at a group called Wakefield found the flaw by using AI agents to investigate how glibc handles character encoding. That detail is worth noting in itself, because it shows how automated analysis is now turning up bugs that sat unnoticed in foundational code for more than two decades. The researchers then demonstrated privilege escalation on default installations of several of the affected distributions. That matters, because it means you cannot assume that some hardened or unusual configuration is needed before the attack works. The problem stems from improper handling of the OUTPUT underscore CHARSET environment variable, which controls character encoding for translated messages. The excerpt cuts off before the full technical detail, so I won't guess at the exact exploitation path. The important point is that the glibc project released a security fix on December eighth, twenty twenty-six, so patches should already be available, or arriving, through your distribution vendors. This is a local privilege escalation rather than a remote one, so an attacker needs some foothold first, such as a low-privileged account, a compromised service or access to a shared system. That still makes it highly relevant for multi-user servers, build hosts, jump boxes, shared development machines and Linux workstations, because root access is often the step that turns a small intrusion into a full compromise. For endpoint and workplace teams, the practical steps are straightforward. Inventory your Linux devices, including the ones that sit outside your normal Windows and Intune management and may be quietly ignored. Check your vendors' advisories for the fixed package versions, apply the updated glibc packages, and restart services or reboot where needed, since a library update only takes full effect for processes that reload it. Don't forget container base images and golden images, which can carry an old library long after the host is patched. Over the coming days, watch for vendor advisories confirming fixed versions, and for any public exploit code appearing now that the details are out.\n\nNext, some welcome news for anyone who has spent years in the classic Windows administration tools. Microsoft says it is working on modernizing the Microsoft Management Console, or MMC. That is the framework hosting snap-ins such as Task Scheduler, Disk Management, Event Viewer and Device Manager, which administrators launch through files like taskschd dot msc, diskmgmt dot msc and eventvwr dot msc. Those tools still rely on legacy code built on the Win32 API, and they look and behave much as they have for a very long time. Disk Management is partly covered already, since Windows Settings includes modern storage management, so a modern counterpart exists there. The same cannot be said for Device Manager, Task Scheduler or Event Viewer, which have no real modern replacement. The signal came from Marcus Ash, who leads design and research for Windows and Devices at Microsoft. On December sixteenth he shared a video on X of the new Run dialog, which has been rewritten in WinUI, Microsoft's modern user interface framework. Windows Latest, which reported the story, points out that Microsoft has redesigned areas such as the Start menu, the Widgets board and File Explorer several times over the past five years, as the company has struggled to settle on the best approach. A refresh of the old admin consoles would be a different kind of change, aimed at the parts of Windows that administrators and support staff touch every day, and it would make Windows eleven feel more consistent. There is an important caveat, though. Microsoft indicates that WinUI itself needs more work before these snap-ins can move over, and no timeline has been given. So this is a direction, not a release plan, and it may be a long while before anything ships. For IT teams, there is nothing to act on today. Still, it is worth remembering how much of your environment refers to these consoles by name and by file: scripts, documentation, training materials, support runbooks and even remote management habits. If they are eventually redesigned, watch whether the dot msc entry points remain, whether remote management and Group Policy integration keep working, and whether the tools stay extensible. Keep an eye on Windows Insider builds for early signs of progress, starting with how the new Run dialog behaves when it reaches more users.\n\nFinally, the independent Ladybird web browser has arrived on Windows as an alpha release. It joins the macOS and Linux versions that were released in November. The Register tested it and found it fairly stable on Windows eleven, saying it handled whatever they threw at it. The maker is blunt about the limits, though, and says it makes no promises about security. For that reason, it is unlikely to be something you would want anywhere near production for the time being, however well it behaves in casual testing. It is officially for x64 PCs only, but the reviewers found it perfectly acceptable on an Arm64-based device running Windows eleven, although they said a native Arm version would be nice. It uses the same engine as the macOS and Linux builds, but a slightly younger version, so the maker warns that users should expect some bugs that the other platforms don't have. Behind the scenes there is plenty of native Windows functionality: pages are drawn with Direct3D, the graphics processor is used to decode video, and, according to Ladybird, web content runs in a sandbox. There is also integration with Windows services such as spell checking. The broader interest is that Ladybird offers a genuine alternative to Google's Blink engine, which sits underneath Chrome and the many browsers built on it, and any new independent engine is notable for the health of the web. For administrators, the guidance is simple. Treat it as an experiment, make sure it is not appearing unmanaged on corporate devices, and consider whether your application control policies already cover unapproved browsers. If curious staff or developers want to test it, steer them toward a non-production machine, and revisit the question when the maker drops the alpha label and says something concrete about security.\n\nThat's all for today. Thanks for listening, and best wishes for the year ahead."
+}
