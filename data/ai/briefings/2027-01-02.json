@@ -1,0 +1,269 @@
+{
+  "edition": "ai",
+  "date": "2027-01-02",
+  "title": "2026 LLM Year in Review; Plaud Breach",
+  "tldr": "Simon Willison's annual review says 2026 was the year agents became useful software and AI-written code became routine. Separately, AI voice recorder maker Plaud disclosed a breach in which a hacker accessed user recordings, transcripts and summaries.",
+  "generated_at": "2027-01-02T12:01:15+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "ai-news": "AI News",
+    "lab-blogs": "From the Labs"
+  },
+  "stories": [
+    {
+      "id": "4ec0f3e5eba87223",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published": "2027-01-01T21:08:31+00:00",
+      "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach , one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales . It sells AI pins and credit-card-shaped recording devices , as well as a new set of AI recording earbuds , and says it has over 3 million users worldwide. On December 15th, the company says it detected a \"cybersecurity incident … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "Plaud AI voice recorder",
+          "quote": "Plaud is one of the most popular brands of standalone AI voice recorders and notetakers"
+        }
+      ],
+      "ideas": [],
+      "headline": "Plaud discloses breach exposing AI voice recordings and transcripts",
+      "takeaway": "Plaud says it detected a cybersecurity incident on December 15 in which a hacker accessed user data, possibly including full recordings, transcriptions and AI summaries. The company reports over 3 million users, so teams that use Plaud devices for meetings should check what sensitive content may have been exposed.",
+      "position": 1,
+      "action": "act_now",
+      "due": ""
+    },
+    {
+      "id": "7ff41439e8285906",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "published": "2027-01-01T23:58:18+00:00",
+      "excerpt": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. Agents as tools in a loop Imagination-class models The transformation of the discipline of software engineering Deep Blue comes for software engineers The AI labs found their business model, and the business model was code The individual subscription plans are a bargain The open weight models are only 3-6 months behind Agent swarms and multi-agent collaboration Rogue agents The vulnerability apocalypse Is cryptography broken now? Deep Blue comes for mathematics AI-driven game d",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "agents",
+        "business"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "agents as tools in a loop",
+          "quote": "Agents as tools in a loop"
+        },
+        {
+          "name": "imagination-class models",
+          "quote": "Imagination-class models"
+        },
+        {
+          "name": "recursive self-improvement",
+          "quote": "We're seeing the first glimpses of Recursive Self-Improvement"
+        }
+      ],
+      "headline": "Willison's 2026 LLM review: agents as tools in a loop",
+      "takeaway": "Willison says 2026 saw agents become a useful software category, with 95% AI-written code no longer surprising. He also points to Anthropic's trillion-dollar IPO, AI progress in mathematics and cryptography, and early signs of recursive self-improvement.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "cca249801b97c553",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "published": "2027-01-02T09:01:52+00:00",
+      "excerpt": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "agents",
+        "models"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "imagination-class models",
+          "quote": "imagination-class models make almost everything \"trivial\""
+        },
+        {
+          "name": "coding agents",
+          "quote": "Tags: programming , coding-agents"
+        }
+      ],
+      "headline": "Willison: imagination-class models leave no 'non-trivial' programming problems",
+      "takeaway": "Willison argues the old joke that 'trivial' means you know how to build it no longer works, because imagination-class models make almost everything trivial by that definition. It reflects how coding agents are changing how engineers judge what is hard.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "cca249801b97c553",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "published": "2027-01-02T09:01:52+00:00",
+      "excerpt": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "coding",
+        "agents",
+        "models"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "imagination-class models",
+          "quote": "imagination-class models make almost everything \"trivial\""
+        },
+        {
+          "name": "coding agents",
+          "quote": "Tags: programming , coding-agents"
+        }
+      ],
+      "headline": "Willison: imagination-class models leave no 'non-trivial' programming problems",
+      "takeaway": "Willison argues the old joke that 'trivial' means you know how to build it no longer works, because imagination-class models make almost everything trivial by that definition. It reflects how coding agents are changing how engineers judge what is hard.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "7ff41439e8285906",
+      "group": "ai-news",
+      "source": "simonw",
+      "source_name": "Simon Willison",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "published": "2027-01-01T23:58:18+00:00",
+      "excerpt": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. Agents as tools in a loop Imagination-class models The transformation of the discipline of software engineering Deep Blue comes for software engineers The AI labs found their business model, and the business model was code The individual subscription plans are a bargain The open weight models are only 3-6 months behind Agent swarms and multi-agent collaboration Rogue agents The vulnerability apocalypse Is cryptography broken now? Deep Blue comes for mathematics AI-driven game d",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "models",
+        "agents",
+        "business"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "agents as tools in a loop",
+          "quote": "Agents as tools in a loop"
+        },
+        {
+          "name": "imagination-class models",
+          "quote": "Imagination-class models"
+        },
+        {
+          "name": "recursive self-improvement",
+          "quote": "We're seeing the first glimpses of Recursive Self-Improvement"
+        }
+      ],
+      "headline": "Willison's 2026 LLM review: agents as tools in a loop",
+      "takeaway": "Willison says 2026 saw agents become a useful software category, with 95% AI-written code no longer surprising. He also points to Anthropic's trillion-dollar IPO, AI progress in mathematics and cryptography, and early signs of recursive self-improvement.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "4ec0f3e5eba87223",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published": "2027-01-01T21:08:31+00:00",
+      "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach , one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales . It sells AI pins and credit-card-shaped recording devices , as well as a new set of AI recording earbuds , and says it has over 3 million users worldwide. On December 15th, the company says it detected a \"cybersecurity incident … Read the full story at The Verge.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products",
+        "safety"
+      ],
+      "products": [
+        {
+          "name": "Plaud AI voice recorder",
+          "quote": "Plaud is one of the most popular brands of standalone AI voice recorders and notetakers"
+        }
+      ],
+      "ideas": [],
+      "headline": "Plaud discloses breach exposing AI voice recordings and transcripts",
+      "takeaway": "Plaud says it detected a cybersecurity incident on December 15 in which a hacker accessed user data, possibly including full recordings, transcriptions and AI summaries. The company reports over 3 million users, so teams that use Plaud devices for meetings should check what sensitive content may have been exposed.",
+      "position": 1,
+      "action": "act_now",
+      "due": ""
+    },
+    {
+      "id": "b49ff3599a63f58c",
+      "group": "ai-news",
+      "source": "techcrunch-ai",
+      "source_name": "TechCrunch",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published": "2027-01-01T18:00:00+00:00",
+      "excerpt": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "products"
+      ],
+      "products": [],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "d77a9dcd6be4a4ad",
+      "group": "ai-news",
+      "source": "verge-ai",
+      "source_name": "The Verge",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "published": "2027-01-01T16:56:47+00:00",
+      "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday , Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider . Sift's website says it collects information about how users interact with a platform. The admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude desktop app that gathered information about users' devices in the background. As reported by Axios , Anthropic recently removed a tool called \"Glistening … Read the full story at The Verge.",
+      "coverage": "repeat",
+      "duplicate_of": "81619deef758844a",
+      "tags": [
+        "safety",
+        "policy",
+        "products"
+      ],
+      "products": [
+        {
+          "name": "Claude",
+          "quote": "sent Claude chat titles and location data to the third-party fraud prevention platform, Sift"
+        },
+        {
+          "name": "Claude desktop app",
+          "quote": "removed a \"Umber Finch\" module from the Claude desktop app"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily AI Briefing. It's Saturday, January second, twenty twenty-seven, and this is the first episode of the new year. Today we look at a data breach at a popular AI voice recorder company, then at Simon Willison's annual review of what happened with large language models in twenty twenty-six, and finally at a short observation of his about what \"trivial\" means in programming now.\n\nFirst, the breach. Plaud, the maker of standalone AI voice recorders and notetakers, has announced a data breach, and according to The Verge this is one where a hacker actually accessed the data. That distinction matters, because many breach announcements describe a vulnerability or a possible exposure, while this one says someone got in and reached user information. The company says it detected what it called a cybersecurity incident on December fifteenth. The concern is that the hacker may now hold complete recordings, transcriptions, or AI-generated summaries of things users said. That is a different category of exposure from a leaked email list or a set of hashed passwords. These devices exist to capture spoken conversation and turn it into searchable text and condensed notes. If that content was accessed, it could include anything a person said near one of these devices. Some of the scale is worth understanding. Plaud is one of the most popular brands in this space, and may have recently crossed half a billion dollars in total sales. It sells AI pins and credit-card-shaped recording devices, plus a new set of AI recording earbuds, and says it has over three million users worldwide. That is a large population of people who chose to put a recorder in meetings, calls, and personal moments. For engineers and technical leaders, the practical question is not only whether your own data was touched, but whether anyone around you used one of these devices while you were talking. Recordings capture other people too, including colleagues, customers, and partners who may never have agreed to any terms of service. So if your teams use Plaud devices, or similar notetakers, this is a good moment to take stock. Find out who is using them, what kinds of meetings they record, and whether any of those meetings involved confidential product plans, customer information, legal discussions, security details, or personnel matters. The material we have does not say exactly which users were affected, how the attacker got in, or how long access lasted, so it is worth watching for the company's follow-up details, including which data categories were involved and what it recommends users do. In the meantime, consider reviewing what is stored in the account, deleting recordings you no longer need, and checking whether your organization has a policy on third-party recording tools. Think also about contracts and disclosure duties. If a recording of a client call sat in a vendor's cloud, your obligations to that client may not end at the edge of your own network. There is a broader lesson as well. Cloud-connected AI notetakers concentrate sensitive content in one place, and that content is easy to search and summarize, which is exactly what makes it valuable to a thief. Retention is a risk decision. Every recording kept is a recording that can leak, and every summary is a second copy of the same sensitive material.\n\nNow to the bigger picture. Simon Willison has published his annual review of the year in large language models, and his opening is blunt: twenty twenty-six was an extraordinary year. It is the fourth time he has done this kind of review, following earlier editions covering twenty twenty-three, twenty twenty-four, and twenty twenty-five. His headline claims are striking. The AI labs, he says, found a business model, one that scored Anthropic a trillion dollar IPO. Agents, in his words, are now a useful category of software. And the practice of software development has been transformed almost beyond recognition, to the point where saying that ninety-five percent of your code was written by AI is no longer surprising. He also says that Deep Blue, a reference to the chess computer that beat a world champion, has come for mathematics, cryptography, and game development, and that we are seeing the first glimpses of recursive self-improvement. His own summary is simply, it's a lot. The excerpt we have includes his table of contents, and it is a useful map of the themes. The first is agents as tools in a loop, which is a compact way of describing what an agent is: a model that calls tools repeatedly until a task is done. Next come what he calls imagination-class models, and the transformation of the discipline of software engineering. He writes that the labs found their business model, and that the business model was code. He also notes that individual subscription plans are a bargain, and that open weight models are only three to six months behind. Further down the list are agent swarms and multi-agent collaboration, rogue agents, and what he calls the vulnerability apocalypse. He asks whether cryptography is broken now, and he covers Deep Blue coming for mathematics, followed by AI-driven game development. The excerpt cuts off there, so we should not assume details of those sections beyond their titles. Still, the structure tells us what he considers important. For technical leaders, a few things stand out. The claim about open weight models trailing by only a few months matters for anyone weighing vendor dependence against self-hosting, because a short gap makes switching or running your own models a more realistic option. The mention of rogue agents and a vulnerability apocalypse points to security as a major storyline, which connects to today's breach story, even though that incident is about a voice recorder company and not about agents. And the phrase about the labs finding their business model in code suggests that the most mature commercial use of these systems is the one sitting closest to your own team. If ninety-five percent AI-written code is becoming normal, then review practices, testing, and accountability become the main engineering questions, rather than typing speed. The note that subscription plans are a bargain is also a prompt to look at your own tooling budget and ask whether you are paying for what your engineers actually use. It is worth reading the full post, and treating his claims as one experienced practitioner's view, not settled consensus. He has been writing these reviews for four years, which gives him a useful baseline, but a baseline is still one person's vantage point. What to watch next: whether the trends he lists, especially agent swarms and recursive self-improvement, show up as measurable changes in the tools you use, and whether the security themes he raises turn into incidents you have to respond to.\n\nOur last item is a short one, also from Willison, but it says something about how the work feels. He writes that he used to joke that if a programmer said something was trivial, it meant they knew how to build it, and non-trivial meant they did not know how to build it. Sadly, he says, the joke doesn't work so well any more, because imagination-class models make almost everything trivial by that definition. The post is tagged with programming and coding agents. The joke is worth unpacking. Among programmers, trivial has never meant easy in the sense of quick. It has meant that the path is known. You have seen the pattern, you understand the pieces, and there is no real uncertainty about whether it can be done. Non-trivial meant you would have to explore, research, or invent before you could even estimate the work. That distinction mattered for planning, because unknowns are where schedules go to die. Willison's point is that when a capable coding agent can take a description and produce a working attempt, almost any problem now has a known path, because the model supplies one. Whether you personally knew how to build something matters less when you can ask for a first version and iterate on it. That changes how engineers judge difficulty. The old heuristics for estimating, such as asking whether anyone on the team has built this before, carry less weight. The hard part moves elsewhere: deciding what to build, specifying it clearly, checking that the result is correct, and understanding the consequences of running it. Those are things the model does not fully take off your plate. There is also a caution in here. If everything feels trivial, it becomes easier to skip the thinking that separates a demo from a dependable system. Security, edge cases, operational cost, and maintenance don't vanish because the first draft appeared in minutes. Hiring and mentoring are affected too. If juniors can produce working code quickly, then the skills worth teaching are reading code critically, writing good tests, and knowing when an answer looks right but is not. The Plaud story is a reminder of this in another domain: building a product that records and summarizes conversations can feel straightforward, but protecting what it collects is the part that matters when something goes wrong. For leaders, the takeaway is to revisit how your team discusses difficulty. Ask less whether something can be built, and more whether it can be verified, secured, and supported. The word non-trivial may need a new definition, and Willison's quip suggests that the definition is shifting toward judgment and responsibility.\n\nThat's the briefing for today. Check what your recording tools are keeping, read Willison's review for the full sweep of the year, and think about what \"hard\" means for your team now. Thanks for listening, and happy new year."
+}

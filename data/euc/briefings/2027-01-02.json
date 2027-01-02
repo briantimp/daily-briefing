@@ -1,0 +1,276 @@
+{
+  "edition": "euc",
+  "date": "2027-01-02",
+  "title": "Outlook Classic reprieve and Windows PQC Secure Boot",
+  "tldr": "Microsoft confirmed Outlook Classic will stay alongside New Outlook, with support extended to at least 2035. Windows 11 27H2 introduces optional post-quantum Secure Boot requirements for OEMs. Microsoft is also retiring Teams Communities in the free version of Teams.",
+  "generated_at": "2027-01-02T12:02:23+00:00",
+  "model": "claude-sonnet-5-5",
+  "sections": {
+    "news": "News & Analysis",
+    "microsoft": "From Microsoft",
+    "vendors": "Vendors & Platforms"
+  },
+  "stories": [
+    {
+      "id": "864fdeae89854d95",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft confirms Outlook Classic won’t disappear when you click “Try the new Outlook” in 2027, and it’ll run side by side with the web-based New Outlook",
+      "url": "https://www.windowslatest.com/2027/01/02/microsoft-confirms-outlook-classic-wont-disappear-when-you-click-try-the-new-outlook-in-2027-and-itll-run-side-by-side-with-the-web-based-new-outlook/",
+      "published": "2027-01-02T00:31:38+00:00",
+      "excerpt": "It took Microsoft about three years to realize that many people are not going to accept New Outlook no matter how hard the company tries to force it. On December 16, I told you that Outlook Classic support is being extended to at least 2035 . Now, I finally have a screenshot of what Outlook Classic will look like when these changes begin rolling out. If you use Outlook Classic like me, Microsoft won’t force you to upgrade to New Outlook in March 2027 , or probably ever. You can keep using Outlook Classic, and there’s a new button rolling out called “ Try the new Outlook .” Unlike the existing toggle, it actually does what it says. If you tap this new button in Outlook Classic, it’ll open New Outlook on Windows and keep Outlook Classic running. How is the “Try the new Outlook” button different from the toggle? You actually need to be eagle-eyed to spot the change. I mean, look at this new button in Outlook Classic, which begins rolling out later in January 2027. The new “Try the new Outlook” button And here’s what we’ve had in Outlook Classic for years. The existing toggle in Outlook Classic | Windows Latest As you can verify yourself, both say “Try the new Outlook,” but the new but",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "exchange",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Outlook Classic",
+          "quote": "Outlook Classic won’t disappear when you click “Try the new Outlook” in 2027"
+        },
+        {
+          "name": "New Outlook",
+          "quote": "run side by side with the web-based New Outlook"
+        }
+      ],
+      "ideas": [],
+      "headline": "Outlook Classic stays alongside New Outlook as 'Try the new Outlook' button rolls out",
+      "takeaway": "Microsoft says Outlook Classic won't be removed when users click the new 'Try the new Outlook' button, which opens New Outlook side by side. Combined with support reported as extended to at least 2035, admins can plan a gradual migration rather than a forced switch in March 2027.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "98950a1ad878a2f9",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 27H2 adds a new system requirement for quantum-resistant security, but it’s optional for now and planned as default on new PCs in 2028",
+      "url": "https://www.windowslatest.com/2027/01/01/windows-11-27h2-adds-a-new-system-requirement-for-quantum-resistant-security-but-its-optional-for-now-and-planned-as-default-on-new-pcs-in-2028/",
+      "published": "2027-01-01T18:11:36+00:00",
+      "excerpt": "Microsoft has confirmed that, starting with Windows 11 27H2 , post-quantum cryptography (PQC) Secure Boot will become a new optional firmware/hardware requirement for PC makers. However, there’s a good chance Microsoft will enable it by default on qualifying new PCs in 2028, and I think it should. “For the next Windows feature update [referring to 27H2], Secure Boot support for PQC is an optional configuration for hardware manufacturers,” Microsoft explained in a document for PC makers . “If implemented, those devices must meet the applicable firmware and Secure Boot requirements described in this document.” So, if your PC supports Secure Boot but doesn’t support PQC, will you still be able to install Windows 11 27H2? Well, yes, as long as your PC meets the other requirements. Microsoft hasn’t said whether that’ll always be the case. I wouldn’t be surprised if Microsoft eventually makes PQC Secure Boot mandatory on eligible PCs. Microsoft dropped the 27H2 name from its Secure Boot plans but kept the 2028 target | Image courtesy of Windows Latest It is worth noting that even if your PC supports PQC Secure Boot, it won’t be turned on by default in Windows 11 27H2. If Microsoft sticks",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 27H2",
+          "quote": "starting with Windows 11 27H2, post-quantum cryptography (PQC) Secure Boot will become a new optional firmware/hardware requirement"
+        },
+        {
+          "name": "Secure Boot",
+          "quote": "Secure Boot support for PQC is an optional configuration for hardware manufacturers"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "post-quantum cryptography",
+          "quote": "quantum-resistant security"
+        }
+      ],
+      "headline": "Windows 11 27H2 adds optional post-quantum Secure Boot requirement for PC makers",
+      "takeaway": "Microsoft's OEM guidance makes post-quantum cryptography Secure Boot support an optional firmware/hardware configuration starting with 27H2. Devices without it can still install 27H2, though it may become default on new PCs in 2028.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f2c0f4083101c5b6",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“Microsoft really struggles on the last mile of product launches,” says an ex-Microsoft Distinguished Engineer, as Teams’ Discord rival joins Windows Phone",
+      "url": "https://www.windowslatest.com/2027/01/01/microsoft-really-struggles-on-the-last-mile-of-product-launches-says-an-ex-microsoft-distinguished-engineer-as-teams-discord-rival-joins-windows-phone/",
+      "published": "2027-01-01T14:01:48+00:00",
+      "excerpt": "Did you know that Microsoft had a Discord rival inside the free version of Teams? Neither did Miguel de Icaza , a Distinguished Engineer at Microsoft until 2022, who found out it existed only when he read that it was being retired after four years. It’s funny, but in the eyes of someone who knew Microsoft’s potential from years ago, it’s all so sad. Too many times, I’ve been broken by Redmond: Windows Phone, Surface Duo, Paint 3D. Microsoft To Do is next. Now the company is giving everything it has to AI, and Copilot somehow has the opposite problem. Microsoft Teams Communities is another example of Microsoft’s unfinished consumer ambitions launch “Tragic. Because I just learned this thing even existed and now I am mourning its demise.” Miguel de Icaza wrote this on X about a post that broke the news of Microsoft giving up on competing with Discord. The company only says Communities in Teams is going away for personal accounts, and suggests a group chat. Your messages won’t move with you, so if this is something you used, export what you need. Former Microsofr Distinguished Engineer says the company really struggles with the last mile of product launches (via X) “They do the engine",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "teams",
+        "retirements"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Teams Communities",
+          "quote": "Microsoft Teams Communities is another example of Microsoft’s unfinished consumer ambitions"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft retires Communities feature in free version of Teams",
+      "takeaway": "Microsoft is ending Teams Communities, its Discord-style feature in the free version of Teams, after about four years. It affects consumer and free-tier use rather than enterprise Teams.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "all_stories": [
+    {
+      "id": "fe39dc315c05559a",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“They can choose to go somewhere else”: Microsoft President on workers who don’t like AI-driven work, weeks before its exit offer for 60,000 staff closed",
+      "url": "https://www.windowslatest.com/2027/01/02/they-can-choose-to-go-somewhere-else-microsoft-president-on-workers-who-dont-like-ai-driven-work-weeks-before-its-exit-offer-for-60000-staff-closed/",
+      "published": "2027-01-02T05:25:44+00:00",
+      "excerpt": "December 31 was the last day at Microsoft for employees who took the infamous Voluntary Exit Offer, which was open to about 60,000 people in four countries. Three weeks earlier, Microsoft President Brad Smith had told shareholders that technology is changing jobs at the company, and anyone who doesn’t like it is free to leave. I watched the 1-hour-long event video, and there are multiple startling statements, including from CEO Satya Nadella , who spoke right after Smith, describing the kind of team he wants everyone at Microsoft to be in. He also said it’s coming to all office work, so this is for you even if you don’t work at Microsoft. Brad Smith says Microsoft employees who don’t like its AI-driven work can leave At the December 8 shareholder meeting , Smith was asked how AI is changing work, a question he says he gets everywhere, “including from our own employees.” “They can decide, is this the right place? Or if they don’t like this way of working, they can choose to go somewhere else.” https://www.windowslatest.com/wp-content/uploads/2027/01/Brad-Smith-on-AI-impact-on-work.mp4 He was speaking about employees in general, and leaving came last on his list, after giving people ",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "copilot"
+      ],
+      "products": [],
+      "ideas": [
+        {
+          "name": "AI-driven work",
+          "quote": "Microsoft employees who don’t like its AI-driven work can leave"
+        }
+      ],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "864fdeae89854d95",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Microsoft confirms Outlook Classic won’t disappear when you click “Try the new Outlook” in 2027, and it’ll run side by side with the web-based New Outlook",
+      "url": "https://www.windowslatest.com/2027/01/02/microsoft-confirms-outlook-classic-wont-disappear-when-you-click-try-the-new-outlook-in-2027-and-itll-run-side-by-side-with-the-web-based-new-outlook/",
+      "published": "2027-01-02T00:31:38+00:00",
+      "excerpt": "It took Microsoft about three years to realize that many people are not going to accept New Outlook no matter how hard the company tries to force it. On December 16, I told you that Outlook Classic support is being extended to at least 2035 . Now, I finally have a screenshot of what Outlook Classic will look like when these changes begin rolling out. If you use Outlook Classic like me, Microsoft won’t force you to upgrade to New Outlook in March 2027 , or probably ever. You can keep using Outlook Classic, and there’s a new button rolling out called “ Try the new Outlook .” Unlike the existing toggle, it actually does what it says. If you tap this new button in Outlook Classic, it’ll open New Outlook on Windows and keep Outlook Classic running. How is the “Try the new Outlook” button different from the toggle? You actually need to be eagle-eyed to spot the change. I mean, look at this new button in Outlook Classic, which begins rolling out later in January 2027. The new “Try the new Outlook” button And here’s what we’ve had in Outlook Classic for years. The existing toggle in Outlook Classic | Windows Latest As you can verify yourself, both say “Try the new Outlook,” but the new but",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "microsoft-365",
+        "exchange",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Outlook Classic",
+          "quote": "Outlook Classic won’t disappear when you click “Try the new Outlook” in 2027"
+        },
+        {
+          "name": "New Outlook",
+          "quote": "run side by side with the web-based New Outlook"
+        }
+      ],
+      "ideas": [],
+      "headline": "Outlook Classic stays alongside New Outlook as 'Try the new Outlook' button rolls out",
+      "takeaway": "Microsoft says Outlook Classic won't be removed when users click the new 'Try the new Outlook' button, which opens New Outlook side by side. Combined with support reported as extended to at least 2035, admins can plan a gradual migration rather than a forced switch in March 2027.",
+      "position": 1,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "21a7b4263f78df03",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows Phone can run on an Android phone without root, and I used it for a full day on my OnePlus, from Live Tiles to one-handed mode",
+      "url": "https://www.windowslatest.com/2027/01/02/windows-phone-can-run-on-an-android-phone-without-root-and-i-used-it-for-a-full-day-on-my-oneplus-from-live-tiles-to-one-handed-mode/",
+      "published": "2027-01-01T20:20:45+00:00",
+      "excerpt": "When it comes to phone use, I usually try to keep things simple. I check my daily steps, the weather, and reminders right from my iPhone 16 Pro’s home screen. But as one would expect, I end up scrolling through multiple home screens on my right to get to some stuff. That’s when I remember simple things like the Windows Phone. And I do have to admit, I felt happy and nostalgic when I first saw the WinDroid project on GitHub. After trying it out the entire day on my OnePlus 8T, it turns out that I would happily have Metro’s single-scrolling Start screen back. Having all of my almost 20 tiles in one place makes more sense to me. I will miss ticking off reminders without opening the app. I installed WinDroid 0.8.1 without rooting my phone or any PC connection. Interestingly, my OnePlus was running OxygenOS 14 underneath, as WinDroid itself uses a replacement Windows kernel to run Microsoft’s Windows 10 mobile apps and the Start screen inside Android. Setup was easy besides a black screen that gave me mild panic. Some waiting, and I had the Windows logo and a sign-in screen that I chose to ignore, but it wouldn’t have mattered. The developer WindySha says Microsoft account sign-in doesn",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows"
+      ],
+      "products": [
+        {
+          "name": "WinDroid",
+          "quote": "I installed WinDroid 0.8.1 without rooting my phone"
+        },
+        {
+          "name": "Windows Phone",
+          "quote": "Windows Phone can run on an Android phone without root"
+        }
+      ],
+      "ideas": [],
+      "headline": "",
+      "takeaway": "",
+      "position": null,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "98950a1ad878a2f9",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "Windows 11 27H2 adds a new system requirement for quantum-resistant security, but it’s optional for now and planned as default on new PCs in 2028",
+      "url": "https://www.windowslatest.com/2027/01/01/windows-11-27h2-adds-a-new-system-requirement-for-quantum-resistant-security-but-its-optional-for-now-and-planned-as-default-on-new-pcs-in-2028/",
+      "published": "2027-01-01T18:11:36+00:00",
+      "excerpt": "Microsoft has confirmed that, starting with Windows 11 27H2 , post-quantum cryptography (PQC) Secure Boot will become a new optional firmware/hardware requirement for PC makers. However, there’s a good chance Microsoft will enable it by default on qualifying new PCs in 2028, and I think it should. “For the next Windows feature update [referring to 27H2], Secure Boot support for PQC is an optional configuration for hardware manufacturers,” Microsoft explained in a document for PC makers . “If implemented, those devices must meet the applicable firmware and Secure Boot requirements described in this document.” So, if your PC supports Secure Boot but doesn’t support PQC, will you still be able to install Windows 11 27H2? Well, yes, as long as your PC meets the other requirements. Microsoft hasn’t said whether that’ll always be the case. I wouldn’t be surprised if Microsoft eventually makes PQC Secure Boot mandatory on eligible PCs. Microsoft dropped the 27H2 name from its Secure Boot plans but kept the 2028 target | Image courtesy of Windows Latest It is worth noting that even if your PC supports PQC Secure Boot, it won’t be turned on by default in Windows 11 27H2. If Microsoft sticks",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "windows",
+        "security",
+        "roadmap"
+      ],
+      "products": [
+        {
+          "name": "Windows 11 27H2",
+          "quote": "starting with Windows 11 27H2, post-quantum cryptography (PQC) Secure Boot will become a new optional firmware/hardware requirement"
+        },
+        {
+          "name": "Secure Boot",
+          "quote": "Secure Boot support for PQC is an optional configuration for hardware manufacturers"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "post-quantum cryptography",
+          "quote": "quantum-resistant security"
+        }
+      ],
+      "headline": "Windows 11 27H2 adds optional post-quantum Secure Boot requirement for PC makers",
+      "takeaway": "Microsoft's OEM guidance makes post-quantum cryptography Secure Boot support an optional firmware/hardware configuration starting with 27H2. Devices without it can still install 27H2, though it may become default on new PCs in 2028.",
+      "position": 2,
+      "action": "none",
+      "due": ""
+    },
+    {
+      "id": "f2c0f4083101c5b6",
+      "group": "news",
+      "source": "windowslatest",
+      "source_name": "Windows Latest",
+      "title": "“Microsoft really struggles on the last mile of product launches,” says an ex-Microsoft Distinguished Engineer, as Teams’ Discord rival joins Windows Phone",
+      "url": "https://www.windowslatest.com/2027/01/01/microsoft-really-struggles-on-the-last-mile-of-product-launches-says-an-ex-microsoft-distinguished-engineer-as-teams-discord-rival-joins-windows-phone/",
+      "published": "2027-01-01T14:01:48+00:00",
+      "excerpt": "Did you know that Microsoft had a Discord rival inside the free version of Teams? Neither did Miguel de Icaza , a Distinguished Engineer at Microsoft until 2022, who found out it existed only when he read that it was being retired after four years. It’s funny, but in the eyes of someone who knew Microsoft’s potential from years ago, it’s all so sad. Too many times, I’ve been broken by Redmond: Windows Phone, Surface Duo, Paint 3D. Microsoft To Do is next. Now the company is giving everything it has to AI, and Copilot somehow has the opposite problem. Microsoft Teams Communities is another example of Microsoft’s unfinished consumer ambitions launch “Tragic. Because I just learned this thing even existed and now I am mourning its demise.” Miguel de Icaza wrote this on X about a post that broke the news of Microsoft giving up on competing with Discord. The company only says Communities in Teams is going away for personal accounts, and suggests a group chat. Your messages won’t move with you, so if this is something you used, export what you need. Former Microsofr Distinguished Engineer says the company really struggles with the last mile of product launches (via X) “They do the engine",
+      "coverage": "independent",
+      "duplicate_of": null,
+      "tags": [
+        "teams",
+        "retirements"
+      ],
+      "products": [
+        {
+          "name": "Microsoft Teams Communities",
+          "quote": "Microsoft Teams Communities is another example of Microsoft’s unfinished consumer ambitions"
+        }
+      ],
+      "ideas": [],
+      "headline": "Microsoft retires Communities feature in free version of Teams",
+      "takeaway": "Microsoft is ending Teams Communities, its Discord-style feature in the free version of Teams, after about four years. It affects consumer and free-tier use rather than enterprise Teams.",
+      "position": 3,
+      "action": "none",
+      "due": ""
+    }
+  ],
+  "podcast": null,
+  "script": "Welcome to Daily Workplace Briefing. It's Saturday, the second of January, twenty twenty-seven. Today we look at Microsoft's decision to keep Outlook Classic alongside New Outlook, a new optional post-quantum Secure Boot requirement arriving with Windows 11 twenty-seven H two, and the retirement of Communities in the free version of Teams.\n\nFirst, Outlook. Microsoft has confirmed that Outlook Classic will stay in place even as a new button called \"Try the new Outlook\" starts rolling out. According to Windows Latest, it took Microsoft roughly three years to realize that many people are not going to accept New Outlook no matter how hard the company tries to push it. On the sixteenth of December, the same publication reported that Outlook Classic support is being extended to at least twenty thirty-five, and now there is a screenshot of what Classic will look like when the changes begin rolling out. The practical message from the report is that users will not be forced to move to New Outlook in March twenty twenty-seven, and probably not ever. The new button begins rolling out later in January. The subtle part is how it differs from the toggle that has existed in Classic for years. Both carry exactly the same label, \"Try the new Outlook,\" so as the author notes, you need to be eagle-eyed to spot the change. But the behavior is different. The old toggle effectively switched you over, and that is why many people have come to distrust it. The new button does what it says: it opens New Outlook on Windows and keeps Outlook Classic running. That means a user can test New Outlook side by side without giving up the client they rely on every day. For administrators, this changes the planning conversation. Instead of treating March twenty twenty-seven as a hard deadline, you can plan a gradual migration at a pace that suits your organization. Pilot groups can try New Outlook while everyone retains a fallback, and you can gather feedback on add-ins, shared mailbox behavior, offline needs, and any line-of-business dependencies before committing to a wider move. It also helps the help desk, because a user who clicks the button will not be stranded in an unfamiliar client with no obvious way back. There is one caution. The support extension to at least twenty thirty-five is reported by Windows Latest, so it is not something to build a contract or a long-term roadmap around until you see it in official Microsoft documentation. Watch for that, and watch for the exact rollout timing in your tenant later this month. In the meantime, update your user communications, since two similar-looking buttons with different behavior are likely to cause confusion, and review any policies that control how the New Outlook experience is presented to your users. It is also a good moment to ask your business units which of them have held back from New Outlook, and why, because those reasons will shape your pilot.\n\nNext, Windows 11 twenty-seven H two and Secure Boot. Microsoft has confirmed that, starting with that release, post-quantum cryptography support in Secure Boot becomes a new optional firmware and hardware requirement for PC makers. In a document aimed at manufacturers, Microsoft says that for the next Windows feature update, Secure Boot support for post-quantum cryptography is an optional configuration for hardware manufacturers. If a manufacturer implements it, those devices must meet the applicable firmware and Secure Boot requirements described in that document. The important question for administrators is whether existing hardware is affected, and the answer for now is no. A PC that supports Secure Boot but not post-quantum cryptography can still install twenty-seven H two, as long as it meets the other requirements. Microsoft has not said whether that will always hold, and Windows Latest says it would not be surprising if Microsoft eventually made post-quantum Secure Boot mandatory on eligible PCs. There is also a timing signal worth noting. According to the report, Microsoft dropped the twenty-seven H two name from its Secure Boot plans but kept a twenty twenty-eight target, so there is a good chance it will be enabled by default on qualifying new PCs in twenty twenty-eight. The author adds that he thinks it should be. Even on hardware that supports it, the capability will not be turned on by default in twenty-seven H two, so this is not a switch that will flip under your feet at the next feature update. For those of you planning hardware refreshes, this is a procurement item worth watching. Ask vendors whether upcoming models will offer post-quantum Secure Boot, and consider adding it to your requirements for devices you expect to keep for several years, since a laptop bought this year may still be in service when the default changes. Firmware management matters here too, because this capability sits at the boot layer. Make sure you have a reliable process for delivering and validating firmware updates across your fleet, and that your inventory records which models support which Secure Boot features. Nothing needs to change today, and the guidance is explicitly optional for manufacturers, but it is a good moment to start tracking it and to read Microsoft's OEM document when your vendors discuss their roadmaps.\n\nFinally, Microsoft is retiring Communities in the free version of Teams. Windows Latest describes it as a Discord-style feature that lasted about four years. The story drew attention when Miguel de Icaza, a Microsoft Distinguished Engineer until twenty twenty-two, wrote on X that he had only just learned it existed and was mourning its end. He later commented that the company struggles with the last mile of product launches, and the article uses Communities as another example of Microsoft's unfinished consumer ambitions, alongside products it has abandoned in the past. Microsoft itself says only that Communities in Teams is going away for personal accounts, and it suggests using a group chat instead. Your messages will not move with you, so anyone who used the feature should export what they need before it disappears. For enterprise administrators, this is mostly a footnote, since it affects consumer and free-tier use rather than Teams in a work or school tenant. Still, it is worth a quick check on whether staff or community groups you support use personal Teams accounts for anything, such as clubs, training groups, or informal collaboration that has drifted outside official channels. If so, let them know about the export advice in good time. It is also a chance to remind people which tools are sanctioned for company information, and where data created in personal accounts actually lives. The episode reinforces a familiar lesson, that consumer features can be shelved quickly and with little warning, so be careful about relying on them for anything important, and make sure users know where to go when a tool they like is withdrawn.\n\nThat's the briefing for today. Thanks for listening, and I'll be back with more soon."
+}
